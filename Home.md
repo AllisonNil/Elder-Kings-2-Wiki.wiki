@@ -1,0 +1,1 @@
+# Welcome to the Elder Kings 2 Wiki!
