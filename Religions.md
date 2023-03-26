@@ -1,0 +1,1 @@
+This is a page for the many religions present in EK2.
