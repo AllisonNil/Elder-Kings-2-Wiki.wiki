@@ -3,7 +3,7 @@ Cultures in EK2 belong to nativity regions, this new system modifies cultural co
 
 # Cultures
 ### [Aldmeri](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Aldmeri-Heritage)
-* Alinor
+* [Alinor](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Alinori)
 * Auridoni
 * Balfieri
 * Corelanyan
