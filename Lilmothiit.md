@@ -1,0 +1,4 @@
+## Description
+"The Lilmothiit, or simply the fox-folk, are a deeply communal people with large, complicated family trees and a cordial disposition; the needs of the community take priority over the needs of an individual. Their skill with alchemy and enchanting is renowned and respected, which is necessary for their prosperity in Black Marsh, a naturally hostile and resource-poor corner of Tamriel. Lilmothiit society is evenly divided between sedentary city-dwellers and Walk-Worm trail-bound nomads with both groups helping the other not merely survive, but thrive in such harsh conditions."
+
+<img src="https://i.imgur.com/QxJru8M.png" width=33%>
