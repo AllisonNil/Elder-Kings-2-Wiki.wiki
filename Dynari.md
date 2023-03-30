@@ -1,0 +1,4 @@
+## Description
+"Whilst the Mathmeldi went South into the dangerous jungles of Valenwood, the Ayleids that came to be known as the Dynari (after their royal dynasty) went north seeking refuge with their Direnni cousins who were merciful hosts to the battered refugees and granted them land near the banks of the Bjoulsae. The Dynari had to briefly fight with the native Orcs for control over the area but had achieved relative stability in their new home, on the banks of a new great river. With the fall of the Direnni Hegemony so did the Dynari find their demise, as they lacked a strong patron to their continued existence."
+
+<img src="https://i.imgur.com/baHY6wO.png" width=33%>
