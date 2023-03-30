@@ -1,0 +1,4 @@
+## Description
+"Cyrodiilics roamed the Rim Territories even before the Reman Legions 'called upon the bold Rim-Men to vanguard their advance into Elsweyr'. Nibenese aristocrats soon scrambled to establish outposts in the pacified hills to trade in Khajiit goods. Tribes turned caravan guards turned retainers with some clever matches. The wealth and religion of the united empire were the dowry of these unions, precipitating the birth of the first Rimmenese. Many generations later, the merchant-lords numerous wars earned them a kingdom and the waxing respect of the Anequinans. The Rimmenese civilization is centered around the trade nexus of Rimmen,  a beacon of prosperity that would awe their destitute ancestors. Not ones to forget their humble beginnings, hospitality is a core value of theirs."
+
+<img src="https://i.imgur.com/x6wNemd.png" width=33%>
