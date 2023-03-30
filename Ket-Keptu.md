@@ -1,0 +1,4 @@
+## Description
+"The Keptu are the sole survivors of the Yokudan Ra'Gada — or warrior waves — that wiped out the native Deathlands Nedes. They are a culture of brave warriors and masterful smiths, but forceful exile to the periphery of civilizations and long centuries of Yokudan rule crippled both their numbers and their pride. Many youths choose to leave Keptu clans in favor of Redguard cities, to become swords for hire, jewelers, sculptors, wood- and metalworkers. Should this remain unchallenged, the Ket-Keptu might dissolve among their ancestral foe entirely."
+
+<img src="https://i.imgur.com/X0P2PhF.png" width=33%>
