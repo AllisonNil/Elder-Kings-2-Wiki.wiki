@@ -1,0 +1,4 @@
+## Description
+"Representing perhaps the most orthodox among the people of the Great Houses, though not necessarily the most traditional, the Chuzei are those among the Dunmer whose lives and fates are most closely aligned with the Tribunal Temple, and whose culture is downstream from its teachings and institutions. The Chuzei are descended from the subjects of the first Dunmeri kings of Mournhold, and are now overwhelmingly oathmen to House Indoril, as they once swore fealty to Indoril kings. Still others call none their masters but the Tribunal themselves, and live entirely within the confines of the Temple."
+
+<img src="https://i.imgur.com/ZkXJQxd.png" width=33%>
