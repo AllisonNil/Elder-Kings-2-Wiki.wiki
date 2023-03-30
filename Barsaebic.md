@@ -1,0 +1,4 @@
+## Description
+"The Narfinsel Schism sparked a bloody civil war that rang the twilight of the Ayleid Empire. Aedric and Daedric worshipers clashed until the latter triumphed with the Scouring of Wendelbek in 1E 198, driving out the remainder of the Aedra worshipers into Black Marsh. There, the Barsaebic Ayleids preserved their traditions away from their former glory and surrounded by strange and unfamiliar peoples in an unforgiving land. Their early exodus however spared them most of the horrors of the Alessian Slave Rebellion and they eventually gained a foothold for themselves in the new lands of Black Marsh."
+
+<img src="https://i.imgur.com/CRzUoSe.png" width=33%>
