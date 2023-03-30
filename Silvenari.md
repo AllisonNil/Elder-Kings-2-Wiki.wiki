@@ -1,0 +1,4 @@
+## Description
+"Incarnation of the Bosmer's dual nature, Malabal Tor's greatest city hosts the Silvenar and their consort, the Green Lady. Under this twin protection, the wisened and perceptive Silvenari thrive. Even though the wilds are unforgiving, they've learned to navigate the darkwoods and the Broken Coast with ease, and to extend unprecedented hospitality to anyone caught in fate's throes. Valenwood has been the first refuge of many Ayleids fleeing the disorders of their crumbling Imperatum, and the later Alessian pogroms. True to their values, the Silvenari welcomed the Ayleid refugees fleeing the disorders of their crumbling Imperatum despite the starkly alien customs faced by both cultures, and eventually absorbed them into their fold under the guidance and guardianship of the very first Green Lady of Ayleid descent."
+
+<img src="https://i.imgur.com/6bU8utz.png" width=33%>
