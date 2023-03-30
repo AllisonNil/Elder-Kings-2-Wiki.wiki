@@ -1,6 +1,5 @@
-# Alinori
 ## Description
-The Alinori are the core Altmer culture based in Summerset. They take great pride in their lineages and think themselves superiors to outsiders for which they have no lack of scorn. Few can claim to know magic better than the Alinori Mages, especially their high esteemed Sapiarchs.  
+The Alinori are the core Altmer culture, based on Summerset Isle. They take great pride in their lineages and think themselves superiors to outsiders for which they have no lack of scorn. Few can claim to know magic better than the Alinori Mages, especially their highly esteemed Sapiarchs.  
 <img src="https://i.imgur.com/eqVG92K.png" width=25% height=25%>
 
 ## Traditions
@@ -12,19 +11,22 @@ The Alinori are the core Altmer culture based in Summerset. They take great prid
   <tr>
     <th rowspan="2">Aedric Lineages</td>
     <td>
-      &bull; Rulers with poor Education Traits, such as Misguided Warrior or Tough Soldier are greatly distrusted.
+      &bull; Rulers with poor Education Traits, such as Misguided Warrior or Tough Soldier are <b>greatly</b> distrusted.
       <br>&bull; Unlocks the Ceremoniarchic and Feudal Government types for Autocratic Rulers
       <br>&bull; Gain Renown when constructing and upgrading Temple Holdings.
-      <br>&bull; Marriage Acceptance towards other Cultures: -50
-      <br>&bull; Marriage Acceptance towards cultures of a different heritage: -100
+      <br>&bull; Marriage Acceptance towards other Cultures: <b>-50</b>
+      <br>&bull; Marriage Acceptance towards cultures of a different heritage: <b>-100</b>
       <br>&bull; Very unlikely to arrange Marriages outside their own culture
       <br>&bull; The Renown cost to Disinherit or Denounce relatives scales based on their Purity, Sins, and Virtues
       <br>&bull; Characters of this Culture are more likely to Disinherit or Denounce relatives based on their Purity
       <br>&bull; Disinherited characters of this Culture are more likely to leave same Culture Courts, becoming Wanderers
+      <br>&bull; Level of Devotion Impact: <b>+50%</b>
+      <br>&bull; Level of Fame Impact: <b>-50%</b>
+      <br>&bull; Tyranny Loss: <b>-75%</b>
     </td>
   </tr>
   <tr>
-    <td><i>"We are the descendants of the Aedra themselves and to live anything less than perfect lives is to dishonour our ancestors. We have built an elaborate court culture and ceremonies based on our connections to the ancient spirits."</i></td>
+    <td><i>"We are the descendants of the Aedra themselves and to live anything less than perfect lives is to dishonor our ancestors. We have built an elaborate court culture and ceremonies based on our connections to the ancient spirits."</i></td>
   </tr>
   <tr>
     <th rowspan="2">Prescriptivism</td>
@@ -32,14 +34,14 @@ The Alinori are the core Altmer culture based in Summerset. They take great prid
       &bull; Diplomacy Education Traits give Prestige
       <br>&bull; Good Learning Education Traits, like Astute Intellectual or Mastermind Philosopher give Diplomacy
       <br>&bull; Children tend to do slightly worse in the Learning Education
-      <br>&bull; Characters of this Culture gain Arcana +2
       <br>&bull; Characters of this Culture are much less likely to learn foreign Languages and adopt foreign Court Languages
-      <br>&bull; Convert to Local Culture Decision Cost: +300%
+      <br>&bull; Convert to Local Culture Decision Cost: <b>+300%</b>
       <br>&bull; Different-Culture Peasant Factions and Populist Factions are less common
-      <br>&bull; Cultural Acceptance Gain: -25%
-      <br>&bull; Stress Gain: -10%
-      <br>&bull; Dread Decay: -30%
-      <br>&bull; Cultural Fascination Progress: -10%
+      <br>&bull; Arcana: <b>+2</b>
+      <br>&bull; Cultural Acceptance Gain: <b>-25%</b>
+      <br>&bull; Stress Gain: <b>-10%</b>
+      <br>&bull; Dread Decay: <b>-30%</b>
+      <br>&bull; Cultural Fascination Progress: <b>-10%</b>
     </td>
   </tr>
   <tr>
@@ -68,7 +70,7 @@ The Alinori are the core Altmer culture based in Summerset. They take great prid
       <br>&bull; Magically disrupted Claimants cannot press their claims against Rulers of this Culture
       <br>&bull; Positive Arcana Affinity and Student of Magicka Traits are more valued
       <br>&bull; Negative Arcana Affinity Traits are looked down upon
-      <br>&bull; Cultural Fascination Progress: -10%
+      <br>&bull; Cultural Fascination Progress: <b>-10%</b>
     </td>
   </tr>
   <tr>
@@ -78,7 +80,7 @@ The Alinori are the core Altmer culture based in Summerset. They take great prid
     <th rowspan="2">Coastal Defences</td>
     <td>
       &bull; Coastal Holdings in Counties of this Culture gain Fort Level, provide additional Defender Advantage and takes longer to Raid
-      <br>&bull; Coastal Holdings in Counties of this Culture Provide +10% Levies.
+      <br>&bull; Coastal Holdings in Counties of this Culture Provide <b>+10%</b> Levies.
     </td>
   </tr>
   <tr>
