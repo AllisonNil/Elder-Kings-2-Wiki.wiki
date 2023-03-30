@@ -1,0 +1,4 @@
+## Description
+"Whilst the Ra'Gada conquered much of the Deathlands, the Na-Totambu settled in and tried their best to emulate old Yokuda in the foreign lands. Representing the high nobility and spiritual leaders they stayed much less permeable to Tamrielic influences and scoffed at the Forebears’ partial assimilation. They still keep a very strong taboo against striking down the honored dead for example. The tension with Forebears is such that foreign and internal threats alike have successfully exploited their mutual hostility to their benefit."
+
+<img src="https://i.imgur.com/qPwpcWp.png" width=33%>
