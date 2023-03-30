@@ -1,0 +1,4 @@
+## Description
+"Seen as the stereotypical “Imperials”, Heartlander culture flourishes in the region around Lake Rumare and the Imperial Isle, aptly known as the Heartlands. One of the most prosperous and bountiful areas in all of Tamriel, the Heartlands have attracted the attention from numerous conquerors and warlords, eager to control the sprawling farmlands of central Cyrodiil. This noble culture is known for its fine arts and entertainment, which can be observed on the opulent gladiatorial matches and vast urban gardens of the Imperial City, a taste inherited from the ancient Ayleids that inhabited the region. Heartlanders leverage their central position to project power over all of Cyrodiil, and through it, Tamriel as a whole. They have been at the helm of Empires multiple times, a testament to their shrewd management and political skill."
+
+<img src="https://i.imgur.com/MTR2ZYf.png" width=33%>
