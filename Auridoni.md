@@ -1,7 +1,7 @@
 ## Description
-The Auridoni are the Altmer living on the second largest island of the Summerset Isles, lying right in the middle between Alinor and Tamriel. Though still wary of outsiders, Auridoni are more accepting than the Altmer of Alinor. For the Alinori, Auridon serves as both a barrier and window of influence from their mainland, and the Auridoni embrace these roles fully. Mainland Tamriel has many Altmer scholars, traders and travelers, and no fewer of them come from Auridon despite the difference in population between it and Alinor.
+"The Auridoni are the Altmer living on the second largest island of the Summerset Isles, lying right in the middle between Alinor and Tamriel. Though still wary of outsiders, Auridoni are more accepting than the Altmer of Alinor. For the Alinori, Auridon serves as both a barrier and window of influence from their mainland, and the Auridoni embrace these roles fully. Mainland Tamriel has many Altmer scholars, traders and travelers, and no fewer of them come from Auridon despite the difference in population between it and Alinor."
 
-<img src="https://i.imgur.com/2yDlxE9.png" width=25% height=25%>
+<img src="https://i.imgur.com/2yDlxE9.png" width=33%>
 
 ## Traditions
 <table>
