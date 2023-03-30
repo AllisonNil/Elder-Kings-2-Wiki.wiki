@@ -33,7 +33,8 @@ The Auridoni are the Altmer living on the second largest island of the Summerset
     <td>
       &bull; Children are 3 times <b>more</b> likely to gain the Pensive trait
       <br>&bull; Children are 3 times <b>less</b> likely to gain the Rowdy trait
-      <br>&bull; Learning Education Traits and the Scholar Trait also give Cultural Fascination Progress
+      <br>&bull; <b>+5%</b> Cultural Fascination Progress per Learning Education trait level
+      <br>&bull; <b>+10%</b> Cultural Fascination Progress if Culture Head is Scholar
       <br>&bull; Learning per Level of Fame: <b>+1</b>
       <br>&bull; Monthly Learning Lifestyle Experience <b>+20%</b>
     </td>
