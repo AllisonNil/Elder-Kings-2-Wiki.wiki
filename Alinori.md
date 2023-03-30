@@ -1,5 +1,5 @@
 ## Description
-The Alinori are the core Altmer culture, based on Summerset Isle. They take great pride in their lineages and think themselves superiors to outsiders for which they have no lack of scorn. Few can claim to know magic better than the Alinori Mages, especially their highly esteemed Sapiarchs.
+"The Alinori are the core Altmer culture, based on Summerset Isle. They take great pride in their lineages and think themselves superiors to outsiders for which they have no lack of scorn. Few can claim to know magic better than the Alinori Mages, especially their highly esteemed Sapiarchs."
 
 <img src="https://i.imgur.com/eqVG92K.png" width=33%>
 
