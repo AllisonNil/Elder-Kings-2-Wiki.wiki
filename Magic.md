@@ -5,5 +5,189 @@ To do: set up table for which perks unlock which spells. All rituals are unlocke
 
 ## Spells
 To do: set up table for what each spell does, categorized by the schools of magic.
+
+<table>
+  <tr>
+    <th colspan= "3">Conjuration</th>
+    <td rowspan="9"></td>
+    <th colspan= "3">Destruction</th>
+    <td rowspan="9"></td>
+    <th colspan= "3">Alteration</th>
+  <tr>
+    <th>Name</th>
+    <th>Level</th>
+    <th>Effects</th>
+    <th>Name</th>
+    <th>Level</th>
+    <th>Effects</th>
+    <th>Name</th>
+    <th>Level</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+  </tr>
+  <tr>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+  </tr>
+  <tr>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+  </tr>
+  <tr>
+    <th></th>
+    <td></td>
+    <td></td>
+    <th></th>
+    <td></td>
+    <td></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+  </tr>
+  <tr>
+    <th></th>
+    <td></td>
+    <td></td>
+    <th></th>
+    <td></td>
+    <td></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+  </tr>
+  <tr>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+  </tr>
+  <tr>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan= "3">Illusion</th>
+    <td rowspan="9"></td>
+    <th colspan= "3">Restoration</th>
+    <td rowspan="9"></td>
+    <th colspan= "3">Necromancy</th>
+  <tr>
+    <th>Name</th>
+    <th>Level</th>
+    <th>Effects</th>
+    <th>Name</th>
+    <th>Level</th>
+    <th>Effects</th>
+    <th>Name</th>
+    <th>Level</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th></th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th></th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th></th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th></th>
+    <td></td>
+    <td></td>
+    <th></th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th></th>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+    <th>Summon Familiar</th>
+    <td>Novice</td>
+    <td><i>WIP</i></td>
+  </tr>
+</table>
+
 ## Rituals
 To do: set up table for what each ritual does, categorized by the schools of magic.
