@@ -1,0 +1,4 @@
+## Description
+"The warrior-heart of Cyrodiil, Colovia has birthed many famous conquerors, generals, admirals and warriors. The mountainous highlands that rise to the west of the central plains of the Heartlands provide the perfect stage for a plethora of petty lords to squabble amongst themselves for control over expansive hill-forts, such as Sancre Tor, a site of great significance to Tamriel's history, famous battleground of Bretons, Nords and Imperials alike. This proclivity to infighting and excursions in (and from) foreign land have, over generations, polished the Colovians' talent for war and strategy, resulting in a rough culture that promotes bellicosity over diplomacy or trade."
+
+<img src="https://i.imgur.com/yh0C5YZ.png" width=33%>
