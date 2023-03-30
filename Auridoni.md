@@ -1,4 +1,3 @@
-# Auridoni
 ## Description
 The Auridoni are the Altmer living on the second largest island of the Summerset Isles, lying right in the middle between Alinor and Tamriel. Though still wary of outsiders, Auridoni are more accepting than the Altmer of Alinor. For the Alinori, Auridon serves as both a barrier and window of influence from their mainland, and the Auridoni embrace these roles fully. Mainland Tamriel has many Altmer scholars, traders and travelers, and no fewer of them come from Auridon despite the difference in population between it and Alinor.  
 <img src="https://i.imgur.com/2yDlxE9.png" width=25% height=25%>
@@ -12,29 +11,31 @@ The Auridoni are the Altmer living on the second largest island of the Summerset
   <tr>
     <th rowspan="2">Aedric Lineages</td>
     <td>
-      &bull; Rulers with poor Education Traits, such as Misguided Warrior or Tough Soldier are greatly distrusted.
+      &bull; Rulers with poor Education Traits, such as Misguided Warrior or Tough Soldier are <b>greatly</b> distrusted.
       <br>&bull; Unlocks the Ceremoniarchic and Feudal Government types for Autocratic Rulers
       <br>&bull; Gain Renown when constructing and upgrading Temple Holdings.
-      <br>&bull; Marriage Acceptance towards other Cultures: -50
-      <br>&bull; Marriage Acceptance towards cultures of a different heritage: -100
+      <br>&bull; Marriage Acceptance towards other Cultures: <b>-50</b>
+      <br>&bull; Marriage Acceptance towards cultures of a different heritage: <b>-100</b>
       <br>&bull; Very unlikely to arrange Marriages outside their own culture
       <br>&bull; The Renown cost to Disinherit or Denounce relatives scales based on their Purity, Sins, and Virtues
       <br>&bull; Characters of this Culture are more likely to Disinherit or Denounce relatives based on their Purity
       <br>&bull; Disinherited characters of this Culture are more likely to leave same Culture Courts, becoming Wanderers
+      <br>&bull; Level of Devotion Impact: <b>+50%</b>
+      <br>&bull; Level of Fame Impact: <b>-50%</b>
+      <br>&bull; Tyranny Loss: <b>-75%</b>
     </td>
   </tr>
   <tr>
-    <td><i>"We are the descendants of the Aedra themselves and to live anything less than perfect lives is to dishonour our ancestors. We have built an elaborate court culture and ceremonies based on our connections to the ancient spirits."</i></td>
+    <td><i>"We are the descendants of the Aedra themselves and to live anything less than perfect lives is to dishonor our ancestors. We have built an elaborate court culture and ceremonies based on our connections to the ancient spirits."</i></td>
   </tr>
   <tr>
     <th rowspan="2">Philosopher Culture</td>
     <td>
-      &bull; +5% Cultural Fascination Progress per Learning Education trait level
-      <br>&bull; +10% Cultural Fascination Progress if Culture Head is Scholar
-      <br>&bull; Children are 3 times more likely to gain the Pensive trait
-      <br>&bull; Children are 3 times less likely to gain the Rowdy trait
-      <br>&bull; +20% Monthly Learning Lifestyle Experience
-      <br>&bull; +1 Learning per Level of Fame
+      &bull; Children are 3 times <b>more</b> likely to gain the Pensive trait
+      <br>&bull; Children are 3 times <b>less</b> likely to gain the Rowdy trait
+      <br>&bull; Learning Education Traits and the Scholar Trait also give Cultural Fascination Progress
+      <br>&bull; Learning per Level of Fame: <b>+1</b>
+      <br>&bull; Monthly Learning Lifestyle Experience <b>+20%</b>
     </td>
   </tr>
   <tr>
@@ -43,8 +44,9 @@ The Auridoni are the Altmer living on the second largest island of the Summerset
   <tr>
     <th rowspan="2">Maritime Mercantilism</td>
     <td>
-      &bull; Coastal Holdings in Coutnies of this Culture provide an additional +10% Tax
-      <br>&bull; The Tradeport line of Buildings can be constructed one Era early
+      &bull; The Tradeport line of Buildings can be constructed one Era early
+      <br>&bull; Coastal Holdings in Counties of this Culture provide an additional <b>+10%</b> Tax
+      <br>&bull; Republic Vassal Opinion: <b>+10</b>
     </td>
   </tr>
   <tr>
@@ -59,7 +61,7 @@ The Auridoni are the Altmer living on the second largest island of the Summerset
       <br>&bull; Magically disrupted Claimants cannot press their claims against Rulers of this Culture
       <br>&bull; Positive Arcana Affinity and Student of Magicka Traits are more valued
       <br>&bull; Negative Arcana Affinity Traits are looked down upon
-      <br>&bull; Cultural Fascination Progress: -10%
+      <br>&bull; Cultural Fascination Progress: <b>-10%</b>
     </td>
   </tr>
   <tr>
@@ -69,7 +71,7 @@ The Auridoni are the Altmer living on the second largest island of the Summerset
     <th rowspan="2">Coastal Defences</td>
     <td>
       &bull; Coastal Holdings in Counties of this Culture gain Fort Level, provide additional Defender Advantage and takes longer to Raid
-      <br>&bull; Coastal Holdings in Counties of this Culture Provide +10% Levies.
+      <br>&bull; Coastal Holdings in Counties of this Culture Provide <b>+10%</b> Levies.
     </td>
   </tr>
   <tr>
