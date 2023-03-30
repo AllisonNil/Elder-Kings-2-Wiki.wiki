@@ -1,0 +1,4 @@
+## Description
+"The Mage-Lords that settled the lands beyond the Chi-lani came late into the fold of Resdayn, and long endured with their own traditions and sometimes bizarre customs. Refusing to part with meritocratic rule by the strongest mages, the tower-building sages eventually formed House Telvanni, which joined the other Dunmeri Houses under several provisions and exemptions. Even now, the Dunmer of the north-east are a curious lot, prone to paranoia and almost eremitical bouts of secretiveness, exotic and unknown even to their fellow elves, and laissez-faire with regards to cultural norms sacred to their kin."
+
+<img src="https://i.imgur.com/F3ajPuK.png" width=33%>
