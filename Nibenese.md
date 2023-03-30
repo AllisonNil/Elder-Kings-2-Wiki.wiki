@@ -1,0 +1,4 @@
+## Description
+"Defined by their relationship with the great Niben River, the Nibenese are a highly diverse people said to 'worship a thousand gods, and perform myriads of rituals'. The region of Nibenay is the breadbasket of Cyrodiil, its floodplains supporting the province's great population centers through paddy rice farming and massive irrigation works. Shrouded in jungles, like most of southern Tamriel, the southern reaches of Nibenay are crisscrossed by mighty rivers and lakes. Due to their traditional dominion over the Niben River and its many tributaries, the Nibenese have a penchant for trade. Their vibrant culture, which draws great inspiration from their ancient Ayleid overlords, is marked by demonstrations of spirituality and magicka. Home to city-states that rival those of Colovia, the rulers of Nibenay are known to sponsor arcane scholars and be renowned mages themselves."
+
+<img src="https://i.imgur.com/kYSAJfL.png" width=33%>
