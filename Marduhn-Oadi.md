@@ -1,0 +1,4 @@
+## Description
+"The People of the Swamp Ports are among the most industrious and ruthless of the Dunmer, having prospered through callous and indomitable exertion of their wills against the rich but hostile frontier of Tearmarsh, and the Argonians south of its borders alike. Ruling the land from large, but remote estates between large tracts of wetland plantations, the Marduhn-Oadi emphasize knowledge of one's own place and the duties and privileges that come with it. Most of these folk owe allegiance, one way or another, to House Dres, which acts as a loud and confident voice to their common interests."
+
+<img src="https://i.imgur.com/78me5ET.png" width=33%>
