@@ -3,7 +3,6 @@
 
 <img src="https://i.imgur.com/vHewCXI.png" width=33%>
 
-
 ## Traditions
 <table>
   <tr>
