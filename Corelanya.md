@@ -4,11 +4,11 @@
 <img src="https://i.imgur.com/YBom3eM.png" width=33%>
 
 ## Dead Culture
-Corelanya starts as a Dead Culture but can be revived with the decision "Found a new culture in the Alik'r", or the equivalent decision for any of their Nativity Regions. The requirements to found a Culture in the Alik'r are; Have the <b>Scholar</b> trait, have a <b>Level of Fame of Exalted among Men (4)</b> or above, have a <b>Kingdom Rank</b> title or higher, <b>completely control</b> the Alik'r <b>Nativity Region</b>, and have <b>at least one County</b> in the Alik'r be a <b>Culture of Aldmeri Heritage</b>.
+Corelanya starts extinct but can be revived with the decision "Found a new culture in the Alik'r" or the equivalent decision for any of their Nativity Regions. The requirements to found a culture in the Alik'r are; Have the <b>Scholar</b> trait, have a Level of Fame of <b>Exalted among Men (4)</b> or above, have a <b>Kingdom Rank</b> title or higher, <b>completely control</b> the Alik'r <b>Nativity Region</b>, and have <b>at least one county</b> in the Alik'r be a <b>culture of Aldmeri heritage</b>.
 
-Upon taking the decision Corelanya will no longer be considered dead and can be spread by Aldmeri Cultures, and all counties in your realm in the Alik'r Nativity Region will convert to Corelanya.
+Upon taking the decision Corelanya will no longer be considered dead and can be spread by any Aldmeri culture, and all counties in the Alik'r within your realm of your old culture will convert to Corelanya.
 
-If your Capital is in the Alik'r; Yourself, all Courtiers of your Dynasty, and your Capital <i>(even when not Aldmeri)</i> will also convert to Corelanya.
+If your capital is in the Alik'r; Yourself, all courtiers of your dynasty, and your capital <i>(even when not Aldmeri)</i> will also convert to Corelanya.
 
 ## Traditions
 <table>
