@@ -9,7 +9,7 @@ Cultures in EK2 belong to nativity regions, this new system modifies cultural co
 * [Alinori](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Alinori)
 * [Auridoni](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Auridoni)
 * [Balfieri](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Balfieri)
-* [Corelanyan](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Corelanya)
+* [Corelanya](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Corelanya)
 
 ### Argonian
 * [Hleel](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Hleel)
