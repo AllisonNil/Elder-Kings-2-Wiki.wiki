@@ -6,20 +6,6 @@
 * [Adamantine Auri-El](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Adamantine-Auri–El)
 * [Malada](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Malada)
 
-### Marukhatism
-* [Alessian Order](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Alessian-Order)
-* [Temple of the One](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Temple-of-the-One)
-
-### Nedic-Nordic Beliefs
-* [Imperial Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Imperial-Cult)
-* [Nordic Pantheon](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Nordic-Pantheon)
-* [Breton Rite](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Breton-Rite)
-* [Redguard Creed](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Redguard-Creed)
-* [Cult of Heroes](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cult-of-Heroes)
-* [Reman Mysteries](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Reman-Mysteries)
-* [Thousand Cults](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Thousand-Cults)
-* [Nedic Sect](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Nedic-Sect)
-
 ### The Pact
 * [Green Pact](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Green-Pact)
 * [Vinedusk Exemptions](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Vinedusk-Exemptions)
@@ -29,6 +15,20 @@
 ### Trinimac Worship
 * [Trinimac Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Trinimac-Cult)
 * [Vosh Rakh](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Vosh-Rakh)
+
+### Marukhatism
+* [Alessian Order](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Alessian-Order)
+* [Temple of the One](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Temple-of-the-One)
+
+### Nedic-Nordic Beliefs
+* [Nedic Sect](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Nedic-Sect)
+* [Thousand Cults](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Thousand-Cults)
+* [Nordic Pantheon](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Nordic-Pantheon)
+* [Imperial Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Imperial-Cult)
+* [Cult of Heroes](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cult-of-Heroes)
+* [Reman Mysteries](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Reman-Mysteries)
+* [Breton Rite](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Breton-Rite)
+* [Redguard Creed](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Redguard-Creed)
 
 ### Yoku Traditions
 * [Satakal](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Satakal)
@@ -46,24 +46,24 @@
 * [Ternion Totems](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ternion-Totems)
 
 ### Bretic Religion
+* [Druidic Circles](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Druidic-Circles)
 * [Beldama Wyrd](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Beldama-Wyrd)
 * [Glenmoril Wyrd](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Glenmoril-Wyrd)
-* [Druidic Circles](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Druidic-Circles)
 * [Forgotten Gods](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Forgotten-Gods)
 
 ### Dwemeri Science
 * [Golden Tones](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Golden-Tones)
 
 ### Necromancy
-* [Worm Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Worm-Cult)
 * [Ideal Masters](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ideal-Masters)
+* [Worm Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Worm-Cult)
 
 ### Sithis Worship
 * [Ixtaxh-thtithil-meht](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ixtaxh–thtithil–meht)
 * [Coiled Path](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Coiled-Path)
 * [Brotherhood of Seth](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Brotherhood-of-Seth)
 
-### Star Worship
+### Aetherial
 * [Celestial Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Celestial-Cult)
 
 ### Stone Worship
@@ -88,6 +88,21 @@
 * [Scions of Lamae Bal](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Scions-of-Lamae-Bal)
 
 ## Daedric
+### Reach Beliefs
+* [Old Gods](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Old-Gods)
+* [Hircine Coven](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Hircine-Coven)
+* [Malacath Coven](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Malacath-Coven)
+* [Namira Coven](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Namira-Coven)
+* [Minotaur Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Minotaur-Cult)
+* [Druadach Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Druadach-Cult)
+* [Dwemer Idolatry](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Dwemer-Idolatry)
+
+### Velothi
+* [Tribunal Temple](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Tribunal-Temple)
+* [High Velothi](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/High-Velothi)
+* [Sixth House](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Sixth-House)
+* [Cantemiric Sect](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cantemiric-Sect)
+
 ### Azura Worship
 * [Cult of Azura](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cult-of-Azura)
 
@@ -106,8 +121,8 @@
 ### Malacath Worship
 * [Cult of Malacath](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cult-of-Malacath)
 * [Code of Malacath](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Code-of-Malacath)
-* [Goblin Shamanism](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Goblin-Shamanism)
 * [Brutal Breed](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Brutal-Breed)
+* [Goblin Shamanism](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Goblin-Shamanism)
 
 ### Mehrunes Dagon Worship
 * [Cult of Mehrunes Dagon](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cult-of-Mehrunes-Dagon)
@@ -130,15 +145,6 @@
 ### Peryite Worship
 * [Cult of Peryite](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cult-of-Peryite)
 
-### Reach Beliefs
-* [Old Gods](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Old-Gods)
-* [Dwemer Idolatry](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Dwemer-Idolatry)
-* [Minotaur Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Minotaur-Cult)
-* [Druadach-Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Druadach-Cult)
-* [Hircine Coven](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Hircine-Coven)
-* [Malacath Coven](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Malacath-Coven)
-* [Namira Coven](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Namira-Coven)
-
 ### Sanguine Worship
 * [Cult of Sanguine](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cult-of-Sanguine)
 * [Sanguine Mysteries](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Sanguine-Mysteries)
@@ -148,9 +154,3 @@
 
 ### Vaermina Worship
 * [Cult of Vaermina](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cult-of-Vaermina)
-
-### Velothi
-* [Tribunal Temple](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Tribunal-Temple)
-* [High Velothi](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/High-Velothi)
-* [Sixth House](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Sixth-House)
-* [Cantemiric Sect](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cantemiric-Sect)
