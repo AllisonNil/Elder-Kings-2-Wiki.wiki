@@ -1,10 +1,13 @@
-# Nativity Regions
+# Cultural Mechanics
 <p align="center">
 <img src="https://i.imgur.com/7wOYQ97.png" width="75%">
 </p>
-Cultures in EK2 belong to nativity regions, this new system modifies cultural conversion speed dependent on whether the culture is native to that region. A cultures nativity regions are shown in the innovation tab at the beginning. There are two exceptions to this system those being, migratory cultures who have no native region but can diverge to become native, and dead cultures who though maybe native to a region cannot spread their culture.
 
-# Cultures
+See the official [Crusader Kings III Community Wiki](https://ck3.paradoxwikis.com/Culture) for mechanics and information relating to culture not introduced by Elder Kings 2.
+
+Cultures in Elder Kings 2 belong to "nativity regions". The nativity regions of a culture are shown in the "Merethic Era" section of the innovation tab. There are three types of nativity a culture can have; being native to at least one nativity region, being a "migratory culture", or being a "dead culture". You can only promote a culture where it is native, and it is easier to promote your culture in a province where the current majority is not native. Migratory cultures aren't native to any region but can be spread anywhere on the map, at greater difficulty than natives. A dead culture can not be spread anywhere by anyone unless they are revived; see any dead culture below for further explanation on how to revive that culture, if it can be revived.
+
+# List of Cultures
 ### Aldmeri
 * [Alinori](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Alinori)
 * [Auridoni](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Auridoni)
