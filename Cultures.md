@@ -28,7 +28,7 @@ Cultures in Elder Kings 2 belong to "nativity regions". The nativity regions of 
 * [Skaal](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Skaal)
 * [Eastmarcher](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Eastmarcher)
 * [Westholder](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Westholder)
-* [Cyro-Nordic](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cyro-Nordic)
+* [Cyro-Nordic](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cyro–Nordic)
 
 ### Ayleid
 * [Saliache](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Saliache)
@@ -54,7 +54,7 @@ Cultures in Elder Kings 2 belong to "nativity regions". The nativity regions of 
 
 ### Chimeri
 * [Chimeri](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Chimeri)
-* [Chimeri-quey](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Chimeri-quey)
+* [Chimeri-quey](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Chimeri–quey)
 * [Cantemiric](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cantemiric)
 
 ### Cyrodiilic
@@ -69,11 +69,11 @@ Cultures in Elder Kings 2 belong to "nativity regions". The nativity regions of 
 * [Dremora](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Dremora)
 
 ### Dunmeri
-* [Gah-Julani](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Gah-Julani)
-* [Armun-Ani](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Armun-Ani)
+* [Gah-Julani](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Gah–Julani)
+* [Armun-Ani](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Armun–Ani)
 * [Chuzei](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Chuzei)
 * [Chi Adduni](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Chi-Adduni)
-* [Marduhn-Oadi](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Marduhn-Oadi)
+* [Marduhn-Oadi](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Marduhn–Oadi)
 * [Ashlander](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ashlander)
 
 ### Dwemeri
@@ -108,11 +108,11 @@ Cultures in Elder Kings 2 belong to "nativity regions". The nativity regions of 
 ### North Nedic
 * [Reachfolk](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Reachfolk)
 * [Galen](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Galen)
-* [Ket-Keptu](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ket-Keptu)
+* [Ket-Keptu](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ket–Keptu)
 * [Duraki](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Duraki)
-* [Men-of-Kreath](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Men-of-Kreath)
+* [Men-of-Kreath](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Men–of–Kreath)
 * [Rontha](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Rontha)
-* [Men-of-Karth](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Men-of-Karth)
+* [Men-of-Karth](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Men–of–Karth)
 
 ### South Nedic
 * [Nedic](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Nedic)
@@ -130,7 +130,7 @@ Cultures in Elder Kings 2 belong to "nativity regions". The nativity regions of 
 * [Tsaesci](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Tsaesci)
 * [Jaegi](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Jaegi)
 * [Ilniviri](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ilniviri)
-* [Rim-Man](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Rim-Man)
+* [Rim-Man](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Rim–Man)
 
 ### Yokudan
 * [Yokudan](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Yokudan)
