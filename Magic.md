@@ -1,4 +1,4 @@
-Elder Kings 2 adds a spellcasting system to CK3 using Magicka as a resource and allows the player to perform arcane feats. Magic is accessible from the spellbook, and is split between spells and rituals. Spells have an up-front magicka cost with immediate effects, while rituals have a monthly magicka cost for passive modifiers when active.
+Elder Kings 2 adds a spellcasting system to CK3 using Magicka as a resource. Magic is accessible from the Spellbook by right-clicking on your target, and is split between Spells and Rituals. Spells have an up-front Magicka cost with immediate effects, while Rituals have a monthly Magicka cost for passive modifiers when active.
 
 **This page is WIP**
 
@@ -61,9 +61,41 @@ Elder Kings 2 adds a spellcasting system to CK3 using Magicka as a resource and 
 | Raise Dead | Unlocked by the Necromancer trait | Summons a regiment of 100/200/300/400/500 Risen Dead; Skirmisher Men-at-Arms | 30/57/81/102/120 |
 
 ## Rituals
-All rituals are unlocked by the novice Lifestyle Perks
+* All rituals are unlocked by the novice Lifestyle Perks
 #### Conjuration
 | Name  | Magicka Upkeep |  Effects |
 | ------------- | ------------- | ------------- |
-| temp | -0.5 | +5 Prowess |
-| temp | -1.0 | +10 Prowess |
+| Bound Weapon | -0.5 | +5 Prowess |
+| Bound Armor | -1.0 | +10 Prowess |
+
+#### Destruction
+| Name  | Magicka Upkeep |  Effects |
+| ------------- | ------------- | ------------- |
+| Elemental Cloak | -1.0 | +5% Enemy Fatal Casualties |
+| Empower Mages | -1.5 | +5% Pursuit for Mage Men-at-Arms |
+
+#### Alteration
+| Name  | Magicka Upkeep |  Effects |
+| ------------- | ------------- | ------------- |
+| Shield | -0.5 | -5% Friendly Fatal Casualties |
+| Swift Swim | -1.0 | +30% Naval Speed |
+| Feather | -1.0 | +30% Movement Speed |
+| Oakflesh | -1.5 | -20% Friendly Fatal Casualties |
+
+#### Illusion
+| Name  | Magicka Upkeep |  Effects |
+| ------------- | ------------- | ------------- |
+| Rally | -0.5 | +10% Levy Reinforcement Rate |
+| Invisibility | -1.0 | +3 Intrigue, +1% Personal Scheme Power, +5% Personal Success Scheme Chance, +1 Hostile Scheme Resistance |
+
+#### Restoration
+| Name  | Magicka Upkeep |  Effects |
+| ------------- | ------------- | ------------- |
+| Fortify Diplomacy | -0.5 | +2 Diplomacy |
+| Fortify Martial | -0.5 | +2 Martial |
+| Fortify Stewardship | -0.5 | +2 Stewardship |
+| Fortify Intrigue | -0.5 | +2 Intrigue |
+| Fortify Learning | -0.5 | +2 Learning |
+| Fortify Prowess | -0.5 | +2 Prowess |
+| Fortify Arcana | -0.5 | +2 Arcana |
+| Resist Disease | -0.5 | Huge Disease Resistance Boost |
