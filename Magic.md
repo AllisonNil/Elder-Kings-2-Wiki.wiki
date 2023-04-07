@@ -28,12 +28,12 @@ To do: set up table for what each spell does, categorized by the schools of magi
     <th>Summon Familiar</th>
     <td>Novice</td>
     <td><i>WIP</i></td>
-    <th>Summon Familiar</th>
+    <th>Inflict Wounds</th>
     <td>Novice</td>
     <td><i>WIP</i></td>
-    <th>Summon Familiar</th>
+    <th>Dispel</th>
     <td>Novice</td>
-    <td><i>WIP</i></td>
+    <td><i>Removes the effect of hostile Spells cast upon you</i></td>
   </tr>
   <tr>
     <th>Summon Familiar</th>
