@@ -1,4 +1,6 @@
-Elder Kings 2 adds a number of new artifacts to the existing CK3 artifact system, including unique ones relevant in lore such as Daedric artifacts as well as generic ones which simply relate to the world of Nirn. This is a list of the artifacts that come from EK2, for a list of vanilla artifacts see: https://ck3.paradoxwikis.com/Artifacts
+Elder Kings 2 adds a number of new artifacts to the existing artifact system. This includes both lore-relevant artifacts such as the Daedric Artifacts, the Ruby Throne, or the Crown of Verity as well as generic artifacts which relate to the world of Nirn. For a list of vanilla artifacts see the official [Crusader Kings III Wiki.](https://ck3.paradoxwikis.com/Artifacts)
+
+# This page is WIP
 
 ## Artifacts
 * Unique Artifacts
