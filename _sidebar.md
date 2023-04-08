@@ -1,23 +1,23 @@
 Directory for the EK2 Wiki
 
-[Decisions](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Decisions)
-
-[Artifacts](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Artifacts)
-
-[Magic](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Magic)
-
-[High Kingdoms](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/High-Kingdoms)
-
-[Interesting Characters](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Interesting-Characters)
+[Artifacts](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Artifacts) #WIP
 
 [Cultures](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cultures)
 
-[Religions](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Religions)
+[Decisions](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Decisions) #WIP
 
-[Innovations](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Innovations)
+[High Kingdoms](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/High-Kingdoms) #WIP
 
-[Special Buildings](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Special-Buildings)
+[Innovations](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Innovations) #WIP
 
-[Men-at-Arms](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Men-at-Arms)
+[Interesting Characters](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Interesting-Characters) #WIP
+
+[Magic](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Magic)
+
+[Men-at-Arms](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Men-at-Arms) #WIP
 
 [Patchnotes](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes)
+
+[Religions](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Religions) #WIP
+
+[Special Buildings](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Special-Buildings) #WIP
