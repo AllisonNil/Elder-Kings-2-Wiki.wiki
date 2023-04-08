@@ -69,7 +69,7 @@ Elder Kings 2 adds a spellcasting system to CK3 using Magicka as a resource. Mag
 
 #### Destruction
 | Name | Level | Effects | Magicka Upkeep |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 | Elemental Cloak | Journeyman | +5% Enemy Fatal Casualties | -1.0 |
 | Empower Mages | Master | +5% Pursuit for Mage Men-at-Arms | -1.5 |
 
