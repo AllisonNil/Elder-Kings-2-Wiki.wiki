@@ -1,11 +1,11 @@
-## Version: 0.11.2a Hotfix "Topal the Pilot"
+## Version: 0.11.2a Hotfix "Topal the Pilot" (28/Feb/2023)
 **Fixes:**
 - Fixed broken dynasty localization
 - Fixed spells scaling incorrectly when using a court mage
 - Fixed aging modifiers not getting cleared after getting the graceful aging dynasty perk
 - Having too many modifiers or traits on a character will no longer overflow the UI
 
-## Version: 0.11.2 "Topal the Pilot"
+## Version: 0.11.2 "Topal the Pilot" (25/Feb/2023)
 **Fixes:**
 - Resolved the constant crashing issue introduced with the 'Topal the Pilot' 0.11 update
 - As a consequence, the Parliament of Bugs ability to murder rivals without consequence has been removed for now, to be reintroduced if we can manage it otherwise
@@ -38,7 +38,7 @@
 **New:**
 - 20+ Community made Coat of Arms added for dynasties and titles
 
-## Version: 0.11.1 "Topal the Pilot"
+## Version: 0.11.1 "Topal the Pilot" (21/Feb/2023)
 **Fixes:**
 - Fixed wrongly assigned Crime Doctrines for most Daedric Faiths
 - Fixed missing Legitimized Bastard trait for a few Bastards that should have been considered Legitimized
@@ -128,7 +128,7 @@
 - Made Khajiiti faith Daedra crime doctrines more nuanced
 - Made Reach faith Daedra crime doctrines more nuanced
 
-## Version: 0.11 "Topal the Pilot"
+## Version: 0.11 "Topal the Pilot" (5/Feb/2023)
 **New:**
 * As a vampire or lycanthrope, you may now turn a character into one via interaction
 * A character can now secretly be a lycanthrope (disguised as the irritable trait)
@@ -299,14 +299,14 @@ General traditions:
 * Various missing trigger localization fixed, like "must\_lead\_army" for certain spells
 * Various minor bugfixes, spelling mistakes
 
-## Version: 0.10.3 "Manifest Metaphors"
+## Version: 0.10.3 "Manifest Metaphors" (30/Dec/2022)
 **Fixes:**
 * Goblin, Bandit and Undead Crisis Factions now only target top level liege.
 * Crisis Factions can no longer spawn in the player capital (preventing game overs).
 * Bandit Factions actually push their demands.
 * Fixed Crisis Faction spam.
 
-## Version: 0.10.2 "Manifest Metaphors"
+## Version: 0.10.2 "Manifest Metaphors" (20/Dec/2022)
 **New:**
 * New possible targets for the hunting decision, among them Grahls, Haj Mota, Dunerippers and many more
 * Added missing nicknames to lore characters
@@ -325,7 +325,7 @@ General traditions:
 * Minor history fixes
 * Various minor fixes
 
-## Version: 0.10.1 "Manifest Metaphors"
+## Version: 0.10.1 "Manifest Metaphors" (17/Dec/2022)
 **New:**
 * Added facial hair based off the Shogunate Mod
 
@@ -348,7 +348,7 @@ General traditions:
 * Fix for Good and Bad Daedra pantheons requiring specific Tenets.
 * Various minor fixes.
 
-## Version: 0.10 "Manifest Metaphors"
+## Version: 0.10 "Manifest Metaphors" (16/Dec/2022)
 **New:**
 * Reduced the startup error.log from ~2700 errors to ~0. (Yes, zero.)
 * Old Life and New Life Festival are upon us!
@@ -467,7 +467,7 @@ Becoming a Saint also allows you to change a virtue or sin of your faith
 * Various Adjacency Fixes
 * Many more fixes
 
-## Version: 0.9.3 Update
+## Version: 0.9.3 Update (20/Nov/2022)
 **New:**
 * Better Arcana tooltip.
 - Now shows the magic lifestyle perks of a character
@@ -528,7 +528,7 @@ Becoming a Saint also allows you to change a virtue or sin of your faith
 * Various Localization Fixes
 * Various Locator Fixes
 
-## Version: 0.9.2 Hotfix
+## Version: 0.9.2 Hotfix (14/Nov/2022)
 **New:**
 * Ruler Designer reworked.
 - You now start in a prison, like in every good TES game.
@@ -591,7 +591,7 @@ Becoming a Saint also allows you to change a virtue or sin of your faith
 * Various localization fixes
 * Various other tweaks
 
-## Version: 0.9.1 Hotfix
+## Version: 0.9.1 Hotfix (13/Nov/2022)
 **New:**
 * Creating the Empire of Tamriel now starts 3E
 * Khajiit Patron Trait Icons have been added
@@ -632,4 +632,16 @@ Becoming a Saint also allows you to change a virtue or sin of your faith
 * Placeholder Wasteland north of Solstheim removed
 * Infinite Khajiit Tail Fix
 
-## Version: 0.9.0 "Dawn" Update (Release)
+## Version: 0.9.0 "Dawn" Update (11/Nov/2022)
+* A highly detailed map of Tamriel at roughly 2/3 the size of the vanilla map.
+* All 10 playable races from the main games + more, like Tsaesci, Lilmothiit, Goblins, Kothringi...
+* Custom Feature: Magic
+* Custom Feature: Vampires
+* Culture: Nativity Zones
+* Religion: Pantheons and Patrons, Dynamic Holy Sites
+* War: Might makes Right
+* New Governments: Autocracy, Pirates, Altmer Ceremoniarchy, Mane Hierocracy, Academy (Unplayable), Military Order (Unplayable)
+* Succession Type: Nordic Moot Elective
+* Traits: Birthsigns
+* Traits/Appearance: Khajiit Furstock and Moonphases
+* and much more
