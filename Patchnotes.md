@@ -1,3 +1,229 @@
+## Version: v.0.12 'Eye of Magnus' (07/May/2023)
+Elder Kings II v.0.12 'Eye of Magnus'
+
+**REQUIRES A NEW SAVE**
+
+**New:**
+
+AI Magic:
+- The AI is now able to cast magic and use rituals
+- The AI will now spend perk points in the Magic lifestyles
+- Court Mages now gain Magic lifestyle XP over time
+Necromancy:
+- New Dark Arts Lifestyle added, containing the new Necromancy Lifestyle tree
+- 4 new Necromancy spells - Summon Undead Knight, Leech Health, Claim Corpse and Curse of Undeath
+- Necromancy rituals
+- Becoming a Necromancer is now an event chain, not merely a decision. Requirements adjusted
+- Becoming a Lich now triggers an event with risk involved, not merely a decision. Requirements adjusted
+- Necromancers may now be so in secret
+- Many new events dealing with Necromancy
+Other Magic Additions:
+- New coping trait: Experimentalist
+- Mannimarco, Chiluk the Ancient, Keerasa the White-Queen and Divayth Fyr now start with some magic event troops
+Dead Culture Revival:
+- When starting as a Dwemer, Falmer or Betrayed ruler using the Ruler Designer, an event pops up giving you the option of making the culture lose Dead Culture
+Culture Hybridisation:
+- Cultures of the same species (humans with humans, elves with elves) may now form cultural hybrids (Integration of submod)
+Pariah Folk:
+- Pariah Folk mechanic added, applying to Orcs, Goblins and the Betrayed
+- Pariah vassals at game start given Cultural Rights
+- New game concepts to explain these mechanics
+Daedric Race:
+- The new Daedric Race innovation replaces Dead Culture for Dremora
+- This specifies that Dremora cannot be "revived" like other Dead Cultures
+- Cultures with this innovation may be targeted similarly to Pariahs, except Daedric Race cannot be lost
+Aetherial religion:
+- Magna-Ge religion renamed to Aetherial
+- New faiths added: Magna-Ge, Magnus Cult, Scaled Court
+- These may appear as heresies for Celestial Cult (Magna-Ge, Scaled Court) or Breton Rite/Bretic faiths (Magnus Cult)
+Meridia religion:
+- New faith added: Ilpenada, for Daedraphile Ayleids
+- Cult of Meridia Ayleids set to Ilpenada
+Azura religion:
+- New faith added: Order of the Hidden Moon
+- Ashen Scar county set to Order of the Hidden Moon
+The Deep religion:
+- Deep Ones religion renamed to The Deep
+- New faith added: Temple of Xrib, for the Betrayed
+Hist religion:
+- New Living Law pantheon added, for the Lilmothiit Living Law faith
+- Unique descriptions for Living Law patrons added
+Reach religion:
+- New Old Gods pantheon added, replacing Daedric Princes with Divines Secondary Pantheon for the Old Gods faith
+Velothi religion:
+- New faith added: Tribunal Cult, with new Good Daedra Secondary Pantheon
+- Shares Head of Faith with the Tribunal Temple
+- Primarily present among Great House Dres
+- Added new icons for the Good Daedra patrons
+Nedic-Nordic religion:
+- Nedic Aedra pantheon revamped, renamed to Nedic Pantheon
+- Now unlocks Arkay, Dibella, Mara, Kynareth, Zenithar and Shezarr, with unique names
+- Faith, pantheon and patron descriptions updated
+- Faith icon changed
+Magic Tutorial:
+- It now actually exists!
+- Works like regular game advice when using the Magic lifestyle
+New cultural traditions:
+- Knight-Paladins for Falmer
+- Chaurus Husbandry and Pale Shamans for Betrayed
+- Deep Lore and Inoxidizable Metallurgy for Dwemer
+- New MaA added for these three cultures
+Other:
+- Missing God, Nordic Pantheon, Redguard Pantheon, Nedic Pantheon Secondary Pantheons added
+- Yespest variant of the Ayleid Court Room added - for now used by both Yespest and Ayleids
+- New on-map holding models for Westholder culture added
+- One new loading screen
+- Amulet of Kings added as an accessory
+- New events and artifacts for Dunmer
+- New Ahnurr and Fadomai Special Doctrine to Khajiit faiths reducing hostility with all Aedric family faiths
+- Patron trait icons to Forgotten Gods, Thousand Cults and Attrebus (should he become a saint)
+- 330+ new community made CoA for dynasties and titles
+- New community made DNA applied to some characters
+- New icons for all EK innovations
+- New icons for some MaA
+- New icons for some traditions
+- 36 Coat of Arms assets for Argonians ported over and adapted from EK1
+- Elegance of the Empire assets accounted for
+- Several new assorted events added
+- Added a lot of new tooltips to better explain various EK2 mechanics
+
+**Changes:**
+
+Faith Hostility:
+- Faith hostility made clearer by adding tooltips to every relevant factor explaining their impact
+- Cut Sins and Virtues from the calculation to simplify it
+- Game concepts related to Faith Hostility updated to better explain how the calculation works
+- Faiths with a Daedra as part of their pantheon now gets reduced hostility with Daedric Monolatrist faiths dedicated to that Daedra
+- Daedra Doctrines of all faiths reworked to make their view of the individual Daedra more nuanced. The base stance is now Shunned rather than Criminal
+Missing God Doctrine:
+- The Missing God doctrine no longer unlocks Shezarr as a patron or makes it a sin. The faith hostility effect remains as before.
+- Instead, the following pantheons unlock it directly: Nedic Aedra, Living Law, Old Gods
+- Totemism, Nordic Pantheon and Thousand Cults pantheons unlock their own versions (Fox/Shor and Cult of the Missing)
+- Missing God: Falling out of Favour renamed to Missing God: Respected
+- Since it no longer directly unlocks Shezarr, certain faiths have had their view on the Missing God edited:
+- *Hero Cult, Reman Mysteries, Sanguine Mysteries and all Velothi faiths now set to Respected*
+- *Thousand Cults, Totemism, Ternion Totems and all Reach faiths set to Worshipped*
+- As a consequence of this, Imperial Cult no longer has the Shezarr patron
+- Adding a pantheon containing Shezarr or an equivalent (Fox/Shor, Cult of the Missing) now requires setting Missing God to Worshipped
+- Meanwhile, the Aedra and Magnus pantheon doctrines require setting Missing God to Forbidden
+- New custom names/descriptions for the Shezarr patron added (Lorkhan, Sheor, Tseol, version of Lorkh for Nedic Aedra)
+Orsinium:
+- Denizens of Lost Orsinium innovation replaced by a tradition, given to Mountain Orcs but available to other Orc cultures too
+- Reduced costs of Orsinium special building
+- Updated tooltips for Orsinium special building to better explain how it works
+- The Greater Orsinium decision now integrates completely controlled kingdom titles as de jure
+Falmer, Betrayed, Dwemer:
+- Falmer now native to all of Skyrim+Solstheim, except Karth
+- Dwemer now native to Velothis Mountains, Dark Water, White River and Karth alongside Vvardenfell
+- Betrayed remains Migratory
+- Betrayed given Disorganized Military, gains new Crag Warfare innovation instead unlocking unique MaA
+- Updated culture and faith descriptions for Falmer and Betrayed. Added missing language description for Falmeris
+Magic:
+- Rituals are now tied to unlocking perks, each Magic Lifestyle tree now contain an additional three perks
+- Rituals now have a 1 year cooldown so they cannot be immediately enabled and disabled again
+- Rebalance of spell and ritual effects and Magicka costs
+- Rework of available spells and rituals, some added, changed or cut where they overlapped too much
+- Magic Lifestyle XP gain is now capped at +40%, like other Lifestyles
+- Magic Pragmatic Focus renamed Thaumaturgic
+- Aptitude calculation for Court Mages reworked
+- Court Mage position now gives +1 Arcana
+Necromancy:
+- Adjusted view on Necromancy and Undead for several faiths
+- New trait icon for Undead
+- Mastery over Undeath tenet reworked
+- Mannimarco doctrine renamed to King of Worms
+- King of Worms doctrine icon resized
+- Lamae Bal doctrine renamed to Blood Matron
+Other:
+- Reform Military decision now only requires finishing two Military Lifestyle trees, but requires high prestige level
+- Removed age as a factor for marriage acceptance to avoid very long lived characters going "help I'm growing old, pls marry me" and always accepting offers
+- Introduced new blockers on AI behaviour for isolationist cultures, which should reduce them marrying outside their heritage. Especially so for Pariahs
+- Visit Orphanage decision now shows the requirements for adoption
+- Reduced cooldown for recruiting a priest knowing your liturgical language from 5 years to 1
+- Shadowscale content is now also available to Amber Hist faiths
+- Occultist trait and content surrounding it has been cut (it didn't work properly and nobody really knew what it was meant to be/wanted to work on it)
+- Council of the Eight and content surrounding it has been cut (it didn't work properly and nobody really knew what it was meant to be/wanted to work on it)
+- Imperial Cult, Redguard Creed, Breton Rite, Thousand Cults and Cult of Heroes now share Head of Faith
+- When creating a new faith, Bretic Traditions, Spirits of the Reach and Ahnurr and Fadomai Special Doctrines are now kept
+- Cut Clan-Mothers tenet (redundant beside the innovation of the same name)
+- Black Marsh Materials innovation moved from Unification Wars innovation era to Early Interregnum
+- Update of Daedric Cult faiths Sins and Virtues
+- Updated effects of some patron traits
+- Updated desc for Green Pact patrons
+- Reduced base piety cost of Daedra Doctrines somewhat
+- Also reduced piety cost multiplier from changing faith doctrines in general by 0.25
+- Dawn Court faith given the Divines Secondary Pantheon with Akatosh, Mara and Stendarr to show its syncretism with Imperial Cult
+- Updated requirements for most unique cultural traditions to account for hybridisation
+- Daedric Champion traits no longer gives a flat +25 Same Faith opinion, now instead considered a Virtue to their respective Daedric Monolatrisms
+- Reman Cult is no longer Imperial Cultural Identity, as most of its adherents are Ilniviri anyway
+- Sorcerous Elective candidates are now extended family of holder, not the whole dynasty (performance reasons)
+- Rework of Ohmes Khajiit furstock visuals
+- Some changes to culture parentage
+- Perena culture renamed to Hared
+- Soulbound Defenders tradition removed from Hared
+- Hared and Gemha cultures now speak the Ald Cyrod language
+- Rimmenese and Nibenu now speak the Cyrodiilic language
+- Ancestor Moth, Ni-Mohk and Alma temples are now ruled by Thousand Cult priests with the Ancestor Moth patron trait
+- Veeskhleel faith renamed to Ghost-Hist, changes to tenet and doctrine setup
+- Faith of some counties in southern Black Marsh set to Ghost-Hist
+- Keerasa the White-Queen set to Ghost-Hist
+- Changes to Satakal and Ruptga tenets
+- Some tenet icons switched around
+- Some Nibenese rulers in southern Nibenay set to Nibenu culture
+- Various history changes
+
+
+**Fixes:**
+
+- Halved AI frequency in infecting others with vampirism, hopefully containing the vampire pandemic a little
+- Fixed exposing a secret vampire making their visual age match their actual age
+- Fixed long-lived characters visually aging when becoming vampires 
+- Ravenwatch vampires are now hush hush about the whole thing
+- Fixed looking at another faith's patrons not displaying the proper icon/description
+- Fixed the AI unlocking dynasty legacies they shouldn't be able to unlock
+- Fixed Ceremoniarchy government not being able to change vassal levy/tax obligations
+- Fixed broken notification icon for available magic lifestyle perks
+- Fixed unlanded characters (and court mages) not regenerating magicka
+- Fixed Found Holy Order decision endlessly cycling through all possible names of a Daedric Prince
+- Fixed some nicknames endlessly cycling various names for the Daedric Princes
+- Fixed some characters having two patron traits
+- Accounted for Disinherited characters in Rule By Might succession
+- Fixed the Abecean islands beings considered part of the Camel region (despite no deserts)
+- Fixed Matriarchal tradition referencing vanilla cultures in its tooltip
+- Fixed icons for Champion of Hermaeus and Champion of Mehrunes not displaying properly
+- Added missing Champion traits for Mephala, Peryite, Nocturnal
+- Fixed Daedric Princes Secondary Pantheon not unlocking Mehrunes Dagon
+- Fixed Daedra Secondary Pantheon not being accounted for by Faith Hostility
+- Removed estimate of Faith Hostility with parent faith during faith creation, as the calculation is done afterwards anyway and thus won't be correct
+- The correct bonus from Level of Devotion when forming or converting to a faith with an Aspect should now be applied
+- Added Horse Archers bonus to Aspect of Cavalry
+- Fixed Khajiit version of Xylo Border Incident decision not properly reverting the old borders
+- Removed the Attrebus tasks from the Encyclopedia as some apparently found this confusing
+- Fixed tooltip saying holding more than two duchies is too many (In EK the limit is 3)
+- Cut tenet tooltips claiming to change names of Patrons (this was in reality always handled by the pantheon itself)
+- Added missing localisation for new EK terrain in combat
+- Green Pact tenet now gives bonuses in Valenwood terrains, not simply generic forest/jungle
+- Fixed issue preventing Clan-Mothers interaction from being used
+- Fixed some issues with Send to Wander interactions
+- Nords may now also use the Send to Legion interaction
+- Added a missing DLC check
+- Fixed culture tooltips for Cyrodiilic cultures not displaying Nativity Regions properly
+- Fixed a random Nibenese count being Feudal
+- Localisation using * as bullet points changed to •
+- Cut a lot of unused code from various files
+- Various minor bugfixes, errors and spelling mistakes fixed
+- Various missing localisation added
+- Various errors in character history fixed
+
+**Known Issues:**
+
+- Faith hostility numbers don't always add up correctly, in particular for the Auri-El faith
+- When forming a cultural hybrid, the new culture will not gain all innovations the hybridisation window claims it will (THIS WORKS AS INTENDED, JUST THE WINDOW INFO IS WRONG)
+- "Proclaim the Empire of Tamriel" decision does not change the year from the Second Era to the Third Era
+- Some tooltips are too large to click the button beneath them (Temporary fix: enable tooltip delay in settings)
+- The mod does not properly work when using Vulkan
+- Linux users experience crashes
+
 ## Version: 0.11.2a Hotfix "Topal the Pilot" (28/Feb/2023)
 **Fixes:**
 - Fixed broken dynasty localization
