@@ -1,3 +1,64 @@
+## Elder Kings II v.0.12.1 'Eye of Magnus'(May 28th, 2023)
+
+**New:**
+
+- When starting as a Vampire, Lycanthrope or Necromancer ruler using the Ruler Designer, an event pops up giving you the option to be so secretly
+- Added icon for Lycanthrope secret
+- New Extinct Race innovation given to Falmer and Dwemer, replacing Dead Culture. This innovation explains that these cultures cannot ever be revived, and prevent them from being revived even if they have living same-heritage relatives. The even at game start when using Ruler Designer still works as before 
+- New 'Join the Council of the Eight' decision added, letting a faith gain the shared Head of Faith with other Divines faiths. Available to faiths with the Divines, Nordic Pantheon, Redguard Pantheon, Nedic Pantheon or Cyrodiilic Cult doctrines, but without a HoF already
+
+**Changes:**
+
+- Undead Hordes no longer spawn as Ghost-Hist when not Argonian
+- Cut Hidden Moon as a potential faith for Undead Hordes
+- Undead Hordes in Atmoran heritage counties may now also sometimes be Dragon Cult faith
+- Changed Dwemer nativity region from White River to East Ghost
+- Daedric Monolatrist faiths now also get prompted to pick a patron
+- Rewrote formula for checking age equivalent to human age (for long lived races) 
+- Reenabled old age as a modifier for marriage acceptance (disabled with 0.12), using the new age equivalency formula
+- Added tooltips about requirements for Prowess, Arcana and Devotion vassal obligations
+- Gave Ivulan 'the Apostate' the Ebony Mail
+- Faiths sharing a Head of Faith now get -5 Faith Hostility with each other
+- Disallowed Lycanthropes from becoming liches
+- Removed Sanguinare Vampiris and Sanies Lupinus traits from Ruler Designer (didn't play nice with other stuff)
+
+**Fixes:**
+
+- Fixed Feudal government not accounting for some powerful vassals being children or otherwise invalid councillors when deciding who may be appointed to your council
+- Fixed Necromancy event chain sometimes not wrapping up
+- Fixed tiny clickable area for Dark Arts lifestyle
+- Fixed Ruler Designer characters not getting the correct Arcana assigned
+- Fixed Betrayed missing the Migratory innovation
+- Fixed vampire characters ageing to look old for no good reason
+- Fixed Piety/Devotion exploit with Become Lich decision
+- Fixed some errors with Become Necromancer decision requirements
+- Fixed wrong scaling magicka cost for Raise Dead
+- Fixed Betrayed and Falmer traditions being able to stack
+- Fixed Falmer culture having access to Disorganized Military innovation
+- Fixed Breton cultures having access to Mnemolichite Foci innovation
+- Fixed Mapping the Planes event giving too many options when you have many Daedra in your pantheon
+- Fixed crash issue when preset divergence names overlapped
+- Fixed a bunch of broken tradition localisation
+- Fixed court event requesting the liege host a feast when their culture has the Frugal tradition
+- Fixed Karthspire randomly becoming a tribe in 450
+- Fixed non-tribe, feudal or autocratic rulers from adopting Rule by Might succession, which messes with non-dynastic governments big time
+- Fixed marriage acceptance not checking for age equivalent to human age, simply age
+- Fixed AI being unable to use Send to Legion interaction
+- Fixed some cases of undead characters appearing in events when they shouldn't
+- Assorted spelling errors
+- Assorted minor errors
+
+
+**Known Issues:**
+
+- Curse of Undead spell does not work when used on a county held by a vassal ruler
+- Faith hostility numbers don't always add up correctly, in particular for the Auri-El faith
+- When forming a cultural hybrid, the new culture will not gain all innovations the hybridisation window claims it will (THIS WORKS AS INTENDED, JUST THE WINDOW INFO IS WRONG)
+- "Proclaim the Empire of Tamriel" decision does not change the year from the Second Era to the Third Era
+- Some tooltips are too large to click the button beneath them (Temporary fix: enable tooltip delay in settings)
+- The mod does not properly work when using Vulkan
+- Linux users experience crashes
+
 ## Version: v.0.12 'Eye of Magnus' (07/May/2023)
 Elder Kings II v.0.12 'Eye of Magnus'
 
