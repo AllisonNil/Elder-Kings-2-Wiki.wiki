@@ -21,3 +21,4 @@ Directory for the EK2 Wiki
 [Religions](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Religions) #WIP
 
 [Special Buildings](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Special-Buildings) #WIP
+[Style Guide and Rules](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Style-Page) #WIP
