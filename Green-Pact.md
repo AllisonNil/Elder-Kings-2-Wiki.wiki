@@ -8,7 +8,7 @@ The Green Pact is a sacred set of rules given to the Bosmer people by Y’ffre t
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">The Green Pact</td>
     <td>
       &bull; The Cannibal trait is no longer considered Criminal
       <br>&bull; Attrition taken in Jungle: -25%
@@ -21,7 +21,7 @@ The Green Pact is a sacred set of rules given to the Bosmer people by Y’ffre t
     <td><i>"Do not harm the forest. Do not eat anything made from plant life. Eat only meat. When you conquer your enemies, eat their flesh. Do not leave them to rot. Do not kill wastefully. Do not take on the shape of beasts. You are Wood Elves. Your form is sacred."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">Pastoral Isolation</td>
     <td>
       &bull; Conversion Resistance: +30%
       <br>&bull; Characters and Counties may sometimes reconvert back to this Faith if lead astray
@@ -34,7 +34,7 @@ The Green Pact is a sacred set of rules given to the Bosmer people by Y’ffre t
     <td><i>"All we want is to be left alone. Our practices are our own, and no more the business of anyone else than theirs are of ours."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">Religious Law</td>
     <td>
       &bull; Rulers with high Learning may condemn their Sinful vassals. The more Sinful a vassal is, the less Learning their ruler needs to condemn them.
       <br>&bull; Condemned vassals are considered Criminals and may have their titles revoked
