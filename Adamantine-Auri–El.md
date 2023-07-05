@@ -8,34 +8,43 @@ Born out of necessity due to the diverse population of High Rock, the adherents 
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">Path to Alaxon</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Reduce law costs by -10% for each Virtue a ruler has
+      <br>&bull; Increase law costs by +10% for each Sin a ruler has
+      <br>&bull; Vassals and Counties are less likely to join Factions against a Virtuous ruler
+      <br>&bull; Vassals and Counties are more likely to join Factions against a Sinful ruler
+      <br>&bull; Electors under elective Succession types are more likely to vote for the choice of their Liege if their Liege is Just
+      <br>&bull; Certain Might Makes Right Level of Fame requirements can be fulfilled with Level of Devotion and paid with Piety in place of Prestige
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Our proximity with the Divine requires each and everyone of us to be the best version of themselves. We all have a role to fulfil, and we all must reach perfection."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">Tax Nonbelievers</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Unlocks the Jizya Vassal Contract
+      <br>&bull; Domain Taxes (Different Faith) +20%
+      <br>&bull; Levy Reinforcement Rate (Same Faith) +25%
+      <br>&bull; Levy Reinforcement Rate (Different Faith) -25%
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Military service is for the faithful only, while a tax is levied on nonbelievers for the protection they are offered."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">Ancestor Worship</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Prestige from Level of Splendor for newborns: +100%
+      <br>&bull; Prestige from Level of Splendor when getting married: +100%
+      <br>&bull; Maximum Long Reign opinion bonus: +50%
+      <br>&bull; Characters of this faith gain an additional bonus upon successful completion of a pilgrimage
+      <br>&bull; Close Family Opinion: +5
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Our ancestors watch over us from beyond the grave, guiding us and showing us the way forward. For this we must respect and honor them."</i></td>
   </tr>
 </table>
 
@@ -46,94 +55,101 @@ Born out of necessity due to the diverse population of High Rock, the adherents 
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">Mara</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Fertility: +15% 
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Dynasty Opinion: +5
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Goddess of love, compassion, and the bounty of nature. Presides over marriage ceremonies, befitting her ancient origins as a fertility goddess."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">Auri-El</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Monthly Piety: +0.1
+      <br>&bull; Monthly Prestige: +0.5
+      <br>&bull; Same Faith Opinion: +10
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"King of the Aldmer, war-leader during the War of Manifest Metaphors, who then achieved Praxis, returning to Aetherius through the Sun, in full observance of the first of the Aldmer, so they could follow."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">Jephre</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Monthly Prestige: +0.1
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; General Opinion: +5
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"God of the Forest, the Storyteller, spirit of the "now", who made the stars sway in the wake of his symphony, turned himself into the Earth Bones and established the laws of nature for all to follow."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">Magnus</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Learning: +1
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Arcana: +2
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"God of Magic, Sun God, Sorcerer-King. Known as the Architect of Mundus, as he created the schematics and diagrams needed to construct it, but fled to Aetherius before its completion, bringing the Magna-Ge with him."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">Phynaster</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Health: Small Boost
+      <br>&bull; Monthly Piety: +0.1
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"The cult of the Hero-God of the Summerset Isles, while not formally part of the Aldmeri pantheon, still persists throughout the province and beyond. He is famous for teaching the Altmer to extend their lives a hundred more years, simply by shortening their stride."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">Syrabane</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Monthly Piety: +0.1
+      <br>&bull; Arcana: +4
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"The Aldmeri god-ancestor of magic, also known as the Warlock's God, famous for taking part in the Fall of the Sload, saved many mer from the scourge of the Thrassian Plague, through judicious use of his magical ring."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">Trinimac</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Martial: +1
+      <br>&bull; Prowess: +2 Monthly
+      <br>&bull; Piety: +0.1
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"A prominent god of early Aldmer, often depcited holding Penitent, his sword, Trinimac is known to be the champion of the Revered Ancestors. He was in the front line in the battle against Lorkhan and ripped his heart out with more than hands."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">Xarxes</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Intrigue: +1
+      <br>&bull; Learning: +1
+      <br>&bull; Monthly Piety: +0.1
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"The Ageless One, the One Who Watches, the god of secrets and hidden knowledge. He keeps track of all Aldmeri accomplishments, since the beginning of time. Xarxes whispers in our ear, encouraging us to always learn, always seek, and always discover."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">Xen</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Stewardship: +1
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Domain Taxes (Same Faith) +15% 
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"An aspect of Aurbis, like the other Aedra, he's the God of Toil, vengeance, agriculture and payment in kind. Some consider him to be a foreign god, but the Altmer worship him like any other of their ancestors."</i></td>
   </tr>
 </table>
 
@@ -141,6 +157,11 @@ Born out of necessity due to the diverse population of High Rock, the adherents 
 ### Virtues
 &bull; Generous
 <br>&bull; Diligent
+<br>&bull; Honest
+<br>&bull; Just
 ### Sins
 &bull; Greedy
 <br>&bull; Lazy
+<br>&bull; Deceitful
+<br>&bull; Arbitrary
+<br>&bull; Follower of Shezarr
