@@ -36,6 +36,10 @@
 * [Herd-Mother](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Herd–Mother)
 
 ## Aurbic
+
+### Aetherial
+* [Celestial Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Celestial-Cult)
+
 ### Akaviri Mysticism
 * [Court of Dawn's Beauty](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Court-of-Dawn's-Beauty)
 
@@ -62,9 +66,6 @@
 * [Ixtaxh-thtithil-meht](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ixtaxh–thtithil–meht)
 * [Coiled Path](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Coiled-Path)
 * [Brotherhood of Seth](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Brotherhood-of-Seth)
-
-### Aetherial
-* [Celestial Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Celestial-Cult)
 
 ### Stone Worship
 * [Ten Iron Oaths](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ten-Iron-Oaths)
