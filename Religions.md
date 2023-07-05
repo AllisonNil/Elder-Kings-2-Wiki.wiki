@@ -39,6 +39,9 @@
 
 ### Aetherial
 * [Celestial Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Celestial-Cult)
+* [Magna-Ge](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Magna-Ge)
+* [Magnus Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Magnus-Cult)
+* [Scaled Court](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Scaled-Court)
 
 ### Akaviri Mysticism
 * [Court of Dawn's Beauty](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Court-of-Dawn's-Beauty)
@@ -70,13 +73,14 @@
 ### Stone Worship
 * [Ten Iron Oaths](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ten-Iron-Oaths)
 
-### The Deep Ones
+### Deep Worship
 * [Brethren](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Brethren)
+* [Temple of Xrib](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Temple-of-Xrib)
 
 ### The Hist
 * [Hist](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Hist)
 * [Amber-Hist](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Amber–Hist)
-* [Veeskhleel](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Veeskhleel)
+* [Ghost-Hist](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ghost-Hist)
 * [Living Law](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Living-Law)
 
 ### The Sacred Paths
@@ -101,11 +105,13 @@
 ### Velothi
 * [Tribunal Temple](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Tribunal-Temple)
 * [High Velothi](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/High-Velothi)
+* [Tribunal Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Tribunal-Cult)
 * [Sixth House](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Sixth-House)
 * [Cantemiric Sect](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cantemiric-Sect)
 
 ### Azura Worship
 * [Cult of Azura](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cult-of-Azura)
+* [Order of the Hidden Moon](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Order-of-the-Hidden-Moon)
 
 ### Boethiah Worship
 * [Cult of Boethiah](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cult-of-Boethiah)
@@ -132,6 +138,7 @@
 * [Cult of Mephala](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cult-of-Mephala)
 
 ### Meridia Worship
+* [Ilpenada](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ilpenada)
 * [Cult of Meridia](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cult-of-Meridia)
 
 ### Molag Bal Worship
@@ -139,6 +146,7 @@
 
 ### Namira Worship
 * [Cult of Namira](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cult-of-Namira)
+* [Dark-Moon Dance](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Dark-Moon-Dance)
 
 ### Nocturnal Worship
 * [Cult of Nocturnal](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cult-of-Nocturnal)
