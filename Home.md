@@ -10,4 +10,4 @@ Elder Kings 2 Steam download: https://steamcommunity.com/sharedfiles/filedetails
 
 Elder Kings 2 Nexus download: https://www.nexusmods.com/crusaderkings3/mods/32
 
-Style Guide and Rules for creating new Wiki pages: 
+Style Guide and Rules for creating new Wiki pages: [Link](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Style-Page)
