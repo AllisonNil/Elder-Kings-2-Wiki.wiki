@@ -1,3 +1,38 @@
+## Elder Kings II v.0.12.2 'Eye of Magnus'(June 17th, 2023)
+
+**New:**
+
+- A handful new CoA and dynasty mottos
+
+**Changes:**
+
+- Creating a new faith with Mystical Birthright HoF now makes the player the HoF
+- Daedric Champions who already belong to a faith dedicated to their Prince will no longer be encouraged to convert to the Cult faith
+- Non-tribal rulers with a faith with the Ku-Vastei tenet may now change their government to tribal by decision
+
+**Fixes:**
+
+- Fixed crashing issue introduced with the 0.12.1 patch
+- Fixed Feudal governments being only able to appoint vassals as councillors when they don't even have vassals
+- Fixed hybridising or diverging with a culture native to Summerset not properly clearing the old nativity
+- Fixed Spellswords MaA missing its illustrations
+- Fixed Strong Communal Identity doctrine not applying any conversion malus
+- Fixed Denizens of Lost Orsinium not actually giving a culture conversion bonus within de jure Orsinium
+- Using the option to settle Orcs in Orsinium now actually converts the county to the Orc culture
+- Fixed automatically resetting your choice of patron every 5 years when using the Mnemo-li and Xero-Lyg patrons
+- Fixed Ceremoniarchy HoF being uncreatable
+- Assorted minor errors and spelling mistakes 
+
+**Known Issues:**
+
+- Curse of Undead spell does not work when used on a county held by a vassal ruler
+- Faith hostility numbers don't always add up correctly, in particular for the Auri-El faith
+- When forming a cultural hybrid, the new culture will not gain all innovations the hybridisation window claims it will (THIS WORKS AS INTENDED, JUST THE WINDOW INFO IS WRONG)
+- "Proclaim the Empire of Tamriel" decision does not change the year from the Second Era to the Third Era
+- Some tooltips are too large to click the button beneath them (Temporary fix: enable tooltip delay in settings)
+- The mod does not properly work when using Vulkan
+- Linux users experience crashes
+
 ## Elder Kings II v.0.12.1 'Eye of Magnus'(May 28th, 2023)
 
 **New:**
