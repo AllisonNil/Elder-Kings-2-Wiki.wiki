@@ -18,7 +18,7 @@ Following the loss of their homes and ancestral lands, those Ayleids who remaine
     <td><i>"The best way to prove our devotion is through the act of sacrifice. The most valuable sacrifice we can offer is the sacrifice of human life."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">Unrelenting Faith</td>
     <td>
       &bull; Members of the Clergy can serve as Commanders or Champions
       <br>&bull; Prowess: +4
@@ -29,7 +29,7 @@ Following the loss of their homes and ancestral lands, those Ayleids who remaine
     <td><i>"Our convictions are strong, and we will gladly fight and die for our faith. No matter how badly the odds are stacked against us, we shall not surrender."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name</td>
+    <th rowspan="2">Astrology</td>
     <td>
       &bull; Allows adherents to divine the stars and predict the future
       <br>&bull; Naval Speed: +25%
