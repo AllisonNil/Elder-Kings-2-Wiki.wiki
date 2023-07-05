@@ -1,6 +1,6 @@
 # Welcome to the Elder Kings 2 Wiki!
 This wiki is updated for version **0.11.2a "Topal the Pilot"**  
-Game Version: 1.8.1
+Game Version: 1.8.2
 
 Elder Kings website: https://elderkings.com/
 
