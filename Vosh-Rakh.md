@@ -8,69 +8,49 @@ The Vosh Rakh, meaning 'Blade of Courage', are a particularly radical and secret
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <th rowspan="2">War Worship</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Cildren are more likely to receive and do well in a Martial education
+      <br>&bull; Monthly Martial Lifestyle Experience: +20%
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"The Gods are in eternal battles and conflicts with one another. If we are to emulate them, and worship them as they deserve, we too have to be ready to fight."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <th rowspan="2">Struggle and Submission</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; If no Head of Faith exists, adherants gain a bonus to the Convert Faith in County Councillor Task per controlled Holy Site
+      <br>&bull; Piety and Devotion from winning Holy Wars is increased by 50%
+      <br>&bull; Characters of this Faith gain an additional bonus upon the successful completion of a Pilgrimage
+      <br>&bull; Can use Holy Wars against Faiths considered Hostile instead of Evil
+      <br>&bull; Unlocks the Religious Champion Vassal Contract
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Divine will is the source of all good, so a good existence is based on submission to that will, expressed through the struggle to enact it."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <th rowspan="2">Sanctioned False Conversions</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Conversion Resistance: +30%
+      <br>&bull; Characters and Counties may sometimes reconvert back to this Faith if led astray
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
-  </tr>
-</table>
-
-## Patrons
-<table>
-  <tr>
-    <th>Patron</th>
-    <th>Effects</th>
-  </tr>
-  <tr>
-    <th rowspan="2">Name of Patron</td>
-    <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
-    </td>
-  </tr>
-  <tr>
-    <td><i>"Flavour Text"</i></td>
-  </tr>
-  <tr>
-    <th rowspan="2">Name of Patron</td>
-    <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
-    </td>
-  </tr>
-  <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"If your life is threatened, it is acceptable to confess a false faith, as long as you keep the truth in your heart."</i></td>
   </tr>
 </table>
 
 ## Virtues & Sins
 ### Virtues
-&bull; Virtue 1
-<br>&bull; All Other Virtues
+&bull; Diligent
+<br>&bull; Patient
+<br>&bull; Brave
+<br>&bull; Just
+<br>&bull; Martial Education 3-4
 ### Sins
-&bull; Sin 1
-<br>&bull; All Other Sins
+&bull; Lazy
+<br>&bull; Impatient
+<br>&bull; Craven
+<br>&bull; Arbitrary
