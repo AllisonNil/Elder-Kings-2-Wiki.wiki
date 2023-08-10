@@ -43,7 +43,7 @@ The Temple of the One is the only legal form of Marukhatism in Cyrodiil, formed 
 <br>&bull; Diligent
 <br>&bull; Just
 <br>&bull; Zealous
-<br>&bull; Wise Man 1-2
+<br>&bull; Wise Man 1-3
 ### Sins
 &bull; Gluttonous
 <br>&bull; Greedy
