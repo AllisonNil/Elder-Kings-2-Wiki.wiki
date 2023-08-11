@@ -1,5 +1,5 @@
 ## Description
-Description of the religion found in game
+The worship of the Divines has changed since Alessia's rebellion, but the belief in the Eight and of the Covenant with Akatosh still shapes the beliefs of Cyrodiil. Local beliefs and Hero Gods can still be found throughout the province, and it is said that the Imperial City is home to a thousand cults... 
 
 ## Tenets
 <table>
