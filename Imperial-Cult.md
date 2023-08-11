@@ -16,7 +16,7 @@ Description of the religion found in game
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Our rituals are not merely symbolic - they invoke the very presence of the divine itself. Those who cannot or do not join us in their practice cannot be true believers."</i></td>
   </tr>
   <tr>
     <th rowspan="2">Monasticism</td>
@@ -25,7 +25,7 @@ Description of the religion found in game
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"The pleasures of fine food and drink only serve to distract us from service to the divine. Isolating ourselves in remote monasteries is the best way to avoid these temptations."</i></td>
   </tr>
   <tr>
     <th rowspan="2">Adaptive</td>
@@ -38,7 +38,7 @@ Description of the religion found in game
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Dogmatic adherance to old restrictions only harms the faithful. As long as we stay true to the core beliefs of our faith, we may adapt our laws to the world around us."</i></td>
   </tr>
 </table>
 
@@ -51,82 +51,89 @@ Description of the religion found in game
   <tr>
     <th rowspan="2">Akatosh</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Monthly Piety: +0.1
+      <br>&bull; Monthly Prestige: +0.5
+      <br>&bull; Same Faith Opinion: +10
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Chief among the gods, with mastery over the flow of time. Associated with dragons and the qualities of endurance and virtuous service."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Patron</td>
+    <th rowspan="2">Arkay</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Health: Small Boost
+      <br>&bull; Monthly Piety: +0.1
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"God of cycles, particularly that of birth and death. Presides over funerals and burial rites, as well as ushering in the changes of the seasons."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Patron</td>
+    <th rowspan="2">Dibella</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Monthly Piety: +0.1
+      <br>&bull; General Opinion: +5
+      <br>&bull; Attraction Opinion: +5
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Goddess of beauty and art, and one of the most popular of the Divines. Widespread cults are dedicated to both healing and sexual instruction."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Patron</td>
+    <th rowspan="2">Julianos</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Learning: +1
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Arcana: +2
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"God of logic, wisdom, and the arts of magic. His temples act as educational institutions in literature, history, and law."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Patron</td>
+    <th rowspan="2">Kynerath</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Intrigue: +1
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Movement Speed: +5%
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Goddess of the heavens, winds, and rain. Patron of sailors and travelers, and often propitiated for good fortune in life."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Patron</td>
+    <th rowspan="2">Mara</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Fertility: +15%
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Dynasty Opinion: +5
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Goddess of love, compassion, and the bounty of nature. Presides over marriage ceromonies, befitting her ancient origins as a fertility goddess."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Patron</td>
+    <th rowspan="2">Stendarr</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Diplomacy: +1
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Vassal Opinion: +10
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"God of mercy, justice, and righteousness. Patron of all those who wield righteous might to protect the weak, from emperors to holy warriors."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Patron</td>
+    <th rowspan="2">Zenithar</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Stewardship: +1
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Domain Taxes (Same Faith): +15%
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"God of work, commerce, and wealth, invoked for success in business ventures. Teaches prosperity through honest industry, rather than violence or deceit."</i></td>
   </tr>
 </table>
 
