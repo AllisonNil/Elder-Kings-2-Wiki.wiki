@@ -160,5 +160,5 @@ The traditional pantheon of the Falmer of Skyrim, this faith holds the God of Ti
 <br>&bull; Lazy
 <br>&bull; Deceitful
 <br>&bull; Arbitrary
-<br>&bull; Reveller 1-3
+<br>&bull; Reveler 1-3
 <br>&bull; Follower of Shezarr
