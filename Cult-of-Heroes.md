@@ -113,8 +113,15 @@ The people of Cyrodiil have many legendary heroes in their history, some of whom
   <tr>
     <td><i>"The Admiral-King teaches us that it is our utmost duty to unite and lead both our brethren and our enemies when our land is threatened."</i></td>
   </tr>
+</table>
+
+<table>
   <tr>
     <th colspan="2"><b>Added upon completion of 'A Cyrodiilic Hero' optional Elder Council Task by Attrebus</b></td>
+  </tr>
+  <tr>
+    <th>Patron</th>
+    <th>Effects</th>
   </tr>
   <tr>
     <th rowspan="3">Attrebus 'the General'</td>
