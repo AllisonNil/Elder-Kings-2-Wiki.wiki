@@ -154,9 +154,9 @@ The Akaviri who remained behind to serve and settle the Empire after their invas
 ## Virtues & Sins
 ### Virtues
 &bull; Diligent
-&bull; Patient
-&bull; Humble
-&bull; Martial Education 3-4
+<br>&bull; Patient
+<br>&bull; Humble
+<br>&bull; Martial Education 3-4
 <br>&bull; Tsaescence 1-4
 ### Sins
 &bull; Lazy
