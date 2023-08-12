@@ -100,4 +100,4 @@ The Magna-Ge, or Star Orphans, were those among the et'Ada who joined the god Ma
 <br>&bull; Greedy
 <br>&bull; Wrathful
 <br>&bull; Deceitful
-<br>&bull; Reveller 1-3
+<br>&bull; Reveler 1-3
