@@ -53,4 +53,4 @@ The Reman Mysteries are an enigmatic series of fraternal cults dedicated to the 
 <br>&bull; Greedy
 <br>&bull; Deceitful
 <br>&bull; Sadistic
-<br>&bull; Reveller 1-3
+<br>&bull; Reveler 1-3
