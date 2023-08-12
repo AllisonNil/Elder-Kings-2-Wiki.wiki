@@ -1,0 +1,103 @@
+## Description
+Description of the religion found in game
+
+## Tenets
+<table>
+  <tr>
+    <th>Tenet</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Escape from the Prison Planet</td>
+    <td>
+      &bull; Adherents can Decide to end their life when old, incapable, or near death; doing so does not incur any of the normal penalties from suicide
+      <br>&bull; Short Reign Duration: -50%
+    </td>
+  </tr>
+  <tr>
+    <td><i>"As the wise among the et'Ada before us, we have realised the folly of the mortal realm. Let us not linger here overlong, but rather rejoin our predecessors in Aetherius."</i></td>
+  </tr>
+  <tr>
+    <th rowspan="2">Asceticism</td>
+    <td>
+      &bull; Characters can Decide to Meditate in Seclusion, reducing Stress and possibly gaining theological insights
+    </td>
+  </tr>
+  <tr>
+    <td><i>"Materialistic pursuits blind us to the divine truth. Only by devoting ourselves to live simple lives without luxury can to achieve spiritual enlightenment."</i></td>
+  </tr>
+  <tr>
+    <th rowspan="2">Astrology</td>
+    <td>
+      &bull; Allows adherents to divine the stars and predict the future
+      <br>&bull; Naval Speed: +25%
+    </td>
+  </tr>
+  <tr>
+    <td><i>"The night sky is our window into the realm of the divine. The great secrets and mysteries of the world are written there, open for all to learn if they know where to look."</i></td>
+  </tr>
+</table>
+
+## Patrons
+<table>
+  <tr>
+    <th>Patron</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Magnus</td>
+    <td>
+      &bull; Learning: +1
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Arcana: +2
+    </td>
+  </tr>
+  <tr>
+    <td><i>"Flavour Text"</i></td>
+  </tr>
+  <tr>
+    <th rowspan="2">Merid-Nunda</td>
+    <td>
+      &bull; Stewardship: +2
+      <br>&bull; Monthly Piety: +0.1
+    </td>
+  </tr>
+  <tr>
+    <td><i>"Flavour Text"</i></td>
+  </tr>
+  <tr>
+    <th rowspan="2">Mnemo-Li</td>
+    <td>
+      &bull; Martial: +1
+      <br>&bull; Intrigue: +1
+      <br>&bull; Monthly Piety: +0.1
+    </td>
+  </tr>
+  <tr>
+    <td><i>"Flavour Text"</i></td>
+  </tr>
+  <tr>
+    <th rowspan="2">Xero-Lyg</td>
+    <td>
+      &bull; Diplomacy: +1
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Monthly Lifestyle Experience: +10%
+    </td>
+  </tr>
+  <tr>
+    <td><i>"Flavour Text"</i></td>
+  </tr>
+</table>
+
+## Virtues & Sins
+### Virtues
+&bull; Temperate
+<br>&bull; Generous
+<br>&bull; Calm
+<br>&bull; Honest
+### Sins
+&bull; Gluttonous
+<br>&bull; Greedy
+<br>&bull; Wrathful
+<br>&bull; Deceitful
+<br>&bull; Reveller 1-3
