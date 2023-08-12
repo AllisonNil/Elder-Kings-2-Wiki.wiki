@@ -8,14 +8,18 @@ Description of the religion found in game
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <th rowspan="2">Desert Traditions</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Attrition Taken in Desert: -25%
+      <br>&bull; Advantage in Desert: +5
+      <br>&bull; Attrition Taken in Drylands: -25%
+      <br>&bull; Advantage in Drylands: +5
+      <br>&bull; Attrition Taken in Desert Hills: -25%
+      <br>&bull; Advantage in Desert Hills: +5
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"We have spent most of our life under the harsh sun and pitiless heat of the desert. When most failed, we thrived guided by our Gods. We remember their names, when our brethren in faith do not."</i></td>
   </tr>
   <tr>
     <th rowspan="2">Communion</td>
