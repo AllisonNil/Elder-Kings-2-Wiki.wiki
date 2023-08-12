@@ -1,5 +1,5 @@
 ## Description
-Description of the religion found in game
+The Akaviri who remained behind to serve and settle the Empire after their invasions have over the years adopted a syncretic fusion of the typical Imperial Cult, with their own worship of Ancestors and elemental Gods of the cardinal directions. Four personifications of the elements and directions are also revered: Myn, of Light and the East - Zisa, of Water and the South - Nyfa, of Earth and the North - Ilni, of Air and the West. Additionally, descendants are expected to honour their ancestors, and often commune with their spirits to seek approval, guidance, and good fortune. 
 
 ## Tenets
 <table>
@@ -18,14 +18,15 @@ Description of the religion found in game
     <td><i>"The Gods are in eternal battles and conflicts with one another. If we are to emulate them, and worship them as they deserve, we too have to be ready to fight."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <th rowspan="2">Tsaescence</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Executions earn Piety instead of costing Piety
+      <br>&bull; Grants the Raid for Captives Casus Belli against neighboring realms
+      <br>&bull; Enables the 'Consume' Interaction to increase Tsaescence, potentially gaining lifespan or traits. <b>This requires fluency in Tsaesci</b>
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Names, like all words, contain an essence, and all containers can be cracked like eggs, and the insides consumed. In so doing, our people become great and new."</i></td>
   </tr>
   <tr>
     <th rowspan="2">Ancestor Worship</td>
@@ -49,71 +50,116 @@ Description of the religion found in game
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name of Patron</td>
+    <th rowspan="2">Akatosh</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Monthly Piety: +0.1
+      <br>&bull; Monthly Prestige: +0.5
+      <br>&bull; Same Faith Opinion: +10
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Chief among the gods, with mastery over the flow of time. Associated with dragons and the qualities of endurance and virtuous service."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Patron</td>
+    <th rowspan="2">Mara</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Fertility: +15%
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Dynasty Opinion: +5
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Goddess of love, compassion, and the bounty of nature. Presides over marriage ceromonies, befitting her ancient origins as a fertility goddess."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Patron</td>
+    <th rowspan="2">Stendarr</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Diplomacy: +1
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Vassal Opinion: +10
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"God of mercy, justice, and righteousness. Patron of all those who wield righteous might to protect the weak, from emperors to holy warriors."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Patron</td>
+    <th rowspan="2">Myn</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Stewardship: +1
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Vassal Opinion: +5
+      <br>&bull; Control Growth: +10%
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Myn raises his mighty staff
+    <br>And so lights up the East"</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Patron</td>
+    <th rowspan="2">Zisa</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Diplomacy: +1
+      <br>&bull; Intrigue: +1
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Hostile Scheme Success Chance: +5%
+      <br>&bull; Personal Scheme Success Chance: +5%
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Zisa waves her graceful wand
+    <br>And so drowns up the South"</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Patron</td>
+    <th rowspan="2">Nyfa</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Martial: +1
+      <br>&bull; Prowess: +4
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Dread Gain: +20%
+      <br>&bull; Natural Dread: +10
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Nyfa stomps his boots in anger
+    <br>And so rumbles up the North"</i></td>
+  </tr>
+  <tr>
+    <th rowspan="2">Ilni</td>
+    <td>
+      &bull; Learning: +1
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Movement Speed: +10%
+      <br>&bull; Development Growth: +5%
+    </td>
+  </tr>
+  <tr>
+    <td><i>"Ilni flutters her colorful fan
+    <br>And so blows toward the West"</i></td>
+  </tr>
+  <tr>
+    <th rowspan="2">Tam</td>
+    <td>
+      &bull; Fertility: +20%
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Attraction Opinion: +5
+      <br>&bull; Close Family Opinion: +5
+    </td>
+  </tr>
+  <tr>
+    <td><i>"Tam embraces the land
+    <br>And so animates the Circle"</i></td>
   </tr>
 </table>
 
 ## Virtues & Sins
 ### Virtues
-&bull; Virtue 1
-<br>&bull; All Other Virtues
+&bull; Diligent
+&bull; Patient
+&bull; Humble
+&bull; Martial Education 3-4
+<br>&bull; Tsaescence 1-4
 ### Sins
-&bull; Sin 1
-<br>&bull; All Other Sins
+&bull; Lazy
+<br>&bull; Impatient
+<br>&bull; Arrogant
+<br>&bull; Stubborn
