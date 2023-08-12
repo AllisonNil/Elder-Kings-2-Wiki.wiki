@@ -113,6 +113,24 @@ The people of Cyrodiil have many legendary heroes in their history, some of whom
   <tr>
     <td><i>"The Admiral-King teaches us that it is our utmost duty to unite and lead both our brethren and our enemies when our land is threatened."</i></td>
   </tr>
+  <tr>
+    <th colspan="2"><b>Added upon completion of 'A Cyrodiilic Hero' optional Elder Council Task by Attrebus</b></td>
+  </tr>
+  <tr>
+    <th rowspan="3">Attrebus 'the General'</td>
+  </tr>
+  <tr>
+    <td>
+      &bull; Martial: +1
+      <br>&bull; Prowess: +4
+      <br>&bull; Monthly Piety: +0.1
+      <br>&bull; Dread Gain: +20%
+      <br>&bull; Natural Dread: +10
+    </td>
+  </tr>
+  <tr>
+    <td><i>"A lone light against oppression, Attrebus followed the steps of the other heroes of Cyrodiil and fought against overwhelming odds, freeing us from another invader."</i></td>
+  </tr>
 </table>
 
 ## Virtues & Sins
