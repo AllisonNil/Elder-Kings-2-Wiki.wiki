@@ -63,7 +63,7 @@ The Magna-Ge, or Star Orphans, were those among the et'Ada who joined the god Ma
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Merid-Nunda, the Yellow Coruscation, is first among the daughters of Magnus. Some believe that she alone takes an active role in mortal affairs as she represents the desires of the Magna-Ge to steward the living energies that arose from the designs of Magnus. Rumours that Merid-Nunda is a long dead star, or has burned into something else entirely, are whispered in confidence."</i></td>
   </tr>
   <tr>
     <th rowspan="2">Mnemo-Li</td>
@@ -74,7 +74,7 @@ The Magna-Ge, or Star Orphans, were those among the et'Ada who joined the god Ma
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Mnemo-Li, the Blue Coruscation, once reckoned time past and future among the Magna-Ge, but on turning her back on Mundus instead became the sole goddess with knowledge and power over un-time. She perceives times that were not, and secret invocations of her are connected to unspeakable rituals to create untrackable, broken periods of time."</i></td>
   </tr>
   <tr>
     <th rowspan="2">Xero-Lyg</td>
@@ -85,7 +85,7 @@ The Magna-Ge, or Star Orphans, were those among the et'Ada who joined the god Ma
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Xero-Lyg, the Red Coruscation, once surveyed space in its greatest expanse and smallest detail, but on fleeing the treachery of Lorkhan instead became the lady that walks the un-spaces, places adjacent and unreal and those removed from Tamriel only by happenstance of reality. Xero-Lyg's name is invoked in studying these transkalpic geographies."</i></td>
   </tr>
 </table>
 
