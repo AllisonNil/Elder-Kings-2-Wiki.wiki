@@ -8,16 +8,13 @@ The nature-witches of the Glenmoril Wyrd are dedicated to Hircine. Their powerfu
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Pacifism</td>
+    <th rowspan="2">Sacred Witches</td>
     <td>
-      &bull; Cannot declare Holy Wars or Raid
-      <br>&bull; Opinion of other Pacifists: +10
-      <br>&bull; Rulers at peace for at least two years will have their Piety change by 1.00 each month
-      <br>&bull; Domain Limit: +1
+      &bull; Increases Faith Hostility with Faiths where Witchcraft is Criminal by +10
     </td>
   </tr>
   <tr>
-    <td><i>"Violence is an abhorrent act that only leads to suffering, pain, and regret. By working to avoid it whenever possible we can build stronger, more secure societies for the faithful to live in."</i></td>
+    <td><i>"Those who are strong enough to wield the powers of Witchcraft should be celebrated, and not rejected. We should not let blind hatred and widespread misunderstanding get in the way of unlocking the powers of the occult."</i></td>
   </tr>
   <tr>
     <th rowspan="2">Pastoral Isolation</td>
