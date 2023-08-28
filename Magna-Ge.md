@@ -53,7 +53,7 @@ The Magna-Ge, or Star Orphans, were those among the et'Ada who joined the god Ma
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Magnus, the Architect, is king and father of the Magna-Ge. His expansive mind conceived all structure in the Mundus, and his sage judgement resolved to abandon it for what it was. Despite his escape, his face is turned at all times towards the creation he cannot forget, and magicka comes down to us from his abode in Aetherius."</i></td>
   </tr>
   <tr>
     <th rowspan="2">Merid-Nunda</td>
