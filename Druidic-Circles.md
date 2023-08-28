@@ -1,5 +1,5 @@
 ## Description
-Description of the religion found in game
+Dubbed the True Way of Jephre by its faithful, the Druidic traditions of the Bretons are unique throughout Tamriel. By the decree of the storyteller they value the wilds and nature over civilisation which they see as ruinous and self-destructive. As acknowledgement of this material and spiritual deficiency, Druidic practitioners gather in the wilds to conduct ceremonies and live closest to their god. Those aligned in their views will form a circle, the unit closest to a governing body a community of druids will have. Each circle is independent from one another, schisms both old and new preventing a return to the single minded worship of the Druids of Galen.
 
 ## Tenets
 <table>
