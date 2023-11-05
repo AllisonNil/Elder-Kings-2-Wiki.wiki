@@ -61,6 +61,10 @@
 ### Dwemeri Science
 * [Golden Tones](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Golden-Tones)
 
+### Imga
+* [Ius Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ius-Cult)
+* [Soul of Anu](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Soul-of-Anu)
+
 ### Necromancy
 * [Ideal Masters](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ideal-Masters)
 * [Worm Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Worm-Cult)
