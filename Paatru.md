@@ -82,7 +82,7 @@
     </td>
   </tr>
   <tr>
-    <td><i>"He was fortunate to have been found by them. The Paatru, the toad-like Paatru, and the winged Sarpa would have killed him on the spot."</i></td>
+    <td><i>"He was fortunate to have been found by them. The Nagas, the toad-like Paatru, and the winged Sarpa would have killed him on the spot."</i></td>
   </tr>
   <tr>
     <th rowspan="2">Quarrelsome</td>
