@@ -92,7 +92,8 @@
     <td>
     &bull; Creating a Hybrid <b>Culture</b> requires <b>50%</b> less <b>Cultural Acceptance</b>
     <br>&bull; <b>Convert to Local Culture</b> <b>Decision</b> Cost: <b>-75%</b>
-      <b><i>All Cyro-Nordic Characters:</b></i>
+    <p>
+      <p><b><i>All Cyro-Nordic Characters:</b></i>
       <br>Different <b>Faith Popular Opinion</b>: <b>-30%</b>
       <br><b>Faith</b> Conversion Cost: <b>-30%</b>
     </td>
