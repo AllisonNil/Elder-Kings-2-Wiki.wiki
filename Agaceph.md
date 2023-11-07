@@ -88,9 +88,9 @@
       <br>Friendly <b>Fatal Casualties</b>: <b>-10%</b>
       <br><b>Advantage</b>: <b>-2</b>
       <br><b>Skirmisher Damage</b>: <b>+5%</b>
-      <br><b>Skirmisher Screen</b>: <b?+10%</b>
+      <br><b>Skirmisher Screen</b>: <b>+10%</b>
       <br><b>Light Cavalry Damage</b>: <b>+5%</b>
-      <br><b>Light Cavalry Screen</b>: <b>)10%</b>
+      <br><b>Light Cavalry Screen</b>: <b>+10%</b>
       <br><b>Siege Weapon</b> Effectiveness: <b>-20%</b>
     </td>
   </tr>
