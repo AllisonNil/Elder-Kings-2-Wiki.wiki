@@ -98,6 +98,6 @@
     </td>
   </tr>
   <tr>
-    <td><i>This culture has mastered the use of lightly-armored units to hit the enemy hard, and then fall back.</i></td>
+    <td><i>We will take your lands, your children, your traditions, and your future.</i></td>
   </tr>
 </table>
