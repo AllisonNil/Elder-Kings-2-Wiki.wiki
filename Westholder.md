@@ -3,7 +3,7 @@
 <p>
 <p>As they are driven to find solutions, Westholders are eager to learn outside perspectives, although they won't hesitate to shut the world off if it has nothing relevant to offer."
 
-<img src="https://i.imgur.com/Do30FkT.png" width=33%>
+<br><img src="https://i.imgur.com/Do30FkT.png" width=33%>
 
 ## Traditions
 <table>
