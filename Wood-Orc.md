@@ -14,7 +14,7 @@
   <tr>
     <th rowspan="2">Stronghold Culture</td>
     <td>
-      &bull; Cab recruit <u>Orc Marauders</u> as <b>Men-at-Arms</b>
+      &bull; Can recruit <u>Orc Marauders</u> as <b>Men-at-Arms</b>
       <br>&bull; Permanent <b>Trait</b> injuries such as <u>Scarred</u>, <u>Maimed</u> or <u>One-Legged</u> give bonuses
       <br>&bull; Can appoint the <u>Hunt-Wife</u>, <u>Forge-Wife</u>, and <u>Hearth-Wife</u> <b>Court Positions</b>
       <br>&bull; Rulers, if allowed by <b>Gender Law</b>, can have up to <b>3</b> spouses
@@ -67,7 +67,7 @@
       &bull; <b>Duchy-Tier</b> and lower <b>Rulers</b> may <b>Raid</b> over seas, regardless of <b>Government</b>
       <br>&bull; When returning from a successful <b>Raid</b>, non-<b>Tribal</b> and non-<b>Pirate</b> characters <i>lose</i> 1.5 <b>Prestige</b> per 1 <b>Loot</b> delivered
       <br><i>Characters with the <u>Land Raids</u> <b>Perk</b> are unaffected by this penalty</i>
-      <br>&bull; <b>Characters<.b> with the <u>Plunderer</u> <b>Trait</b> are seem as <b>Prestigious</b> and can <b>Raid</b> faster
+      <br>&bull; <b>Characters</b> with the <u>Plunderer</u> <b>Trait</b> are seem as <b>Prestigious</b> and can <b>Raid</b> faster
       <br>&bull; A <b>Dynasty Head</b> of this <b>Culture</b> can use the <b>Pillage</b> <b>Dynasty Legacy</b>
         <p>
         <p><b><i>All Wood Orc Characters:</b></i>
