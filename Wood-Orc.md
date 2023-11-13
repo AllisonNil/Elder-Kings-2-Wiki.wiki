@@ -95,7 +95,7 @@
             <br><b>Building</b> Construction Cost in Jungle: <b>-10%</b>
             <br><b>Holding</b> Construction Cost in Jungle: <b>-10%</b>
             <br><b>Building</b> Construction Cost in Jungle Hills: <b>-10%</b>
-            <br><b>Holding</b> Construction Cost in Jungle Hils: <b>-10%</b>
+            <br><b>Holding</b> Construction Cost in Jungle Hills: <b>-10%</b>
             <br><b>Building</b> Construction Cost in Valenwood: <b>-5%</b>
             <br><b>Holding</b> Construction Cost in Valenwood: <b>-5%</b>
     </td>
