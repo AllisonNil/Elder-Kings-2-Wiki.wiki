@@ -62,6 +62,23 @@
     <td><i>Sturdy fortifications and quality weapons are the basis for safety. Our blacksmiths and masons will ensure we have no lack of both.</i></td>
   </tr>
   <tr>
+    <th rowspan="2">Denizens of Lost Orsinium</td>
+    <td>
+      &bull; Powerful Rulers can use the <b>Reestablish Orsinium</b> decision, replacing an already existing <b>De Jure Kingdom</b> with the Kingdom of Orsinium
+      <br>&bull; Fighting in the De Jure territory of Orsinium grants significant <b>Advantage</b> bonuses
+      <br>&bull; Culture Conversion in the de Jure territory of Orsinium is not impeded by <b>Nativity Region</b>
+      <br>&bull; Rulers are <b>unable</b> to use <b>De Jure</b> <b>Casus Bellis</b>, unless they are claiming De Jure land of the Kingdom of Orsinium
+      <br>&bull; The <u>Stubborn</u> <b>Trait</b> is more common
+      <br>&bull; <b>Convert to Local Culture</b> <b>Decision</b> Cost: <b>+300%</b>
+      <br>&bull; Creating a Hybrid <b>Culture</b> requires <b>100%</b> more <b>Cultural Acceptance</b>, it is also much harder to hybridise with this Culture
+        <p>
+        <p><i>The City of Orsinium, our home, was destroyed mere decades ago. But the true spirit of Orsinium resides in all of us, and with enough might anyone could forge a new Orsinium.
+    </td>
+  </tr>
+  <tr>
+    <td><i>Orisinium is not a place; never was. Orsinium is where our people stand. Even now, right now, those people need your help.</i></td>
+  </tr>
+  <tr>
     <th rowspan="2">Mountain Homes</td>
     <td>
       &bull; The <b>Quarries</b> line of <b>Buildings</b> have additional bonuses in <b>Counties</b> of this <b>Culture</b>
@@ -86,23 +103,6 @@
   </tr>
   <tr>
     <td><i>This culture knows how to live and thrive on plateaus near the harsh slopes of mountains.</i></td>
-  </tr>
-  <tr>
-    <th rowspan="2">Mountain Homes</td>
-    <td>
-      &bull; Powerful Rulers can use the <b>Reestablish Orsinium</b> decision, replacing an already existing <b>De Jure Kingdom</b> with the Kingdom of Orsinium
-      <br>&bull; Fighting in the De Jure territory of Orsinium grants significant <b>Advantage</b> bonuses
-      <br>&bull; Culture Conversion in the de Jure territory of Orsinium is not impeded by <b>Nativity Region</b>
-      <br>&bull; Rulers are <b>unable</b> to use <b>De Jure</b> <b>Casus Bellis</b>, unless they are claiming De Jure land of the Kingdom of Orsinium
-      <br>&bull; The <u>Stubborn</u> <b>Trait</b> is more common
-      <br>&bull; <b>Convert to Local Culture</b> <b>Decision</b> Cost: <b>+300%</b>
-      <br>&bull; Creating a Hybrid <b>Culture</b> requires <b>100%</b> more <b>Cultural Acceptance</b>, it is also much harder to hybridise with this Culture
-        <p>
-        <p><i>The City of Orsinium, our home, was destroyed mere decades ago. But the true spirit of Orsinium resides in all of us, and with enough might anyone could forge a new Orsinium.
-    </td>
-  </tr>
-  <tr>
-    <td><i>Orisinium is not a place; never was. Orsinium is where our people stand. Even now, right now, those people need your help.</i></td>
   </tr>
   <tr>
     <th rowspan="2">Only the Strong</td>
