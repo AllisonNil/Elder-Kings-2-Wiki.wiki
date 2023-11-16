@@ -91,7 +91,7 @@
       <br>&bull; <b>Vassal Obligations</b> are tied to the difference of <b>Arcana</b> between a <b>Vassal</b> and their <b>Liege</b>.
       <br>&bull; Mages and Spellblades <b>Men-at-Arms</b> receive bonuses in Size, <b>Damage</b>, <b>Pursuit</b>, <b>Toughness</b> and <b>Screen</b> depending on the ruler's <b>Rank</b>
       <br>&bull; <b>Guardians</b> with skills in Magicka, either via a <b>Positive Arcana Affinity</b> or <b>Student of Magicka</b> <b>Trait</b> will pass down a <b>Student of Magicka</b> <b>Trait</b> to their <b>Ward</b>
-      <br><i>Innovations unlocking similar abilities will instead lead to better results
+      <br><i>Innovations unlocking similar abilities will instead lead to better results</i>
       <br>&bull; <b>Positive Arcana Affinity</b> and <b>Student of Magicka</b> <b>Traits</b> are more valued
       <br>&bull; <b>Negative Arcana Affinity</b> <b>Traits</b> are looked down upon
       <br>&bull; Can hold Arcane Clash <b>Contests</b> in a <u>Grand Tournament</u>
