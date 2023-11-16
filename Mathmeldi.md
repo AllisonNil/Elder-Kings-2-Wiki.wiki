@@ -17,13 +17,13 @@
       <br>&bull; Killing <b>Rivals</b> and <b>Nemeses</b> gives <b>Prestige</b> and additional <b>Stress</b> loss
       <br>&bull; The <u>Holy Warrior</u> <b>Trait</b> is more common
       <br>&bull; The <u>Holy Warrior</u> <b>Trait</b> gives <b>Piety</b>
-        <p>
-        <p><b>Cultural Acceptance</b> Gain: <b>-25%</b>
-          <p>
-          <p><b><i>All Mathmeldi Characters:</b></i>
-          <br><b>Intrigue</b> per <b>Level of Fame</b>: <b>+1</b>
-          <br>Monthly <b>Prestige</b>: <b>-20%</b>
-          <br>Same <b>Culture</b> Opinion: <b>+5</b>
+      <p>
+      <p><b>Cultural Acceptance</b> Gain: <b>-25%</b>
+      <p>
+      <p><b><i>All Mathmeldi Characters:</b></i>
+      <br><b>Intrigue</b> per <b>Level of Fame</b>: <b>+1</b>
+      <br>Monthly <b>Prestige</b>: <b>-20%</b>
+      <br>Same <b>Culture</b> Opinion: <b>+5</b>
     </td>
   </tr>
   <tr>
@@ -36,22 +36,22 @@
       <br>&bull; <b>Fort Level</b> for <b>Castles</b> in Jungle <b>Terrain</b>: <b>+2</b>
       <br>&bull; <b>Fort Level</b> for <b>Tribes</b> in Valenwood <b>Terrain</b>: <b>+1</b>
       <br>&bull; <b>Fort Level</b> for <b>Castles</b> in Valenwood </b>Terrain</b>: <b>+2</b>
-        <p>
-        <p><b><i>All Mathmeldi Characters:</b></i>
-        <br><b>Advantage</b> in Jungle: <b>+2</b>
-        <br><u>Jungle</u> <b>Danger</b>: <b>-65</b>
-        <br><b>Advantage</b> in Jungle Hills: <b>+2</b>
-        <br><u>Jungle Hills</u> <b>Danger</b>: <b>-70</b>
-        <br><b>Advantage</b> in Valenwood: <b>+2</b>
-        <br><u>Valenwood</u> <b>Danger</b>: <b>-25</b>
-        <br><b>Advantage</b> in Valenwood Hills: <b>+2</b>
-        <br><u>Valenwood Hills</u> <b>Danger</b>: <b>.-26</b>
-          <p>
-          <p><b><i>All Mathmeldi Counties:</b></i>
-          <br><b>Development</b> Growth in Jungle (<b>Terrain</b>): <b>+35</b>
-          <br><b>Development</b> Growth in Jungle Hills (<b>Terrain</b>): <b>+25%</b>
-          <br><b>Development</b> Growth in Valenwood (<b>Terrain</b>): <b>+35%</b>
-          <br><b>Development</b> Growth in Valenwood Hills (<b>Terrain</b>): <b>+25%</b>
+      <p>
+      <p><b><i>All Mathmeldi Characters:</b></i>
+      <br><b>Advantage</b> in Jungle: <b>+2</b>
+      <br><u>Jungle</u> <b>Danger</b>: <b>-65</b>
+      <br><b>Advantage</b> in Jungle Hills: <b>+2</b>
+      <br><u>Jungle Hills</u> <b>Danger</b>: <b>-70</b>
+      <br><b>Advantage</b> in Valenwood: <b>+2</b>
+      <br><u>Valenwood</u> <b>Danger</b>: <b>-25</b>
+      <br><b>Advantage</b> in Valenwood Hills: <b>+2</b>
+      <br><u>Valenwood Hills</u> <b>Danger</b>: <b>.-26</b>
+      <p>
+      <p><b><i>All Mathmeldi Counties:</b></i>
+      <br><b>Development</b> Growth in Jungle (<b>Terrain</b>): <b>+35</b>
+      <br><b>Development</b> Growth in Jungle Hills (<b>Terrain</b>): <b>+25%</b>
+      <br><b>Development</b> Growth in Valenwood (<b>Terrain</b>): <b>+35%</b>
+      <br><b>Development</b> Growth in Valenwood Hills (<b>Terrain</b>): <b>+25%</b>
     </td>
   </tr>
   <tr>
@@ -67,17 +67,17 @@
         <br><u>Jungle</u> <b>Danger</b>: <b>-42</b>
         <br><u>Jungle Hills</u> <b>Danger</b>: <b>-45</b>
         <br><u>Valenwood</u> <b>Danger</b>: <b>-25</b>
-          <p>
-          <p><b><i>All Mathmeldi Counties:</b></i>
-          <br><b>Development</b> Growth in Jungle (<b>Terrain</b>): <b>+25%</b>
-            <p>
-            <p><b><i>All Mathmeldi Holdings:</b></i>
-            <br><b>Building</b> Construction Cost in Jungle: <b>-10%</b>
-            <br><b>Holding</b> Construction Cost in Jungle: <b>-10%</b>
-            <br><b>Building</b> Construction Cost in Jungle Hills: <b>-10%</b>
-            <br><b>Holding</b> Construction Cost in Jungle Hils: <b>-10%</b>
-            <br><b>Building</b> Construction Cost in Valenwood: <b>-5%</b>
-            <br><b>Holding</b> Construction Cost in Valenwood: <b>-5%</b>
+        <p>
+        <p><b><i>All Mathmeldi Counties:</b></i>
+        <br><b>Development</b> Growth in Jungle (<b>Terrain</b>): <b>+25%</b>
+        <p>
+        <p><b><i>All Mathmeldi Holdings:</b></i>
+        <br><b>Building</b> Construction Cost in Jungle: <b>-10%</b>
+        <br><b>Holding</b> Construction Cost in Jungle: <b>-10%</b>
+        <br><b>Building</b> Construction Cost in Jungle Hills: <b>-10%</b>
+        <br><b>Holding</b> Construction Cost in Jungle Hils: <b>-10%</b>
+        <br><b>Building</b> Construction Cost in Valenwood: <b>-5%</b>
+        <br><b>Holding</b> Construction Cost in Valenwood: <b>-5%</b>
     </td>
   </tr>
   <tr>
@@ -110,9 +110,9 @@
       <br>&bull; <b>Positive Arcana Affinity</b> and <b>Student of Magicka</b> <b>Traits</b> are more valued
       <br>&bull; <b>Negative Arcana Affinity</b> <b>Traits</b> are looked down upon
       <br>&bull; Can hold Arcane Clash <b>Contests</b> in a <u>Grand Tournament</u>
-        <p>
-        <p><b><i>All Mathmeldi Characters:</b></i>
-        <br><b>Cultural Fascination</b> Progress: <b>-10%</b>
+      <p>
+      <p><b><i>All Mathmeldi Characters:</b></i>
+      <br><b>Cultural Fascination</b> Progress: <b>-10%</b>
     </td>
   </tr>
   <tr>
