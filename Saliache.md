@@ -22,14 +22,14 @@
       <br>&bull; <b>Marriage</b> Acceptance towards cultures of a different <b>Heritage</b>: <b>-100</b>
       <br>&bull; Very unlikely to arrange <b>Marriages</b> outside of their own <b>Culture</b>
       <br>&bull; Vassalisation Acceptance towards other <b>Cultures</b>: <b>-20</b>
-        <p>
-        <p><b>Cultural Acceptance</b> Gain: <b>-25%</b>
-          <p>
-          <p><b><i>All Saliache Characters:</b></i>
-          <br><b>Dread</b> Decay: <b>-30%</b>
-          <br><b>Dread</b> Gain per <b>Tyranny</b>: <b>+0.3</b>
-          <br><b>Vassal</b> Opinion: <b>-10</b>
-          <br><b>Siege Progress</b> against <b>Revolts</b>: <b>+25%</b>
+      <p>
+      <p><b>Cultural Acceptance</b> Gain: <b>-25%</b>
+      <p>
+      <p><b><i>All Saliache Characters:</b></i>
+      <br><b>Dread</b> Decay: <b>-30%</b>
+      <br><b>Dread</b> Gain per <b>Tyranny</b>: <b>+0.3</b>
+      <br><b>Vassal</b> Opinion: <b>-10</b>
+      <br><b>Siege Progress</b> against <b>Revolts</b>: <b>+25%</b>
     </td>
   </tr>
   <tr>
@@ -55,22 +55,22 @@
     <td>
       &bull; The <b>Outposts</b> line of <b>Buildings</b> have additional bonuses in <b>Counties</b> of this <b>Culture</b>
       <br>&bull; Increased <b>Hunt</b> <b>Success Chance</b> in <u>Jungle</u>
-        <p>
-        <p><b><i>All Saliache Characters:</b></i>
-        <br><u>Jungle</u> <b>Danger</b>: <b>-42</b>
-        <br><u>Jungle Hills</u> <b>Danger</b>: <b>-45</b>
-        <br><u>Valenwood</u> <b>Danger</b>: <b>-25</b>
-          <p>
-          <p><b><i>All Saliache Counties:</b></i>
-          <br><b>Development</b> Growth in Jungle (<b>Terrain</b>): <b>+25%</b>
-            <p>
-            <p><b><i>All Saliache Holdings:</b></i>
-            <br><b>Building</b> Construction Cost in Jungle: <b>-10%</b>
-            <br><b>Holding</b> Construction Cost in Jungle: <b>-10%</b>
-            <br><b>Building</b> Construction Cost in Jungle Hills: <b>-10%</b>
-            <br><b>Holding</b> Construction Cost in Jungle Hils: <b>-10%</b>
-            <br><b>Building</b> Construction Cost in Valenwood: <b>-5%</b>
-            <br><b>Holding</b> Construction Cost in Valenwood: <b>-5%</b>
+      <p>
+      <p><b><i>All Saliache Characters:</b></i>
+      <br><u>Jungle</u> <b>Danger</b>: <b>-42</b>
+      <br><u>Jungle Hills</u> <b>Danger</b>: <b>-45</b>
+      <br><u>Valenwood</u> <b>Danger</b>: <b>-25</b>
+      <p>
+      <p><b><i>All Saliache Counties:</b></i>
+      <br><b>Development</b> Growth in Jungle (<b>Terrain</b>): <b>+25%</b>
+      <p>
+      <p><b><i>All Saliache Holdings:</b></i>
+      <br><b>Building</b> Construction Cost in Jungle: <b>-10%</b>
+      <br><b>Holding</b> Construction Cost in Jungle: <b>-10%</b>
+      <br><b>Building</b> Construction Cost in Jungle Hills: <b>-10%</b>
+      <br><b>Holding</b> Construction Cost in Jungle Hils: <b>-10%</b>
+      <br><b>Building</b> Construction Cost in Valenwood: <b>-5%</b>
+      <br><b>Holding</b> Construction Cost in Valenwood: <b>-5%</b>
     </td>
   </tr>
   <tr>
@@ -84,7 +84,7 @@
       <br>&bull; <b>Vassal Obligations</b> are tied to the difference of <b>Arcana</b> between a <b>Vassal</b> and their <b>Liege</b>.
       <br>&bull; Mages and Spellblades <b>Men-at-Arms</b> receive bonuses in Size, <b>Damage</b>, <b>Pursuit</b>, <b>Toughness</b> and <b>Screen</b> depending on the ruler's <b>Rank</b>
       <br>&bull; <b>Guardians</b> with skills in Magicka, either via a <b>Positive Arcana Affinity</b> or <b>Student of Magicka</b> <b>Trait</b> will pass down a <b>Student of Magicka</b> <b>Trait</b> to their <b>Ward</b>
-      <br><i>Innovations unlocking similar abilities will instead lead to better results
+      <br><i>Innovations unlocking similar abilities will instead lead to better results</i>
       <br>&bull; <b>Positive Arcana Affinity</b> and <b>Student of Magicka</b> <b>Traits</b> are more valued
       <br>&bull; <b>Negative Arcana Affinity</b> <b>Traits</b> are looked down upon
       <br>&bull; Can hold Arcane Clash <b>Contests</b> in a <u>Grand Tournament</u>
