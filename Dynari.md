@@ -58,7 +58,8 @@
       <p>
       <p><b><i>All Dynari Characters:</b></i>
       <br>Opinion of <b>Liege</b>: <b>+10</b>
-      <p><b><i>All Dynari Holdings:</b></i>
+      <p>
+      <p><b><i>All Dynari Counties:</b></i>
       <br><b>Popular Opinion</b>: <b>+5</b>
     </td>
   </tr>
