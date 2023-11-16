@@ -23,17 +23,17 @@
       <br>&bull; <b>Marriage</b> Acceptance towards cultures of a different <b>Heritage</b>: <b>-100</b>
       <br>&bull; Very unlikely to arrange <b>Marriages</b> outside their own <b>Culture</b>
       <br>&bull; Vassalisation Acceptance towards different <b>Cultures</b>: <b>-20</b>
-        <p>
-        <p>Available <b>Mercenary</b> Companies: <b>+100%</b>
-        <br><b>Cultural Acceptance</b> Gain: <b>-50%</b>
-          <p>
-          <p><b><i>All Iron Orc Characters:</b></i>
-          <br>Injury Resistance (<b>Prowess</b>): <b>+5</b>
-          <br>Disease Resistance (<b>Health</b>): <b>Small Boost</b>
-          <br>Same <b>Culture Mercenary</b> Hire Cost: <b>-15%</b>
-            <p>
-            <p><b><i>All Iron Orc Holdings:</b></i>
-            <br><b>Levy</b> Reinforcement Rate: <b>-30%</b>
+      <p>
+      <p>Available <b>Mercenary</b> Companies: <b>+100%</b>
+      <br><b>Cultural Acceptance</b> Gain: <b>-50%</b>
+      <p>
+      <p><b><i>All Iron Orc Characters:</b></i>
+      <br>Injury Resistance (<b>Prowess</b>): <b>+5</b>
+      <br>Disease Resistance (<b>Health</b>): <b>Small Boost</b>
+      <br>Same <b>Culture Mercenary</b> Hire Cost: <b>-15%</b>
+      <p>
+      <p><b><i>All Iron Orc Holdings:</b></i>
+      <br><b>Levy</b> Reinforcement Rate: <b>-30%</b>
     </td>
   </tr>
   <tr>
@@ -48,14 +48,14 @@
       <br>&bull; <b>Rulers</b> of this <b>Culture</b> are more likely to construct <b>Buildings</b> that increase <b>Fort Level</b>
       <br>&bull; The <b>Royal Armories</b> line of <b>Buildings</b> have additional bonuses in <b>Counties</b> of this <b>Culture</b>
       <br>&bull; The <b>Crown Smithies</b> line of <b>Buildings</b> have additional bonuses in <b>Counties</b> of this <b>Culture</b>
-        <p>
-        <p><b><i>All Iron Orc Characters:</b></i>
-        <br><b>Travel</b> Safety: <b>+10%</b>
-        <br>Castle <b>Buildings</b> Construction Time: <b>+20%</b>
-        <br>Castle <b>Buildings</b> Construction Cost: <b>+20%</b>
-          <p>
-          <p><b><i>All Iron Orc Holdings:</b></i>
-          <br><b>Stationed Men-at-Arms Toughness</b>: <b>+15%</b>
+      <p>
+      <p><b><i>All Iron Orc Characters:</b></i>
+      <br><b>Travel</b> Safety: <b>+10%</b>
+      <br>Castle <b>Buildings</b> Construction Time: <b>+20%</b>
+      <br>Castle <b>Buildings</b> Construction Cost: <b>+20%</b>
+      <p>
+      <p><b><i>All Iron Orc Holdings:</b></i>
+      <br><b>Stationed Men-at-Arms Toughness</b>: <b>+15%</b>
     </td>
   </tr>
   <tr>
@@ -88,19 +88,19 @@
         <br><u>Desert Mountains</u> <b>Danger</b>: <b>-42</b>
         <br><u>Drylands</u> <b>Danger</b>: <b>-22</b>
         <br><u>Desert Hills</u> <b>Danger</b>: <b>-35</b>
-          <p>
-          <p><b><i>All Iron Orc Counties:</b></i>
-          <br><b>Development</b> Growth in Desert (<b>Terrain</b>): <b>+35%</b>
-          <br><b>Development</b> Growth in Drylands (<b>Terrain</b>): <b>+15%</b>
-          <br><b>Development</b> Growth in Desert Hills (<b>Terrain</b>): <b>+25%</b>
-            <p>
-            <p><b><i>All Iron Orc Holdings:</b></i>
-            <br><b>Building</b> Construction Cost in Desert: <b>-10%</b>
-            <br><b>Holding</b> Construction Cost in Desert: <b>-10%</b>
-            <br><b>Building</b> Construction Cost in Drylands: <b>-10%</b>
-            <br><b>Holding</b> Construction Cost in Drylands: <b>-10%</b>
-            <br><b>Building</b> Construction Cost in Desert Hills: <b>-5%</b>
-            <br><b>Holding</b> Construction Cost in Desert Hills: <b>-5%</b>
+        <p>
+        <p><b><i>All Iron Orc Counties:</b></i>
+        <br><b>Development</b> Growth in Desert (<b>Terrain</b>): <b>+35%</b>
+        <br><b>Development</b> Growth in Drylands (<b>Terrain</b>): <b>+15%</b>
+        <br><b>Development</b> Growth in Desert Hills (<b>Terrain</b>): <b>+25%</b>
+        <p>
+        <p><b><i>All Iron Orc Holdings:</b></i>
+        <br><b>Building</b> Construction Cost in Desert: <b>-10%</b>
+        <br><b>Holding</b> Construction Cost in Desert: <b>-10%</b>
+        <br><b>Building</b> Construction Cost in Drylands: <b>-10%</b>
+        <br><b>Holding</b> Construction Cost in Drylands: <b>-10%</b>
+        <br><b>Building</b> Construction Cost in Desert Hills: <b>-5%</b>
+        <br><b>Holding</b> Construction Cost in Desert Hills: <b>-5%</b>
     </td>
   </tr>
   <tr>
@@ -112,15 +112,15 @@
       &bull; <b>Knights</b> <i>must</i> have at least <b>12</b> <b>Prowess</b>
       <br>&bull; The <u>Aspiring Blademaster</u> <b>Traits</b> have additional bonuses
       <br>&bull; The <b>Martial Education</b> <b>Traits</b> also grant <b>Prowess</b>
-        <p>
-        <p><b><i>All Iron Orc Characters:</b></i>
-        <br><b>Men-at-Arms</b> Recruitment Cost: <b>+25%</b>
-        <br>Number of <b>Knights</b>: <b>+2</b>
-        <br><b>Knight Effectiveness</b>: <b>+100%</b>
-        <br><b>Accolade Glory</b> Gain: <b>+20%</b>
-          <p>
-          <p><b><i>All Iron Orc Holdings:</b></i>
-          <b>Levy</b> Size: <b>-25%</b>
+      <p>
+      <p><b><i>All Iron Orc Characters:</b></i>
+      <br><b>Men-at-Arms</b> Recruitment Cost: <b>+25%</b>
+      <br>Number of <b>Knights</b>: <b>+2</b>
+      <br><b>Knight Effectiveness</b>: <b>+100%</b>
+      <br><b>Accolade Glory</b> Gain: <b>+20%</b>
+      <p>
+      <p><b><i>All Iron Orc Holdings:</b></i>
+      <b>Levy</b> Size: <b>-25%</b>
     </td>
   </tr>
   <tr>
