@@ -23,12 +23,12 @@
       <br>&bull; <b>Marriage</b> Acceptance towards cultures of a different <b>Heritage</b>: <b>-100</b>
       <br>&bull; Very unlikely to arrange <b>Marriages</b> outside their own <b>Culture</b>
       <br>&bull;  Vassalisation Acceptance towards different <b>Cultures</b>: <b>-20</b>
-        <p>
-        <p><b>Cultural Acceptance</b> Gain: <b>+10%</b>
-          <p>
-          <p><b><i>All Dynari Characters:</b></i>
-          <br><b>Martial</b> per <b>Level of Fame</b>: <b>+1</b>
-          <br>Same <b>Culture</b> Opinion: <b>+5</b>
+      <p>
+      <p><b>Cultural Acceptance</b> Gain: <b>+10%</b>
+      <p>
+      <p><b><i>All Dynari Characters:</b></i>
+      <br><b>Martial</b> per <b>Level of Fame</b>: <b>+1</b>
+      <br>Same <b>Culture</b> Opinion: <b>+5</b>
     </td>
   </tr>
   <tr>
@@ -38,10 +38,10 @@
     <th rowspan="2">Xenophilic</td>
     <td>
       <b>Cultural Acceptance</b> Gain: <b>+25%</b>
-        <p>
-        <p><b><i>All Dynari Characters:</b></i>
-        <br>Different <b>Culture</b> Opinion: <b>+10</b>
-        <br>No Negative Opinion of Other <b>Cultures</b>: <b>Yes</b>
+      <p>
+      <p><b><i>All Dynari Characters:</b></i>
+      <br>Different <b>Culture</b> Opinion: <b>+10</b>
+      <br>No Negative Opinion of Other <b>Cultures</b>: <b>Yes</b>
     </td>
   </tr>
   <tr>
@@ -55,11 +55,11 @@
       <br>&bull; <u>Learn Language</u> <b>Success Chance</b> vs. <b>Liege</b>: <b>+50%</b>
       <br>&bull; The <u>Loyal</u> <b>Trait</b> is more common
       <br>&bull; <b>Characters</b> of this <b>Culture</b> are more willing to send away, take, and return <b>Hostages</b> with their <b>Liege</b>
-        <p>
-        <p><b><i>All Dynari Characters:</b></i>
-        <br>Opinion of <b>Liege</b>: <b>+10</b>
-          <p><b><i>All Dynari Holdings:</b></i>
-          <br><b>Popular Opinion</b>: <b>+5</b>
+      <p>
+      <p><b><i>All Dynari Characters:</b></i>
+      <br>Opinion of <b>Liege</b>: <b>+10</b>
+      <p><b><i>All Dynari Holdings:</b></i>
+      <br><b>Popular Opinion</b>: <b>+5</b>
     </td>
   </tr>
   <tr>
@@ -92,9 +92,9 @@
       <br>&bull; <b>Positive Arcana Affinity</b> and <b>Student of Magicka</b> <b>Traits</b> are more valued
       <br>&bull; <b>Negative Arcana Affinity</b> <b>Traits</b> are looked down upon
       <br>&bull; Can hold Arcane Clash <b>Contests</b> in a <u>Grand Tournament</u>
-        <p>
-        <p><b><i>All Dynari Characters:</b></i>
-        <br><b>Cultural Fascination</b> Progress: <b>-10%</b>
+      <p>
+      <p><b><i>All Dynari Characters:</b></i>
+      <br><b>Cultural Fascination</b> Progress: <b>-10%</b>
     </td>
   </tr>
   <tr>
