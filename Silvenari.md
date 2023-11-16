@@ -97,7 +97,7 @@
   <tr>
     <th rowspan="2">Esteemed Hospitality</td>
     <td>
-    &bull; <b>Rulers</b> are less likely to have <b>Courtiers</b> and <b>Guests</b> join <b>Hostile Schemes</b> against the,
+    &bull; <b>Rulers</b> are less likely to have <b>Courtiers</b> and <b>Guests</b> join <b>Hostile Schemes</b> against them
     <br>&bull; <b>Guest</b> Recruitment Cost: <b>-20%</b>
     <br>&bull; <b>Court Position</b> Salary Cost: <b>-20%</b>
     <br>&bull; <b>Characters</b> of this <b>Culture</b> are more willing to send away, take, and return <b>Hostages</b>
