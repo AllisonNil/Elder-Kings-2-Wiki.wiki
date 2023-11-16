@@ -20,14 +20,14 @@
       <br>&bull; Gain a <b>Decision</b> to recruit Winter <b>Commanders</b>
       <br>&bull; <b>Characters</b> gain <u>Hunter</u> <b>Traits</b> more often
       <br>&bull; The <b>Hunting Grounds</b> line of <b>Buildings</b> have additional bonuses in <b>Counties</b> of this <b>Culture</b>
-        <p>
-        <p><b><i>All Skaal Characters:</b></i>
-        <br>Injury Resistance (<b>Prowess</b>): <b>+3</b>
-        <br>Disease Resistance (<b>Health</b>): <b>Medium Boost</b>
-        <br><b>Travel</b> Safety: <b>+15%</b>
-          <p>
-          <p><b><i>All Skaal Holdings:</b></i>
-          <br><b>Levy</b> Size: <b>-20%</b>
+      <p>
+      <p><b><i>All Skaal Characters:</b></i>
+      <br>Injury Resistance (<b>Prowess</b>): <b>+3</b>
+      <br>Disease Resistance (<b>Health</b>): <b>Medium Boost</b>
+      <br><b>Travel</b> Safety: <b>+15%</b>
+      <p>
+      <p><b><i>All Skaal Holdings:</b></i>
+      <br><b>Levy</b> Size: <b>-20%</b>
     </td>
   </tr>
   <tr>
@@ -39,19 +39,19 @@
       <u>Taiga</u> <b>Danger</b>: <b>-19</b>
       <br><u>Glacial Tundra</u> <b>Danger</b>: <b>-48</b>
       <br><u>Taiga Hills</u> <b>Danger</b>: <b>-42</b>
-        <p>
-        <p><b><i>All Skaal Counties:</b></i>
-        <br><b>Development</b> Growth in Taiga (<b>Terrain</b>): <b>+10%</b>
-        <br><b>Development</b> Growth in Glacial Tundra (<b>Terrain</b>): <b>+10%</b>
-        <br><b>Development</b> Growth in Taiga Hills (<b>Terrain</b>): <b>+10%</b>
-          <p>
-          <p><b><i>All Skaal Holdings:</b></i>
-          <br><b>Holding</b> <b>Taxes</b> in Taiga: <b>+20%</b>
-          <br><b>Levy</b> Size in Taiga: <b>+20%</b>
-          <br><b>Holding</b> <b>Taxes</b> in Glacial Tundra: <b>+20%</b>
-          <br><b>Levy</b> Size in Glacial Tundra: <b>+20%</b>
-          <br><b>Holding</b> <b>Taxes</b> in Taiga Hills: <b>+20%</b>
-          <br><b>Levy</b> Size in Taiga Hills: <b>+20%</b>
+      <p>
+      <p><b><i>All Skaal Counties:</b></i>
+      <br><b>Development</b> Growth in Taiga (<b>Terrain</b>): <b>+10%</b>
+      <br><b>Development</b> Growth in Glacial Tundra (<b>Terrain</b>): <b>+10%</b>
+      <br><b>Development</b> Growth in Taiga Hills (<b>Terrain</b>): <b>+10%</b>
+      <p>
+      <p><b><i>All Skaal Holdings:</b></i>
+      <br><b>Holding</b> <b>Taxes</b> in Taiga: <b>+20%</b>
+      <br><b>Levy</b> Size in Taiga: <b>+20%</b>
+      <br><b>Holding</b> <b>Taxes</b> in Glacial Tundra: <b>+20%</b>
+      <br><b>Levy</b> Size in Glacial Tundra: <b>+20%</b>
+      <br><b>Holding</b> <b>Taxes</b> in Taiga Hills: <b>+20%</b>
+      <br><b>Levy</b> Size in Taiga Hills: <b>+20%</b>
   </tr>
   <tr>
     <td><i>This people is at home in the coldest regions of Nirn, far to the North. Where others freeze, they also freeze - but they endure, and they thrive.</i></td>
@@ -63,15 +63,15 @@
       <br>&bull; <b>Marriage</b> Acceptance towards others <b>Cultures</b>: <b>-50</b>
       <br>&bull; Very unlikely to arrange <b>Marriages</b> outside their own <b>Culture</b>
       <br>&bull; Vassalisation Acceptance towards different <b>Cultures</b>: <b>-20</b>
-        <p>
-        <p><b>Cultural Acceptance</b> Gain: <b>-35%</b>
-          <p>
-          <p><b><i>All Skaal Characters</b></i>
-          <br><b>Diplomatic Range</b>: <b>-25%</b>
-          <br>Same <b>Culture</b> Opinion: <b>+5</b>
-            <p>
-            <p><b><i>All Skaal Counties:</b></i>
-            <b>Control</b> Growth: <b>+0.5</b>/month
+      <p>
+      <p><b>Cultural Acceptance</b> Gain: <b>-35%</b>
+      <p>
+      <p><b><i>All Skaal Characters</b></i>
+      <br><b>Diplomatic Range</b>: <b>-25%</b>
+      <br>Same <b>Culture</b> Opinion: <b>+5</b>
+      <p>
+      <p><b><i>All Skaal Counties:</b></i>
+      <b>Control</b> Growth: <b>+0.5</b>/month
     </td>
   </tr>
   <tr>
@@ -92,10 +92,10 @@
     <td>
       &bull; <b>Characters</b> gain the <u>Herbalist</u> <b>Trait</b> more often
       <br>&bull; The <u>Herbalist</u> <b>Trait</b> has additional bonuses
-        <p>
-        <p><b><i>All Skaal Characters:</b></i>
-        <br><b>Hostile Scheme</b> <b>Success Chance</b>: <b>+5%</b>
-        <br>Friendly <b>Fatal Casualties</b>: <b>-50%</b>
+      <p>
+      <p><b><i>All Skaal Characters:</b></i>
+      <br><b>Hostile Scheme</b> <b>Success Chance</b>: <b>+5%</b>
+      <br>Friendly <b>Fatal Casualties</b>: <b>-50%</b>
     </td>
   </tr>
   <tr>
