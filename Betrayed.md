@@ -17,12 +17,12 @@
     <td>
       &bull; Can recruit <u>Chaurus Riders</u> as <b>Men-at-Arms</b>
       <br>&bull; The <b>Cattle Pastures</b> line of <b>Buildings</b> have additional bonuses in <b>Counties</b> of this <b>Culture</b>
-        <p>
-        <p><b><i>All Betrayed Counties:</b></i>
-        <br><b>Development</b> Growth in Hills (<b>Terrain</b>): <b>+10%</b>
-        <br><b>Holding Taxes</b> in Hills: <b>+10%</b>
-        <br><b>Development</b> Growth in Mountains (<b>Terrain</b>): <b>+10%</b>
-        <br><b>Holding Taxes</b> in Mountains: <b>+10%</b>
+      <p>
+      <p><b><i>All Betrayed Counties:</b></i>
+      <br><b>Development</b> Growth in Hills (<b>Terrain</b>): <b>+10%</b>
+      <br><b>Holding Taxes</b> in Hills: <b>+10%</b>
+      <br><b>Development</b> Growth in Mountains (<b>Terrain</b>): <b>+10%</b>
+      <br><b>Holding Taxes</b> in Mountains: <b>+10%</b>
     </td>
   </tr>
   <tr>
@@ -48,21 +48,21 @@
       &bull; The <b>Quarries</b> line of <b>Buildings</b> have additional bonuses in <b>Counties</b> of this <b>Culture</b>
       <br>&bull; Gain <b>Prestige</b> when completing <b>Buildings</b> in <b>Holdings</b> with either <b>Mountain</b> or <b>Desert Mountain</b> <b>Terrain</b>
       <br>&bull; Increased <b>Hunt Success Chance</b> in <u>Mountains</u> and <u>Desert Mountains</u>
-        <p>
-        <p><b><i>All Betrayed Characters:</b></i>
-        <br><u>Mountains</u> <b>Danger</b>: <b>-42</b>
-        <br><u>Desert Mountains</u> <b>Danger</b>: <b>-42</b>
-        <br><u>Volcanic Ashlands</u> <b>Danger</b>: <b>-52</b>
-        <p>
-          <p><b><i>All Betrayed Counties:</b></i>
-          <br><b>Development</b> Growth in the Mountains (<b>Terrain</b>): <b>+20%</b>
-          <br><b>Development</b> Growth in Desert Mountains (<b>Terrain</b>): <b>+35%</b>
-          <p>
-            <p><b><i>All Betrayed Holdings:</b></i>
-            <br><b>Building</b> Construction Cost in Mountains: <b>-10%</b>
-            <br><b>Holding</b> Construction Cost in Mountains: <b>-10%</b>
-            <br><b>Building</b> Construction Cost in Desert Mountains: <b>-10%</b>
-            <br><b>Holding</b> Construction Cost in Desert Mountains: <b>-10%</b>
+      <p>
+      <p><b><i>All Betrayed Characters:</b></i>
+      <br><u>Mountains</u> <b>Danger</b>: <b>-42</b>
+      <br><u>Desert Mountains</u> <b>Danger</b>: <b>-42</b>
+      <br><u>Volcanic Ashlands</u> <b>Danger</b>: <b>-52</b>
+      <p>
+      <p><b><i>All Betrayed Counties:</b></i>
+      <br><b>Development</b> Growth in the Mountains (<b>Terrain</b>): <b>+20%</b>
+      <br><b>Development</b> Growth in Desert Mountains (<b>Terrain</b>): <b>+35%</b>
+      <p>
+      <p><b><i>All Betrayed Holdings:</b></i>
+      <br><b>Building</b> Construction Cost in Mountains: <b>-10%</b>
+      <br><b>Holding</b> Construction Cost in Mountains: <b>-10%</b>
+      <br><b>Building</b> Construction Cost in Desert Mountains: <b>-10%</b>
+      <br><b>Holding</b> Construction Cost in Desert Mountains: <b>-10%</b>
     </td>
   </tr>
   <tr>
@@ -74,10 +74,10 @@
       &bull; The <u>Winter Soldier</u> <b>Commander Trait</b> is more common
       <br>&bull; Some <b>Commander Traits</b> and <b>Personality Traits</b> have extra Winter bonuses
       <br>&bull; Gain a <b>Decision</b> to recruit Winter <b>Commanders</b>
-        <p>
-        <p><b><i>All Betrayed Characters:</b></i>
-        <br><u>Taiga</u> <b>Danger</b>: <b>-19</b>
-        <br><u>Taiga Hills</u> <b>Danger</b>: <b>-23</b>
+      <p>
+      <p><b><i>All Betrayed Characters:</b></i>
+      <br><u>Taiga</u> <b>Danger</b>: <b>-19</b>
+      <br><u>Taiga Hills</u> <b>Danger</b>: <b>-23</b>
     </td>
   </tr>
   <tr>
@@ -89,19 +89,19 @@
       <u>Taiga</u> <b>Danger</b>: <b>-19</b>
       <br><u>Glacial Tundra</u> <b>Danger</b>: <b>-48</b>
       <br><u>Taiga Hills</u> <b>Danger</b>: <b>-42</b>
-        <p>
-        <p><b><i>All Betrayed Counties:</b></i>
-        <br><b>Development</b> Growth in Taiga (<b>Terrain</b>): <b>+10%</b>
-        <br><b>Development</b> Growth in Glacial Tundra (<b>Terrain</b>): <b>+10%</b>
-        <br><b>Development</b> Growth in Taiga Hills (<b>Terrain</b>): <b>+10%</b>
-          <p>
-          <p><b><i>All Betrayed Holdings:</b></i>
-          <br><b>Holding</b> <b>Taxes</b> in Taiga: <b>+20%</b>
-          <br><b>Levy</b> Size in Taiga: <b>+20%</b>
-          <br><b>Holding</b> <b>Taxes</b> in Glacial Tundra: <b>+20%</b>
-          <br><b>Levy</b> Size in Glacial Tundra: <b>+20%</b>
-          <br><b>Holding</b> <b>Taxes</b> in Taiga Hills: <b>+20%</b>
-          <br><b>Levy</b> Size in Taiga Hills: <b>+20%</b>
+      <p>
+      <p><b><i>All Betrayed Counties:</b></i>
+      <br><b>Development</b> Growth in Taiga (<b>Terrain</b>): <b>+10%</b>
+      <br><b>Development</b> Growth in Glacial Tundra (<b>Terrain</b>): <b>+10%</b>
+      <br><b>Development</b> Growth in Taiga Hills (<b>Terrain</b>): <b>+10%</b>
+      <p>
+      <p><b><i>All Betrayed Holdings:</b></i>
+      <br><b>Holding</b> <b>Taxes</b> in Taiga: <b>+20%</b>
+      <br><b>Levy</b> Size in Taiga: <b>+20%</b>
+      <br><b>Holding</b> <b>Taxes</b> in Glacial Tundra: <b>+20%</b>
+      <br><b>Levy</b> Size in Glacial Tundra: <b>+20%</b>
+      <br><b>Holding</b> <b>Taxes</b> in Taiga Hills: <b>+20%</b>
+      <br><b>Levy</b> Size in Taiga Hills: <b>+20%</b>
   </tr>
   <tr>
     <td><i>This people is at home in the coldest regions of Nirn, far to the North. Where others freeze, they also freeze - but they endure, and they thrive.</i></td>
