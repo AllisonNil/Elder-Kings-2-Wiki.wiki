@@ -23,12 +23,12 @@
       <br>&bull; <b>Marriage</b> Acceptance towards cultures of a different <b>Heritage</b>: <b>-100</b>
       <br>&bull; Very unlikely to arrange <b>Marriages</b> outside their own <b>Culture</b>
       <br>&bull;  Vassalisation Acceptance towards different <b>Cultures</b>: <b>-20</b>
-        <p>
-        <p><b>Cultural Acceptance</b> Gain: <b>+10%</b>
-          <p>
-          <p><b><i>All Barsaebic Characters:</b></i>
-          <br><b>Martial</b> per <b>Level of Fame</b>: <b>+1</b>
-          <br>Same <b>Culture</b> Opinion: <b>+5</b>
+      <p>
+      <p><b>Cultural Acceptance</b> Gain: <b>+10%</b>
+      <p>
+      <p><b><i>All Barsaebic Characters:</b></i>
+      <br><b>Martial</b> per <b>Level of Fame</b>: <b>+1</b>
+      <br>Same <b>Culture</b> Opinion: <b>+5</b>
     </td>
   </tr>
   <tr>
@@ -41,22 +41,22 @@
       <br>&bull; <b>Fort Level</b> for <b>Castles</b> in Jungle <b>Terrain</b>: <b>+2</b>
       <br>&bull; <b>Fort Level</b> for <b>Tribes</b> in Valenwood <b>Terrain</b>: <b>+1</b>
       <br>&bull; <b>Fort Level</b> for <b>Castles</b> in Valenwood </b>Terrain</b>: <b>+2</b>
-        <p>
-        <p><b><i>All Barsaebic Characters:</b></i>
-        <br><b>Advantage</b> in Jungle: <b>+2</b>
-        <br><u>Jungle</u> <b>Danger</b>: <b>-65</b>
-        <br><b>Advantage</b> in Jungle Hills: <b>+2</b>
-        <br><u>Jungle Hills</u> <b>Danger</b>: <b>-70</b>
-        <br><b>Advantage</b> in Valenwood: <b>+2</b>
-        <br><u>Valenwood</u> <b>Danger</b>: <b>-25</b>
-        <br><b>Advantage</b> in Valenwood Hills: <b>+2</b>
-        <br><u>Valenwood Hills</u> <b>Danger</b>: <b>.-26</b>
-          <p>
-          <p><b><i>All Barsaebic Counties:</b></i>
-          <br><b>Development</b> Growth in Jungle (<b>Terrain</b>): <b>+35</b>
-          <br><b>Development</b> Growth in Jungle Hills (<b>Terrain</b>): <b>+25%</b>
-          <br><b>Development</b> Growth in Valenwood (<b>Terrain</b>): <b>+35%</b>
-          <br><b>Development</b> Growth in Valenwood Hills (<b>Terrain</b>): <b>+25%</b>
+      <p>
+      <p><b><i>All Barsaebic Characters:</b></i>
+      <br><b>Advantage</b> in Jungle: <b>+2</b>
+      <br><u>Jungle</u> <b>Danger</b>: <b>-65</b>
+      <br><b>Advantage</b> in Jungle Hills: <b>+2</b>
+      <br><u>Jungle Hills</u> <b>Danger</b>: <b>-70</b>
+      <br><b>Advantage</b> in Valenwood: <b>+2</b>
+      <br><u>Valenwood</u> <b>Danger</b>: <b>-25</b>
+      <br><b>Advantage</b> in Valenwood Hills: <b>+2</b>
+      <br><u>Valenwood Hills</u> <b>Danger</b>: <b>.-26</b>
+      <p>
+      <p><b><i>All Barsaebic Counties:</b></i>
+      <br><b>Development</b> Growth in Jungle (<b>Terrain</b>): <b>+35</b>
+      <br><b>Development</b> Growth in Jungle Hills (<b>Terrain</b>): <b>+25%</b>
+      <br><b>Development</b> Growth in Valenwood (<b>Terrain</b>): <b>+35%</b>
+      <br><b>Development</b> Growth in Valenwood Hills (<b>Terrain</b>): <b>+25%</b>
     </td>
   </tr>
   <tr>
@@ -67,24 +67,24 @@
     <td>
       &bull; The <b>Wetland Farms</b> line of <b>Buildings</b> have additional bonuses in <b>Counties</b> of this <b>Culture</b>
       <br>&bull; The <b>Outposts</b> line of <b>Buildings</b> have additional bonuses in <b>Counties</b> of this <b>Culture</b>
-        <p>
-        <p><b><i>All Barsaebic Characters:</b></i>
-        <br><u>Jungle</u> <b>Danger</b>: <b>-42</b>
-        <br><u>Wetlands</u> <b>Danger</b>: <b>-65</b>
-        <br><u>Black Marsh</u> <b>Danger</b>: <b>-28</b>
-          <p>
-          <p><b><i>All Barsaebic Counties:</b></i>
-          <br><b>Development</b> Growth in Jungle (<b>Terrain</b>): <b>+25%</b>
-          <br><b>Development</b> Growth in Jungle Hills (<b>Terrain</b>): <b>+25%</b>
-          <br><b>Development</b> Growth in Black Marsh (<b>Terrain</b>): <b>+10%</b>
-            <p>
-            <p><b><i>All Barsaebic Holdings:</b></i>
-            <br><b>Building</b> Construction Cost in Jungle: <b>-15%</b>
-            <br><b>Holding</b> Construction Cost in Jungle: <b>-15%</b>
-            <br><b>Building</b> Construction Cost in Jungle Hills: <b>-15%</b>
-            <br><b>Holding</b> Construction Cost in Jungle Hills: <b>-15%</b>
-            <br><b>Building</b> Construction Cost in Black Marsh: <b>-15%</b>
-            <br><b>Holding</b> Construction Cost in Black Marsh: <b>-15%</b>
+      <p>
+      <p><b><i>All Barsaebic Characters:</b></i>
+      <br><u>Jungle</u> <b>Danger</b>: <b>-42</b>
+      <br><u>Wetlands</u> <b>Danger</b>: <b>-65</b>
+      <br><u>Black Marsh</u> <b>Danger</b>: <b>-28</b>
+      <p>
+      <p><b><i>All Barsaebic Counties:</b></i>
+      <br><b>Development</b> Growth in Jungle (<b>Terrain</b>): <b>+25%</b>
+      <br><b>Development</b> Growth in Jungle Hills (<b>Terrain</b>): <b>+25%</b>
+      <br><b>Development</b> Growth in Black Marsh (<b>Terrain</b>): <b>+10%</b>
+      <p>
+      <p><b><i>All Barsaebic Holdings:</b></i>
+      <br><b>Building</b> Construction Cost in Jungle: <b>-15%</b>
+      <br><b>Holding</b> Construction Cost in Jungle: <b>-15%</b>
+      <br><b>Building</b> Construction Cost in Jungle Hills: <b>-15%</b>
+      <br><b>Holding</b> Construction Cost in Jungle Hills: <b>-15%</b>
+      <br><b>Building</b> Construction Cost in Black Marsh: <b>-15%</b>
+      <br><b>Holding</b> Construction Cost in Black Marsh: <b>-15%</b>
     </td>
   </tr>
   <tr>
@@ -117,9 +117,9 @@
       <br>&bull; <b>Positive Arcana Affinity</b> and <b>Student of Magicka</b> <b>Traits</b> are more valued
       <br>&bull; <b>Negative Arcana Affinity</b> <b>Traits</b> are looked down upon
       <br>&bull; Can hold Arcane Clash <b>Contests</b> in a <u>Grand Tournament</u>
-        <p>
-        <p><b><i>All Barsaebic Characters:</b></i>
-        <br><b>Cultural Fascination</b> Progress: <b>-10%</b>
+      <p>
+      <p><b><i>All Barsaebic Characters:</b></i>
+      <br><b>Cultural Fascination</b> Progress: <b>-10%</b>
     </td>
   </tr>
   <tr>
