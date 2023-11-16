@@ -21,13 +21,13 @@
       <br>&bull; Gain a <b>Decision</b> to recruit Winter <b>Commanders</b>
       <br>&bull; Certain <b>Traits</b> such as <u>Brave</u>, <u>Gregarious</u>, <u>Generous</u> or <u>Aspiring Blademaster</u> give <b>Popular Opinion</b>
       <br>&bull; Unlocks the ability to sail in Major Rivers
-        <p>
-        <p><b><i>All Eastmarcher Characters:</b></i>
-        <br><b>Councillor</b> Opinion: <b>+10</b>
-        <br><u>Glory Hound</u> <b>Vassal</b> Opinion: <b>-15</b>
-        <br><u>Taiga</u> <b>Danger</b>: <b>-19</b>
-        <br><u>Glacial Tundra</u> <b>Danger</b>: <b>-26</b>
-        <br><u>Taiga Hills</u> <b>Danger</b>: <b>-19</b>
+      <p>
+      <p><b><i>All Eastmarcher Characters:</b></i>
+      <br><b>Councillor</b> Opinion: <b>+10</b>
+      <br><u>Glory Hound</u> <b>Vassal</b> Opinion: <b>-15</b>
+      <br><u>Taiga</u> <b>Danger</b>: <b>-19</b>
+      <br><u>Glacial Tundra</u> <b>Danger</b>: <b>-26</b>
+      <br><u>Taiga Hills</u> <b>Danger</b>: <b>-19</b>
     </td>
   </tr>
   <tr>
@@ -58,11 +58,11 @@
       <br>&bull; <b>Knights</b> are slightly more prone to injury during <b>Battles</b>
       <br>&bull; The <u>Honest</u> and <u>Arrogant</u> <b>Traits</b> have bonuses
       <br>&bull; Unlocks the <b>Duel for a Title</b>, allowing characters to start a <b>Duel</b> in order to press a <b>Claim</b>
-        <p>
-        <p><b>Cultural Acceptance</b> Gain: <b>-25%</b>
-          <p>
-          <p><b><i>All Eastmarcher Characters:</b></i>
-          <br><b>Prowess</b> per <b>Level of Fame</b>: <b>+1</b>
+      <p>
+      <p><b>Cultural Acceptance</b> Gain: <b>-25%</b>
+      <p>
+      <p><b><i>All Eastmarcher Characters:</b></i>
+      <br><b>Prowess</b> per <b>Level of Fame</b>: <b>+1</b>
     </td>
   </tr>
   <tr>
@@ -75,10 +75,10 @@
       <br>&bull; The <b>Tradeport</b> line of <b>Buildings</b> increase <b>Levies</b> in <b>Counties</b> of this <b>Culture</b>
       <br>&bull; Unlocks the ability to sail in Major Rivers
       <br>&bull; The <b>Tradeport</b> line of <b>Buildings</b> can be constructed in coastal <b>Tribe Holdings</b>
-        <p>
-        <p><b><i>All Eastmarcher Characters:</b></i>
-        <br><b>Embarkation</b> Cost: <b>-25%</b>
-        <br><u>Sea</u> <b>Danger</b>: <b>-45</b>
+      <p>
+      <p><b><i>All Eastmarcher Characters:</b></i>
+      <br><b>Embarkation</b> Cost: <b>-25%</b>
+      <br><u>Sea</u> <b>Danger</b>: <b>-45</b>
     </td>
   </tr>
   <tr>
