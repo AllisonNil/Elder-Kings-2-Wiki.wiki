@@ -42,9 +42,9 @@
       <br>&bull; Characters of this <b>Culture</b> will more frequently <b>Torture</b> their <b>Prisoners</b> but less often kill them by doing so
       <br>&bull; Characters of this <b>Culture</b> will rarely gain trophy <b>Artifacts</b> from <b>Torture</b>
       <br>&bull; <u>Sadistic</u> <b>Characters</b> are admired whilste <u>Compassionate</u> and <u>Shy</u> individuals are scorned
-        <p>
-        <p><b><i>All Saliache Characters:</b></i>
-        <br>Natural <b>Dread</b>: <b>+10</b>
+      <p>
+      <p><b><i>All Saliache Characters:</b></i>
+      <br>Natural <b>Dread</b>: <b>+10</b>
     </td>
   </tr>
   <tr>
@@ -103,9 +103,9 @@
       <br>&bull; <b>Positive Arcana Affinity</b> and <b>Student of Magicka</b> <b>Traits</b> are more valued
       <br>&bull; <b>Negative Arcana Affinity</b> <b>Traits</b> are looked down upon
       <br>&bull; Can hold Arcane Clash <b>Contests</b> in a <u>Grand Tournament</u>
-        <p>
-        <p><b><i>All Saliache Characters:</b></i>
-        <br><b>Cultural Fascination</b> Progress: <b>-10%</b>
+      <p>
+      <p><b><i>All Saliache Characters:</b></i>
+      <br><b>Cultural Fascination</b> Progress: <b>-10%</b>
     </td>
   </tr>
   <tr>
