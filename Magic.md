@@ -19,7 +19,7 @@ Elder Kings 2 adds a spellcasting system to CK3 using Magicka as a resource. Mag
 | Name | Level | Effects | Magicka Cost |
 | ------------- | ------------- | ------------- | ------------- |
 | Detract Magicka | Novice | Target Character loses 100 magicka *(hostile)* | 20 |
-| Elemental Cloak | Apprentice | ? | 40 |
+| Elemental Cloak | Apprentice | +4 Prowess, +4 Natural Dread | 40 |
 | Destroy Walls | Journeyman | Walls Destroyed: -2/4/6/8/10 Fort Level, -10/20/30/40/50% Hostile Raid Time for 5 years *(province)* *(hostile)* | 60/114/162/204/240 |
 | Inflict Wounds | Expert | Gains the Wounded trait *(hostile)* | 80 |
 | Devastate Province | Master | -50% Supply Limit, -50% Holding Taxes, -50% Development Growth for 5 years, Development will change by -1 *(province)* *(hostile)* | 100 |
@@ -36,34 +36,39 @@ Elder Kings 2 adds a spellcasting system to CK3 using Magicka as a resource. Mag
 #### Illusion
 | Name | Level | Effects | Magicka Cost |
 | ------------- | ------------- | ------------- | ------------- |
-| Demoralize | Novice | Demoralize: -2 Advantage for 5 years *(hostile)* | 20 |
-| Charm | Novice | Increase opinion by +20/+40 *and* Charm: +20%/+40% Personal Scheme Success Chance against target | 20/68 |
-| Frenzy | Apprentice | Causes a Mental Break *(hostile)* | 40 |
-| Creeping Shadows | Journeyman | Creeping Shadows: -20 Hostile Scheme Resistance *(hostile)* | 60 |
-| Calm | Journeyman | Loses Stress depending on the quality of the Spell | 60/114 |
+| Muffled Sense | Novice | Hostile Scheme Resistance -20 *(hostile)* | 20 |
+| Charm | Apprentice | Increase opinion by +2/4/6/8/10 *and* +5/10/15/25/25% Personal Scheme Success Chance | 40/76/108/136/160 |
+| Calm | Journeyman | Loses Stress depending on the quality of the Spell | 60/114/162/204/240 |
 | Exasperate | Expert | Gains Stress depending on the quality of the Spell *(hostile)* | 80/272 |
 | Mass Hysteria | Master | Mass Hysteria: -50 Popular Opinion *(province)* *(hostile)* | 100 |
 
 #### Restoration
 | Name | Level | Effects | Magicka Cost |
 | ------------- | ------------- | ------------- | ------------- |
-| Resilience | Novice | Resilience: Small Health Boost for 5 years | 20 |
+| Exuberance | Novice | +10/20/30/40/50 Fertility, and Small/Medium/Significant/Huge Health Boost for 5 years | 20/38/54/68/80 |
 | Remedy Illness | Apprentice | Cures lesser illnesses, but not major ones like the Knahaten Flu | 40 |
 | Mend Wound | Journeyman | Heals wounds and cures infections | 60 |
-| Lift Curse | Expert | Lifts curses placed on the target | 80 |
-| Cure Disease | Master | Cures any disease | 100 |
+| Turn Undead | Journeyman | Weakens/Destroys undead targets *(hostile)* | 60 |
+| Cure Disease | Expert | Cures any disease | 80 |
+| Spread Vitality | Master | *(province)* | 100 |
+| Lift Curse | Master | Lifts curses placed on the target | 100 |
 
 #### Necromancy
 | Name | Level | Effects | Magicka Cost |
 | ------------- | ------------- | ------------- | ------------- |
+| Raise Skeletal Knight | Novice | Summons a Skeletal Knight | 20 |
+| Leech Health | Apprentice | Target Health Down depending on power, You Health Up depending on power *(hostile)* | 40/76/108/136/160 |
+| Claim Corpse | Journeyman | Target becomes Undead Thrall if they die by other means than execution within 5 years | 60 |
 | Raise Dead | Unlocked by the Necromancer trait | Summons a regiment of 100/200/300/400/500 Risen Dead; Skirmisher Men-at-Arms | 30/57/81/102/120 |
 
 ## Rituals
 #### Conjuration
 | Name | Level | Effects | Magicka Upkeep |
 | ------------- | ------------- | ------------- | ------------- |
-| Bound Weapon | Journeyman | +5 Prowess | -0.5 |
-| Bound Armor | Journeyman | +10 Prowess | -1.0 |
+| Oblivion Councel | Novice | +5% Monthly Lifestyle Experience | -0.2 |
+| Bound Armor | Apprentice | +10 Prowess | -0.4 |
+| Empower Magick | Master | +20% Mage Siege, +10% Mage Damage, +10% Spellblade Damage, +20% Spellblade Pursuit | -0.8 |
+
 
 #### Destruction
 | Name | Level | Effects | Magicka Upkeep |
@@ -74,10 +79,9 @@ Elder Kings 2 adds a spellcasting system to CK3 using Magicka as a resource. Mag
 #### Alteration
 | Name | Level | Effects | Magicka Upkeep |
 | ------------- | ------------- | ------------- | ------------- |
-| Shield | Novice | -5% Friendly Fatal Casualties | -0.5 |
-| Swift Swim | Journeyman | +30% Naval Speed | -1.0 |
-| Feather | Journeyman | +30% Movement Speed | -1.0 |
-| Oakflesh | Master | -20% Friendly Fatal Casualties | -1.5 |
+| Feather | Novice | +20 Travel Speed | -0.2 |
+| Oakflesh | Apprentice | +10 Travel Safety | -0.4 |
+| Swift Swim | Master | +10% Naval Speed, +10% Army Movement Speed | -0.8 |
 
 #### Illusion
 | Name | Level | Effects | Magicka Upkeep |
@@ -88,11 +92,17 @@ Elder Kings 2 adds a spellcasting system to CK3 using Magicka as a resource. Mag
 #### Restoration
 | Name | Level | Effects | Magicka Upkeep |
 | ------------- | ------------- | ------------- | ------------- |
-| Fortify Diplomacy | Novice | +2 Diplomacy | -0.5 |
-| Fortify Martial | Novice | +2 Martial | -0.5 |
-| Fortify Stewardship | Novice | +2 Stewardship | -0.5 |
-| Fortify Intrigue | Novice | +2 Intrigue | -0.5 |
-| Fortify Learning | Novice | +2 Learning | -0.5 |
-| Fortify Prowess | Novice | +2 Prowess | -0.5 |
-| Fortify Arcana | Novice | +2 Arcana | -0.5 |
-| Resist Disease | Apprentice | Huge Disease Resistance Boost | -0.5 |
+| Fortify Diplomacy | Novice | +2 Diplomacy | -0.2 |
+| Fortify Martial | Novice | +2 Martial | -0.2 |
+| Fortify Stewardship | Novice | +2 Stewardship | -0.2 |
+| Fortify Intrigue | Novice | +2 Intrigue | -0.2 |
+| Fortify Learning | Novice | +2 Learning | -0.2 |
+| Resilience | Apprentice | Huge Disease Resistance Boost, Medium Health Boost, +5 Injury Resistance | -0.4 |
+| Mass Healing | Master | -25% Friendly Fatal Casualties, +25% Levy Reinforcement Rate | -0.8 |
+
+
+#### Necromancy
+| Name | Level | Effects | Magicka Upkeep |
+| ------------- | ------------- | ------------- | ------------- |
+| Bone Mantle | Novice | +10 Natural Dread | -0.2 |
+| Unhallowed Earth | Apprentice | Empowers the Summon Skeletal Knights Spell | -0.4 |
