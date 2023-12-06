@@ -8,7 +8,7 @@ Elder Kings 2 adds a spellcasting system to CK3 using Magicka as a resource. Mag
 #### Conjuration
 | Name | Level | Effects | Magicka Cost |
 | ------------- | ------------- | ------------- | ------------- |
-| Summon Atronach | Novice | Stone Atronach: +1/2/3/4/5 Arcana, +1/2/3/4/5 Prowess for 5 years | 20, 38, 54, 68, 80  |
+| Summon Atronach | Novice | Stone Atronach: +1/2/3/4/5 Arcana, +1/2/3/4/5 Prowess for 5 years | 20/38/54/68/80  |
 | Banish Daedra | Apprentice | The target Daedra character is banished to Oblivion — "killing" them *(hostile)*| 40 |
 | Unleash Lesser Daedra | Journeyman | -10% Development Growth, -0.1 Control Growth, +25 Danger *(province)* *(hostile)* | 40 |
 | Summon Dremora | Expert | Summons a powerful Dremora to serve for 5 years | 80 |
@@ -20,7 +20,7 @@ Elder Kings 2 adds a spellcasting system to CK3 using Magicka as a resource. Mag
 | ------------- | ------------- | ------------- | ------------- |
 | Detract Magicka | Novice | Target Character loses 100 magicka *(hostile)* | 20 |
 | Elemental Cloak | Apprentice | ? | 40 |
-| Destroy Walls | Journeyman | Walls Destroyed: -2/4/6/8/10 Fort Level, -10/20/30/40/50% Hostile Raid Time for 5 years *(province)* *(hostile)* | 60, 114, 162, 204, 240 |
+| Destroy Walls | Journeyman | Walls Destroyed: -2/4/6/8/10 Fort Level, -10/20/30/40/50% Hostile Raid Time for 5 years *(province)* *(hostile)* | 60/114/162/204/240 |
 | Inflict Wounds | Expert | Gains the Wounded trait *(hostile)* | 80 |
 | Devastate Province | Master | -50% Supply Limit, -50% Holding Taxes, -50% Development Growth for 5 years, Development will change by -1 *(province)* *(hostile)* | 100 |
 
@@ -28,7 +28,7 @@ Elder Kings 2 adds a spellcasting system to CK3 using Magicka as a resource. Mag
 | Name | Level | Effects | Magicka Cost |
 | ------------- | ------------- | ------------- | ------------- |
 | Burden | Novice | Burdened: -50% Travel Speed for 5 years *(hostile)* | 20 |
-| Fortify Walls | Apprentice | Walls Fortified: +1/2/3/4/5 Fort Level, +20/40/60/80/100% Hostile Raid Time for 5 years *(province)* | 40, 76, 108, 136, 160 |
+| Fortify Walls | Apprentice | Walls Fortified: +1/2/3/4/5 Fort Level, +20/40/60/80/100% Hostile Raid Time for 5 years *(province)* | 40/76/108/136/160 |
 | Transmute | Journeyman | Gains 20/40/60/80/100 Gold Drakes | 60/114/162/204/240 |
 | Dispel | Expert | Removes hostile spell effects | 80 |
 | Absorb Skill | Master | Target Characters skill is reduced by 6 and Users skill is raised by 6 for 5 years *(hostile)* | 100 |
