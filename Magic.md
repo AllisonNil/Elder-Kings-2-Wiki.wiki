@@ -7,33 +7,30 @@ Elder Kings 2 adds a spellcasting system to CK3 using Magicka as a resource. Mag
 #### Conjuration
 | Name | Level | Effects | Magicka Cost |
 | ------------- | ------------- | ------------- | ------------- |
-| Summon Familiar | Novice | Scamp: +1 Arcana, +1 Intrigue, +1 Learning, +10 Hostile Scheme Resistance for 20 years | 20 |
-| Summon Daedra | Apprentice | Flame Atronach: +5 Arcana, +5 Prowess, +10 Natural Dread for 20 Years | 40 |
-| Banish Daedra | Journeyman | The target Daedra character is banished to Oblivion — "killing" them *(hostile)* | 40 |
+| Summon Atronach | Novice | Stone Atronach: +1/2/3/4/5 Arcana, +1/2/3/4/5 Prowess for 5 years | 20, 38, 54, 68, 80  |
+| Banish Daedra | Apprentice | The target Daedra character is banished to Oblivion — "killing" them *(hostile)*| 40 |
+| Unleash Lesser Daedra | Journeyman | ? *(province)* *(hostile)* | 40 |
 | Summon Dremora | Expert | Summons a powerful Dremora to serve for 5 years | 80 |
-| Summon Daedric Army | Master | Summons a regiment of 100/200/300/400/500 Daedra; Spearmen Men-at-Arms | 100/190/270/340/400 |
+| Summon Daedric Army | Master | Summons a regiment of 50/100/150/200/250 Daedra; Heavy Infantry Men-at-Arms | 100/190/270/340/400 |
 
-* ***Summon Daedra and Summon Familiar are mutually exclusive.***
 
 #### Destruction
 | Name | Level | Effects | Magicka Cost |
 | ------------- | ------------- | ------------- | ------------- |
-| Inflict Wounds | Novice | Usable once per year — Gains the Wounded trait *(hostile)* | 20 |
-| Weakness to Disease | Apprentice | Weakness to Disease: Tiny Health Penalty for 5 years *(hostile)* | 40 |
+| Detract Magicka | Novice | Target Character loses 100 magicka *(hostile)* | 20 |
+| Elemental Cloak | Apprentice | ? | 40 |
 | Destroy Walls | Journeyman | Walls Destroyed: -1 Fort Level, -20% Hostile Raid Time for 5 years *(province)* *(hostile)* | 60 |
-| Firestorm | Expert | Firestorm: -25% Supply Level, -2 Fort Level, -25% Holding Taxes for 3 years *(province)* *(hostile)* | 80 |
-| Weakness to Weapons | Master | Weakness to Weapons: +20% Friendly Casualties for 5 years *(hostile)* | 100 |
+| Inflict Wounds | Expert | Gains the Wounded trait *(hostile)* | 80 |
+| Devastate Province | Master | ? *(province)* *(hostile)* | 100 |
 
 #### Alteration
 | Name | Level | Effects | Magicka Cost |
 | ------------- | ------------- | ------------- | ------------- |
-| Dispel | Novice | Removes all effects of hostile Spells | 20 |
-| Fortify Walls | Apprentice | Walls Fortified: +1 Fort Level, +20% Hostile Raid Time for 5 years *(province)* | 40 |
-| Damage Skill | Journeyman | Any one Skill other than Arcana is damaged by -2 for 5 years *(hostile)* | 60 |
-| Burden | Journeyman | Burdened: -30% Naval Speed, -30% Movement Speed for 1 year *(hostile)* | 60 |
-| Transmute | Journeyman | Gains 50/100/150/200/250 Gold Drakes | 60/114/162/204/240 |
-| Mass Paralysis | Expert | Does nothing as of right now *(province)* *(hostile)* | 80 |
-| Damage Attribute | Master | Health Damaged: Severe Health Penalty for 5 years *or* Fertility Damaged: -15% Fertility for 5 years *(hostile)* | 100 |
+| Burden | Novice | Burdened: -50% Travel Speed for 5 years *(hostile)* | 20 |
+| Fortify Walls | Apprentice | Walls Fortified: +1/2/3/4/5 Fort Level, +20/40/60/80/100% Hostile Raid Time for 5 years *(province)* | 40, 76, 108, 136, 160 |
+| Transmute | Journeyman | Gains 20/40/60/80/100 Gold Drakes | 60/114/162/204/240 |
+| Dispel | Expert | Removes hostile spell effects | 80 |
+| Absorb Skill | Master | Target Characters skill is reduced by 6 and Users skill is raised by 6 for 5 years *(hostile)* | 100 |
 
 #### Illusion
 | Name | Level | Effects | Magicka Cost |
