@@ -4,12 +4,13 @@ Elder Kings 2 adds a spellcasting system to CK3 using Magicka as a resource. Mag
 * Some spells come in variations of quality; Petty, Lesser, Common, Greater, and Grand.
 * "*(hostile)*" spells change opinion of you (not Court Mage) by -30 for 5 years.
 * "*(province)*" spells affect a County Title rather than a Character.
+* "*(province)* *(hostile)*" spells require you to be in the target county (i.e. in an army)
 #### Conjuration
 | Name | Level | Effects | Magicka Cost |
 | ------------- | ------------- | ------------- | ------------- |
 | Summon Atronach | Novice | Stone Atronach: +1/2/3/4/5 Arcana, +1/2/3/4/5 Prowess for 5 years | 20, 38, 54, 68, 80  |
 | Banish Daedra | Apprentice | The target Daedra character is banished to Oblivion — "killing" them *(hostile)*| 40 |
-| Unleash Lesser Daedra | Journeyman | ? *(province)* *(hostile)* | 40 |
+| Unleash Lesser Daedra | Journeyman | -10% Development Growth, -0.1 Control Growth, +25 Danger *(province)* *(hostile)* | 40 |
 | Summon Dremora | Expert | Summons a powerful Dremora to serve for 5 years | 80 |
 | Summon Daedric Army | Master | Summons a regiment of 50/100/150/200/250 Daedra; Heavy Infantry Men-at-Arms | 100/190/270/340/400 |
 
@@ -19,9 +20,9 @@ Elder Kings 2 adds a spellcasting system to CK3 using Magicka as a resource. Mag
 | ------------- | ------------- | ------------- | ------------- |
 | Detract Magicka | Novice | Target Character loses 100 magicka *(hostile)* | 20 |
 | Elemental Cloak | Apprentice | ? | 40 |
-| Destroy Walls | Journeyman | Walls Destroyed: -1 Fort Level, -20% Hostile Raid Time for 5 years *(province)* *(hostile)* | 60 |
+| Destroy Walls | Journeyman | Walls Destroyed: -2/4/6/8/10 Fort Level, -10/20/30/40/50% Hostile Raid Time for 5 years *(province)* *(hostile)* | 60, 114, 162, 204, 240 |
 | Inflict Wounds | Expert | Gains the Wounded trait *(hostile)* | 80 |
-| Devastate Province | Master | ? *(province)* *(hostile)* | 100 |
+| Devastate Province | Master | -50% Supply Limit, -50% Holding Taxes, -50% Development Growth for 5 years, Development will change by -1 *(province)* *(hostile)* | 100 |
 
 #### Alteration
 | Name | Level | Effects | Magicka Cost |
