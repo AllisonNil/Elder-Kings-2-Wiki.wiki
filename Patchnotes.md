@@ -10,6 +10,7 @@ New Cultural Traditions:
 - Imperial Battlemages, for Heartlander and Nibenese, replacing Astute Diplomats and Welcoming respectively
 - Ut-Nibenu Folklore, for Nibenu, replacing Dexterous Fishermen
 - Snake Palace and Danger Sense, for Tsaesci and Rim-Men, replacing Garden Architects and Refined Poetry for the former, Philosopher Culture for the latter
+
 Events:
 - 68 new Travel events
 - 11 new Lifestyle events
@@ -119,10 +120,12 @@ Abdication:
 * Being infirm lowers these values to 40 and 60 years
 * Abdication is not possible if the scales of power are swung against you, unless the regent is your heir
 * Abdication costs a hefty sum of dynasty prestige
+
 Rule By Might Succession:
 * Landed children may now duel their parent for the title. The AI will do that once a ruler grows too old or weak. Incapable rulers will surrender by default
 * Rule By Might duels to the death may now result in an option to spare the life of the loser
 * Other claimants are now able to join in on the sibling duels during Rule By Might Succession
+
 Culture:
 * Instead of activity blockers based on Pariah status, this is now handled through acceptance modifiers
 * Imperial Legacy is now not unlocked by Cyrodiilic Heritage, but instead available to non-Cyrodiilics ruling either Cyrodiil or the Potentate
@@ -130,11 +133,13 @@ Culture:
 * Rimmenese given Coin and Sword tradition, replacing Imperial Legacy
 * Malapiit given Jungle Dwellers tradition, replacing Agrarian
 * Nibenu and Salaboiche given Attuned to Magicka tradition, replacing Sorcerer Kings
+
 Magic:
 * Magic education effect moved from Sorcerer Kings to the Attuned to Magicka tradition
 * Arcana Claim and Disruption effects moved from Attuned to Magicka to Sorcerer Kings tradition
 * Magic education effect added to Knight-Paladins tradition
 * Mastery over Undeath tradition Necromancer trait arcana boost removed, instead gives a Necromancy spell cost reduction
+
 Other:
 * Rebalance of both EK and vanilla artifacts, reducing their bonuses across the board
 * Made inspirations for realms playing tall more common
@@ -235,14 +240,17 @@ Other:
 - Portrait debug button on character windows hidden
 - Fixed being able to pick mismatching Ethnicity and Heritage in RD in some cases
 - Assorted fixes to GUI windows
+
 Holy Sites:
 - Fixed tribals being unable to construct holy site buildings
 - Fixed holy site buildings in some cases not properly converting to the correct version, instead simply disappearing
 - Fixed holy site buildings not giving the builder piety as it is supposed to
+
 Vampire Pandemic:
 - Reduced frequency of vampire encounter travel event
 - Reduced AI willingness to risk infection during vampire encounter travel event
 - Reduced chance to get infected during vampire encounter travel event
+
 Other:
 - Fixed one potential cause for MP desyncs
 - Fixed faulty DNA for High Chieftain Ulmug on Bookmark Screen
@@ -360,6 +368,7 @@ Mines:
 * Orichalc Mines added to Cumberland in High Rock, Zanzar in Yokuda, Mor Khazgur in Skyrim, Gushnukbur in Valenwood
 * Gold Mines added to Sundercliff and Broke Pick in Cyrodiil, Cortenmont in Hammerfell, Tel Sadas in Morrowind
 * Silver Mines added to Argent in High Rock, Drakelowe and Drad in Cyrodiil, Diss in Valenwood
+
 High Rock Special Buildings:
 * Castle Daggerfall
 * Castle Wayrest
@@ -373,6 +382,7 @@ High Rock Special Buildings:
 * Sanctum of Ire
 * Shrine of Ilni
 * Grayhome Citadel
+
 Hammerfell Special Buildings:
 * Sentinel Palace/Samuruik
 * Ar-Azal's High Tower
@@ -383,6 +393,7 @@ Hammerfell Special Buildings:
 * Taria Salt Fields
 * Dwarven Observatory (Stros M'Kai)
 * Dervish Grounds
+
 Valenwood Special Buildings:
 * Silvenar Palace
 * Eldenroot Palace
@@ -392,6 +403,7 @@ Valenwood Special Buildings:
 * Haven Docks
 * Heart of Valenwood
 * Tower of the Wilderking's Throne
+
 Elsweyr Special Buildings:
 * Rimmen Palace
 * Tonenaka Shrine
@@ -409,6 +421,7 @@ Elsweyr Special Buildings:
 * Potentate's Retreat
 * Temple of Mourning Springs
 * Two Moons Path Temple
+
 Cyrodiil Special Buildings:
 * Great Chapel of Julianos
 * Great Chapel of Stendarr
@@ -427,6 +440,7 @@ Cyrodiil Special Buildings:
 * Scrollkeepers Vault
 * Hot Springs of Mir Corrup
 * Hot Springs of Cae Suvio
+
 Black Marsh Special Buildings:
 * Blackrose Prison
 * Twyllbek Ruins
@@ -434,6 +448,7 @@ Black Marsh Special Buildings:
 * Thorn Palace
 * Puzzle City 
 * Kota-Xul Xanmeer
+
 Other Special Buildings:
 * Parliament of Bugs added to Telvannis in Morrowind
 * Volkihar Castle added to Volkihar in Skyrim
@@ -450,12 +465,14 @@ Imga:
 * One new culture with an unique tradition and unique MaA
 * Two new faiths added, Ius Cult and Soul of Anu
 
-Magic: 
+Magic:
+
 Arcane Clash:
 * Arcana Clash Tournament Phase added
 * Magical themed tournament art added
 * Hastiluder trait given a Magic path
 * Arcane Clash victory grants a Staff type artifact
+
 Other Magic:
 * Added Mage Towers building type for boosting Mage and Spellblade unit types
 * Hostile province spells can now be used when traveling
@@ -541,7 +558,7 @@ Other Faith Related:
 * Namira Cult and Glenmoril Wyrd now accept vampires
 * The vanilla decision to hold a gruesome festival can no longer be taken if only a vassal faith allows it
 * Edits to Cantemiric Sect tenets, Cantemiric culture history setup
-* Daedric Worshipper and Champion traits give negative Zealot vassal opinion if your faith does not allow worship of that Prince
+* Daedric Worshiper and Champion traits give negative Zealot vassal opinion if your faith does not allow worship of that Prince
 * Blood Dynasty Legacy locked to faiths with the Divine Purity tenet
 
 Languages:
