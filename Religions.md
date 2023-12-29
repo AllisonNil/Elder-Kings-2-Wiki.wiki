@@ -1,3 +1,4 @@
+[List of Pantheons & Gods](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Pantheons-&-Patrons)
 # List of Religions
 ## Aedric
 ### Aedric Worship
