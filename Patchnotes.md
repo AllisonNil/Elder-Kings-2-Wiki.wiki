@@ -1,3 +1,561 @@
+## Elder Kings II v.0.14a 'The Crimson Ship'(August 4th, 2024)
+**Changes:**
+
+* Modified the pool management effect for wanderers to include a chance that nothing happens. The higher the lifespan of a character, the higher the chance. This somewhat aligns with their reduced lifestyle XP
+* Capped the number of traits that can be acquired by this effect. A wandering character with 12 or more traits will no longer receive new ones
+* Added new traits to the effect for greater variation. Wandering characters can now become adventurers, travelers, athletic, disrupted, and skooma drinkers
+* Blind Argonians and Khajiit will no longer get the clipping blindfold; they get white eyes instead
+* Re-enabled picking the Warrior Queens tradition
+* Removed blocker preventing the use of non-hostile province spells without being present in the county, as this didn't work as planned
+* Added Cultural/Heritage identity requirement to Mystical Birthright Head of Faith (otherwise you'd get Nord Manes etc)
+* Removed inheritance blocker from Clan-Mother trait
+
+**Fixes:**
+
+* Fixed cultures that died but were revived during the Post-Knahaten events still being considered dead
+* Fixed tutorial getting soft-locked when being prompted to click on your own character
+* Fixed wrong type of building for the tutorial
+* Fixed some remaining vanilla loc strings in tutorial & added EK2 specific tutorial screenshots
+* Fixed hunt activities invalidating in some cases. Re-enabled hunt event option disabled as a band-aid fix for 0.14
+* Adjusted some Elsweyr & Black Marsh duchy/county title colors to not be the same on map
+* Fixed the Council screen not explaining how Feudal councils work
+* Fixed Medium Illusion Ritual Perk giving the wrong ritual
+* Fixed characters killed by an elemental spell not showing a killer in the case they died instantly
+* Fixed Ruler Designer characters randomly gaining extra arcana and Hist faith traits at game start
+* Fixed missing/faulty vassal contract assigning for some historic Orsimer
+* Fixed vassals not having vassal contracts if they swapped government due to changing culture
+* Fixed vassals not having vassal contracts if they swapped government via decision while being unable to alter vassal contracts
+* Fixed two cases of being given Feudal Government without checking if you qualify
+* Fixed Magelord Elective not considering Supreme Magus magical education for candidates
+* Fixed Heavy Infantry being unavailable to cultures of Altmeri heritage
+* Fixed "Restore Kingdom of Darloc Brae" decision not recognising that you fulfill the requirements
+* Fixed inconsistent and wrong triggers for funeral buildings
+* Fixed necromancers being able to "rebuild" a defiled graveyard
+* Made Moon Gate of Anequina special building enabled for those who consider it holy site
+* Fixed Radiant Perk not giving an extra level to 'Powers of the Stars' modifier
+* Fixed Power of the Stars modifiers not giving arcana
+* Fixed Forgotten Gods referring to the Daedric Princes in singular
+* Fixed Cult of Meridia faith referring to Meridia as male in some situations
+* Fixed Power of the Stars Mage 0 giving learning 1 instead of reducing it by 1
+* Cut the Imperial City special building modifiers, which just further buffed the IC at a very high performance cost (~50 event calls per year)
+* Fixed our addition of the witch trait into the pool management effect not working
+* Fixed the get_random_magic_perk_effect to include rituals. It is now also used by wanderer pool management as the AI rarely uses the magic lifestyle XP they got until now
+* Fixed many effects being distributed into the wrong categories of the pool management effect, so they used wrong triggers
+* Fixed a broken culture effect for summoned skeletons
+* Replaced some overlooked instances of magic perk distribution in the history files with a new effect
+* Fixed Ghost Hist having forgiving as sin, while Ku Vastei tenet makes it a virtue
+* Fixed Cyrodiil being unformable by an Ilniviri Potentate who successfully defeats Attrebus and then reunites all of Cyrodiil
+* Fixed Hira Free Port SB not givings its bonuses to county holder
+* Blocked faiths that cannot use Holy Site buildings anyway from building these in the first place
+* Fixed Disinherit interaction saying it is blocked by the Mystical Ancestors tradition when it is blocked by Until Life Does Us part
+* Fixed Matriarchial tradition checking for vanilla African heritages, instead checks for Tsaesci
+* Fixed some Elder Council tasks for Attrebus not showing correctly in the decision list
+* Fixed extreme lag when using the `bypass_requirements`console command caused by the Skull of Corruption artifact generating notifications to remind you to use it on every single character in the game
+* Specified in tooltips that only Argonians of a Hist faith can use the Hist Communion activity
+* Fixed pirates being unable to Contract Assitance (if you own Fate of Iberia)
+* Holy Site buildings will not state you may use them for University Visit if Wards and Wardens is not owned
+* Fixed Tsaescence personality event not displaying which trait you're gaining, only which you lose
+* Fixed Castle Wayrest starting with a tradeport while not being coastal, given farms instead
+* Divine Purity tenet now explains that also children of Impure parents will be considered Impure
+* Disabled one Wards and Wardens event that could spawn a university building slot, which are unused in EK
+* Fixed Quarrelsome tradition not properly reducing control growth
+* Fixed Wild Magic tradition not being available when Witchcraft it Virtuous to your faith
+* Fixed important action about holding too many duchies showing when at 3 (in EK the limit is 3, not 2)
+* Fixed the Witchmother's Bargain travel event letting you attempt to become vampire or lycan when you were immune to it
+* Fixed Restore Mane decision not forming a new HoF for custom faiths
+* Fixed various missing loc strings
+* Fixed assorted errors, typos and minor bugs
+
+**Known Issues:**
+
+* Mac and Linux players experience problems playing the mod
+* Some animations may not play or display incorrectly
+* Curse of Undead spell does not work when used on a county held by a vassal ruler
+* Some tooltips are too large to click the button beneath them (Temporary fix: enable tooltip delay in settings)
+* Crown Authority effects of other rulers than yourself don't display properly
+
+## Elder Kings II v.0.14.0 'The Crimson Ship'(July 28th, 2024)
+**EK2 updated to CK3 1.12.5**
+**New:**
+
+THE KNAHATEN FLU:
+
+* Added (one of) the most dangerous epidemic in Tamrielic history, starting in 2E 560: the Knahaten Flu!
+* The Knahaten Flu may wipe out non-Argonian counties in Black Marsh, swapping them to a nearby argonian culture. They can even go extinct as they did historically (changeable via game rule)
+* Modelled historic spread of the Knahaten Flu (especially for Elsweyr)
+* Added 3 Knahaten events to Elsweyr
+* Added 3 Post-Knahaten events to Black Marsh
+* Added Gwylim Popular Press newsletters when the Knahaten infected most of a province (ported announcement events from EK1)
+* Added a custom trait & epidemic icon for the Knahaten
+* Added 'Knahaten Flu Deadliness' Game Rule, to control if non-Argonian cultures in Black Marsh may lose counties. Settings are: historical, no county loss, no extinction
+
+DISEASE AND EPIDEMICS:
+
+* Added 20 new TES themed epidemic events
+* Added new crisis faction type: Peryite Cultists, that can spawn during or after an epidemic
+* Added new Cultist MaA used by Peryite Cultist factions and some events
+* Added two new epidemics: Chrondiasis that only affects mages, and Peryite's Affliction that may be spawned by Peryite Cultists
+* Added custom descriptions to most disease events if you're a disease worshipper
+* Added decision unlocked by the Veneration of Diseases tenet to infect yourself (and potentially trigger an epidemic!) in exchange for piety
+* Added Peryite styled modifier icons to appropriate modifiers
+* Added an option to spread the disease, instead of imposing a quarantine, if your non-Peryite worshipping Court Physician proposes one and you are worshipping Peryite
+* Added three new epidemic related nicknames
+
+HIST HOLDINGS: 
+
+* Added new holding type: Hist
+* Added four new building types available in Hist holdings: Minding Grove, Hatching Pools, Invocation School, Speaker Hunter
+* Hist holding distributed around Black Marsh, replacing Argonian held temples. 11 of these are of the unique level 5 version of the holding
+* Added interaction for non-Argonian rulers to turn Hist holdings into temples
+
+CULTURE:
+
+Dwemer:
+* Dwemer culture split into three: Amz-Vtharden, Amz-Vtholften and Amz-Kagren
+* Amz-Vtharden is native to Vvardenfell, Velothis, Solstheim, East Ghost and Dark Water, representing the "main" Dwemer culture in Morrowind and nearby areas
+* Amz-Vtholften is native to Alikr, Abecee and Bangkorai, representing the Rourken Clan
+* Amz-Kagren is native to Karth, Craglorn and Bangkorai, representing the Kragen Clan
+* When one Dwemer culture is revived through the Ruler Designer, the other cultures lose Extinct Race and gain Dead Culture - meaning they may be revived as normal
+
+Cantemirics:
+* Added formable e\_cantemir for Cantemiric culture rulers who hold all of Thorn, Archon (and Arnesia, if formed). Can also drift Tearmarsh into it if fully controlled
+* Added decision to drift Tearmarsh back into Morrowind
+* Added Padomaic Temple HoF title for Cantemiric Sect
+* Added history origin loc for Cantemiric
+* Added proper description to Recreate the Lost Kingdom of Arnesia event
+* Prettied up and edited requirements for Arnesia decision a bit
+* Rewrote description for Cantemiric Sect faith
+* Removed Cantemiris as cultural name for Black Marsh due to above additions, defaulting to Argonia for all Elves instead
+
+Other:
+* Added new cultural tradition: Imperial Scions
+* Reworked Imperial Legacy and Coin and Sword traditions - the former now deals with Imperial institutions while the latter is more strictly about Cyrodiilic culture
+* Added Imperial Scions to Cyroboiche and Ojel, replacing Xenophilic
+* Two new cultural traditions for Lilmothiit: Worm-Walk Cavalry and Until Life Does Us Part, replacing Seafarers and Concubines
+* Added Core cultural tradition type. Core traditions are culture or heritage unique, separating them from Regional ones
+* Added full set of cultural MaA to Argonians, unlocked through four new innovations - mirroring the Khajiit setup
+* Preset some historical cultural acceptances
+* Added cultural acceptance baseline for cultures with majority faiths with low hostility (ex: Imperial Cult and Nordic Pantheon)
+* Added cultural acceptance baseline for Pariah cultures with each other
+* Added Kronka-Thatith as Argonian cultural name for Black Marsh
+* Added Dutodrena as Khajiit cultural name for Valenwood
+* Added Ra-Keptu as default cultural name for a Ket-Keptu + Yokudan heritage hybrid
+* Added Blackmarcher as divergence name for Atmoran heritage cultures in Black Marsh
+* Added new default cultural names for Khajiit cultures diverging in Cyrodiil, Morrowind, Skyrim, Valenwood, Summerset and Yokuda
+
+FAITH:
+
+Hist related:
+* Added new Hist Communion activity for Argonians with a Hist faith, replacing the pilgrimage activity and replacing the old Commune with the Hist decision
+* Added Sun Hist faith
+* Added two new Hist tenets: Vakka Bok and Soul Stealing
+* Reworked Amber Plasm tenet
+* Amber Plasm gives prowess per stress level and piety for finished castle constructions
+* Sun Blessed gives health per level of devotion, access to sun trials and extra piety for feasts in the summer
+* Soul Stealing gives access to a new CB and character interaction: Clutch Raid and Adopt Hatchling
+* Added four new traits, gained from Hist Communion: Argonian Behemoth, Amber Blessed, Sun Blessed and Ghost Scale
+* Added new Hist Syncretism tenet (triggered names: Living Law and Hist Meditations)
+* Added Hist Syncretism to Living Law, replacing Ritual Celebrations, and Cantemiric Sect, replacing Inner Journey
+* This tenet unlocks holding but not building Hist holdings and reduces hostility with Hist faiths
+* Reworked heresy setup for Hist faiths
+
+Other:
+* Added Blood Cat faith, Khajiit heritage Sanguine faith
+* Added The Natural Order, Peryite faith
+* Order of the Black Worm HoF title will now be destroyed at the death of Mannimarco, though it can be restored by a powerful Worm Cult faith necromancer
+* Added three new funeral doctrines: Grave-stake burial for Hist faiths, Meat Mandate for Green Pact faiths and Cannibalism for faiths with the Ritual Cannibalism tenet
+* Added six new funeral events related to these doctrines
+* Added two new holy sites to Living Law
+* Added Gil-Var-Delle holy site to Cult of Molag Bal, replacing Ramimilk
+* Added Hissmir holy site to Hist and Ghost-Hist, replacing Helstrom, and to Cantemiric Sect, replacing Necrom
+* Added Riverhold holy site to Baandari Code
+* Added Deep Graves as holy site to Ideal Masters
+* Added Archon as holy site to Cantemiric Sect, replacing Red Mountain
+* Added Khajiiti themed names and patron descriptions for most Daedric Princes
+* Added Baan Dar to Riddle'thar pantheon
+* Baandari pantheon now gets reduced faith hostility with the Riddle'thar and Khajiiti pantheons
+* New Moon Dance now uses the Hierocracy HoF doctrine
+* Added HoF titles for New Moon Dance and Many Paths (formable by decision)
+
+ELSWEYR:
+
+* Elsweyr will now split into Anequina and Pellitine if the Mane does not control at least 75% of Elsweyr by 2E 490, or if Elsweyr has not existed for 20 years
+* Integrated and expanded upon Anequina Decisions submod by tvsmsa, including:
+ * 15 new decisions related to the formation of Anequina and Pellitine, the expansion of Elsweyr into parts of Leyawiin and Arenthia, returning Torval to the Mane, forming new kingdom titles, restoring the pre-Riddle'thar Mane and more
+ * Some new Khajiiti flavour events
+* Overhauled Elsweyr character and title history, fleshing out both current rulers and historical ones. Most characters now have ancestors and children
+* Increased the number of counties and rulers of Many-Paths faith
+* Replaced placeholder icon for the Third Moon in the astronomy GUI window
+
+SPECIAL BUILDINGS: 
+
+Added 17 new special buildings: 
+* Moonmirth Plantations
+* White Walls of Alabaster
+* Predator Mesa
+* Rithana-di-Renada
+* Orcrest Bazar
+* Lucky Cat’s Port
+* Beela Kars Laboratory
+* Path of the Lily
+* Sithis Teeth
+* Xi-Tsei Xanmeer
+* Shrine of the Oracle
+* Deep Graves
+* Stormhold Canals
+* Barrowbough
+* Caverns of Abamath
+* Falkreath Graveyard
+* Motalion Necropolis
+* Added seven new decisions related to and unlocked by holding special buildings
+* Added Pride of Alkosh MaA, unlocked by Prideholm Temple
+* Added some new nicknames related to building certain special buildings
+* Added Sulfur Mine to Darkpool in Elsweyr
+
+ETHNICITIES:
+
+* Added the snakelike Naga ethnicity, used by Naga culture
+* Added the feathered Sarpa ethncity, used by Sarpa culture
+* Added the toadlike Paatru ethnicity, used by Paatru culture
+* Adjustments/improvements to Argonian textures, making them less shiny among other things. Horn base now matches skin colour
+* Combined scale decal and head shape genes to improve appearance of Argonian mixes (incidentally this also means no more skingonians, but appearance of human-argonian mixes will still obviously not look good)
+* New posture animation for digitigrade characters
+* Fixed weird skin colors on Kothringi mixes by adding a new Kothringi skin gene
+* Normalised values of various skin genes to further reduce weird skin colours in mixed children
+
+MAP MODELS:
+
+* Added Argonian tribal holding and Hist holding GFX, by kefir
+* Retexture of Mesoamerican holdings, by kefir
+* Imperial Chapel SB GFX, by kefir
+* Integrated Kefir's Magyar holdings for Colovians (Slavic holdings are now only used by Cyro-Nords)
+* Integrated Kefir's Guinean holdings for Ket-Keptu
+* Integrated Kefir's retextured Guinean holdings for Black Marsh Nedes
+* Integrated Kefir's Sahelian holdings for Yokudans
+* Integrated Kefir's Japanese holdings for Ilniviri
+
+ART: 
+
+* Integrated MHG Holding Illustration for Kefir's holdings + Matt's Slavic Holdings
+* Added MaA illustrations for Khajiit
+* Added MaA illustrations for Imga
+* Added MaA illustrations for Shellback Phalanx and Winged Avengers
+* Added eight new Special Building icons
+* Added new art to the Recruit Court Mage decision
+* Added new art to Veneration of Diseases tenet
+* Added new tribal holding backgrounds for Ashlands and Black Marsh terrain
+* Added new tenet art used for Mastery of Undeath and the new Soul Stealing tenet
+
+LOADING SCREENS:
+
+* Added three new loading screens, courtesy of Eric He and Dominik Zdenković
+* Edited altmer_book loading screen to fix some anatomical errors
+* Cut dunmer_street, skyrim_warrior, skyrim_swamp and red_mountain loading screens
+* Reduced resolution of loading screens to reduce file size
+* Shrunk the black bars in the loading screen
+
+COAT OF ARMS:
+
+* Added Falmer, Maormer, Orma and Yespest CoA templates
+* Reworked Nord CoA templates a bit, gave them more template designs
+* Added one additional CoA template design for Bretons
+* Added many new preset title names for mercenaries and holy orders, added CoA for the majority of unique ones
+* Added many new CoA emblems, some imported from EK1
+* Added the missing Dwemer and Dovah letter emblems
+* Split EK CoA emblems into 16 separate categories
+* Faction revolts will now use more culturally/religiously relevant CoA emblems
+* Added dynamic CoA for Cyrodiilic kingdoms and empire for Ayleids
+* Added dynamic CoA for Dwemer or Sixth House Vvardenfell
+* 17 new CoAs for Black Marsh dynasties, replacing all of the placeholder designs
+* Added five new community CoA
+* Minors edits to some CoA
+
+ASSORTED HISTORY:
+
+* Overhauled character history for Bosmer. Most characters now have ancestors and children, rework of some map setup, adding several new rulers
+* Expanded character history for most Ayleids, connecting them to realms in Cyrodiil
+* Added several ancient lore characters in Cyrodiil, Ayleid and otherwise
+* Many new cultural title names for Ayleids
+* Reworked Auri-El character history, moving the LotR reference elves to Cloudrest
+* Added Knahaten Flu death reason to characters in (future) history
+* Gulum-Ei, ancient high king of Black Marsh, demoted to king of Helstrom. Given a fancy new nickname in return
+* Many other additions and edits to assorted character and title history
+
+LEGENDS:
+
+* Added five EK Legends
+* Reduced chance to convert county faith with legend to 20% from the vanilla 50%
+* Gaining claims on titles is now restricted to Mythical level legends
+* Disabled kingdom de jure drift decision from legends until we figure out how to handle them
+
+SCHEMES: 
+
+* Added two new general TES themed ongoing hostile scheme events
+* Added two new Argonian themed ongoing hostile scheme events
+* Added two new general TES themed murder methods
+
+OTHER: 
+
+* Added new Crimeboss intrigue lifestyle, with 8 perks and 31 lifestyle events. Also includes a new court position: Enforcer
+* Added decision to drift the Systres into High Rock/Hammerfell/Summerset/Cyrodiil
+* Added decision to drift Solstheim into Morrowind or Skyrim/Eastern Skyrim
+* Added innovation era modifier for the Spellblade and Mage Accolade MaA
+* Replaced the vanilla Commission Artifact decision with our own Commission Banner one, to make it clear that EK only includes commissionable banners
+* Added new Repurpose Knowledge decision, allowing you to convert surplus perk points into other bonuses
+* Picking a Daedric Worshipper trait in Ruler Designer will now trigger an event at game start letting you start with a secret Daedric faith
+* All traits (vampire, lycanthrope, pirate, necromancer) that trigger events at game start after using Ruler Designer now explain this in their descriptions
+* Traits that make the character be considered mindless now explain this, also with a cute icon (Undead, the third tier of the new Argonian Behemoth)
+* Adapted the vanilla CK3 tutorial to work in EK2, featuring Queen Donella of Daggerfall in 2E 450
+* Players will now be notified if another culture reforms their military, losing Disorganized Military
+* Added Blackcaster Mages Guild titular title for Felix "Blackcaster"
+* Blackcaster Mages Guild given Magocratic succession
+* Added seven new memories: became lich, became disrupted, created a thrall, became a thrall, adopted someone, was adopted and recieved a Hist blessing
+* Added new character and dynasty names for goblinken cultures
+* Added new dynasty names for Khajiit cultures
+* Added many new house mottos
+
+**Changes:**
+
+MAGIC:
+
+Spellbook related:
+* Added tooltips on hovering over spell names in the spellbook, explaining their effect
+* Adjusted placement of hostile/province spell icon in spellbook, making it easier to hover over to read
+* Tooltips about hostile/province spells now explain better how these work
+* Added new icon for secret spells - hostile spells that the target won't know were cast
+* General improvement of magic related tooltips, including: adding game concepts, rewording, typos, cutting redundancy
+* Spells that will have no effect - such as attempting to Banish a non-Daedra, now cannot be cast instead of just having a tooltip explain the spell won't have any effect
+* Added opinion malus from casting hostile spells on someone's county
+* Changing rituals no longer impose a cooldown
+* Fixed being able to cast non-hostile province spells on counties you do not own without being present there
+
+Spell functionality related:
+* Spell modifiers with tiers (Petty to Grand) now include this in their modifier name
+* Added new destruction spell Display of Might, increasing county control in owned county
+* Added new illusion spell Mass Frenzy, increasing travel danger and reducing popular opinion, county control and development growth in target county
+* Burden spell now also lowers target Prowess
+* Fortify Walls spell now also adds a small bonus to defender advantage
+* Feather, Oakflesh, Empower Magic rituals buffed
+* Unleash Lesser Daedra spell buffed
+* Dremora MaA summoned with the Summon Daedric Army spell slightly buffed
+* Detract Magicka spell now also adds as much stress to the target as magicka removed
+* Inflict Wounds spell now also adds a negative modifier based on the elemental damage applied
+* Cut Aggravated Vulnerability ritual that buffed Inflict Wounds
+* Destroy Walls now also lowers garrison size
+* Flamecloak spell is now a ritual. Instad of giving dread it now reduces risk when leading armies
+* Arcane Outlet ritual now also adds some prowess per stress level
+* Hostile illusion spells are now cast in secret, meaning the target will not know who cast it, so opinion maluses etc won't apply
+* Charm spell no longer applies a modifier but instead insantly increases target's opinion of you
+* Calm spell now also applies a modifier reducing stress gain
+* Cut blocker preventing stacking the Calm spell
+* Conceal ritual now also increases personal scheme success chance
+* Invisibility ritual now increases hostile scheme resistance, while no longer increasing personal scheme success chance
+* Swapped around Exuberance and Resilience. Resilience is now a spell that greatly increases health resistance on target. Exuberance is now a ritual that boosts health and fertility
+* Cure Disease and Remedy Illness combined into one spell that cures all diseases - except Knahaten. Updated related game concept to explain this
+* Spread Vitality now also adds epidemic resistance
+* Buffed undead knights from Raise Skeletal Knight 
+* Raise Undead Horde now summons levies instead of MaA. Their number scales with your capital levy size, and may be further increased by artifacts and special buildings 
+* The Unhallowed Earth ritual now automatically raises every fallen knight as an undead thrall
+* Cut Exasperate spell which increased stress
+* Banish Daedra success chance now scales depending on the Arcana of both the caster and the target
+* Fixed Banish Daedra not being considered a Hostile spell
+* Fixed Dispel not removing the negative modifier from surviving Turn Undead as a lich
+
+Other:
+* Added new level 5 magical education trait. Currently only available in history and in Ruler Designer
+* Rebalanced arcana values for some traits
+* Genetic magic traits now also give increased or decreased magicka generation, losing the health resistance effect
+
+CULTURE:
+
+* Coin and Sword added to Nibenu
+* Imperial Legacy added to Heartlander, replacing Loyal Soldiers
+* Imperial Legacy added to Colovian, replacing Malleable Invaders
+* Imperial Legacy added to Strident, replacing Industrious
+* Imperial Legacy added to Nibenese, replacing Philosopher Culture
+* Imperial Legacy added to Rimmenese, replacing Highland Warriors
+* Removed Imperial Legacy from Rim-Men
+* Lilmothiit given Marshlanders tradition, replacing Wetlanders
+* Bosmer no longer suffer health penalties from cannibalism
+* Bosmer no longer gain Dread from being cannibals
+* Reduced Same Trait opinion of Cannibal from 35 to 10
+* Cut the Bear Cavalry MaA and the related innovation
+* Pursuit of Wealth tradition now makes Charming more common, Rowdy less common (formerly Bossy and Pensive)
+* Deshaan Agronomy tradition now makes Bossy more common, Curious less common (formerly Curious and Rowdy)
+* Lingua Tamrielis innovation is now inactive in 450
+* Ket-Keptu now also gain access to camels
+* Tweaked triggers, prestige costs and ai_chance for various traditions
+* Yagrum Bagarn's nickname and Last of His Kind trait description will now reflect whether the Dwemer have been revived or not
+* Yagrum Bagarn may no longer be landed if Dwemeri cultures are extinct
+* Yagrum Bagarn Learning education increased from 4 to 5
+* The Neius house, ruling five Naga culture counties, made Naga (formerly Agaceph)
+
+FAITH:
+
+* Moved special doctrines like Cyrodiilic Cult and Spirits of the Reach to its own line in the faith GUI
+* Renamed Vinedusk Exemptions to Pact Exemptions, representing a more general abandonment of cannibalism and Green Pact restrictions than a specific militant group
+* Pact Exemptions Vinedusk holy site replaced with Treehenge
+* Pact Exemptions tenets and sins/virtues reworked to fit new depiction
+* Green Pact counties and some characters in Cyro- and Salaboiche areas made Pact Exemptions
+* Green Pact pantheon no longer allows cannibalism - the Green Pact tenet still unlocks this
+* Reduced the bonus per prowess to levy size, levy reinforcement race and MaA maintenance from the Contempt for the Weak tenet, from +2% to +0.5%
+* Reworked faith conversion parameter of Heartland High Elves tradition, now it instead makes heresies started by characters of this faith stronger
+* Added missing virtue/sin checks for some EK tenets
+* Moon Worship tenet is now only available to faiths with the Ahnurr and Fadomai special doctrine
+* Nerfed impact of Moon Worship virtues a bit
+* Ku-Vastei tenet is now only available to Hist pantheon faiths
+* Amber Hist tenet is now only available to Hist pantheon faiths
+* Cut Amber Hist as a distinct pantheon doctrine, replacing it with the base Hist one
+* Labyrinthine Canon tenet is now only available to The One pantheon faiths
+* Reman Legacy tenet is now only available to Reman worshipping faiths
+* Green Pact tenet is now only available to Green Pact pantheon faiths
+* Buffed impact of Veneration of Witches virtue
+* Added warnings to certain tenets that the content they describe isn't actually in the mod yet
+* Dwemer Ancestors pantheon now reduces hostility with Dwemer faiths
+* Replaced Hunter's Glade HS for Hircine Cult with Predator Mesa
+* Replaced Moon Worship with Esotericism, Inner Journey with Mastery over Undeath for Order of the Hidden Moon
+* Order of the Hidden Moon given Ahnurr and Fadomai doctrine
+* Deviancy is now Virtuous to Sanguine Cult
+* Replaced vanilla Crypto-Religion secret icon with our own Daedric themed one
+* Moongrave Fang and its Hollowfang ruler is now openly Many-Paths rather than Sanguine Cult, secretly Blood Cat
+* c_solvjord in Solstheim is now secretly Woodland Man faith
+* Added Moon-Gate as holy site to Order of the Hidden Moon
+* Added Necrom as holy site to Ideal Masters
+* Added Tenmar as holy site to Baandari Code
+* Added Sunspire as holy site to New Moon Order, replacing Dov Vahl
+* Added Pridehome as holy site to Dark-Moon Dance, replacing Deepland, and Ashen Scar
+* Added Tomb of the Snow Prince as Holy Site to Chantry Auri-El, replacing Moesring
+* Renamed Gloomreach, Snowhawk, Raldbthar and Mzark holy sites for Temple of Xrib to Southern, Northern, Eastern and Central Blackreach
+* Golden Tones identity changed from Strong Cultural to Strong Heritage
+* Dark-Moon Dance now accept necromancy
+* Two-Moons Dance now see the Missing God as Forbidden
+* Many-Paths Dance now see the Missing God as Respected
+* Reworked sins/virtues of Amber Hist
+* Removed the vanilla Sun Worship tenet
+* Cult of Mehrunes Dagon added as possible heresy to Xanmeer
+* The Celestial Serpent pantheon now requires priests and court chaplains be born under the Serpent.
+* New decision to get a court chaplain for rulers without any Serpent courtiers
+* Celestial Serpent faith now has temporal clerical appointment
+
+Reworked the Tsaescence Consume interaction:
+* It can no longer be used on undead or after reaching the fourth levels
+* Success chance is now displayed in the interaction window
+* Success chance increased if victim have high skills
+* Added new interaction icon
+
+DISEASE:
+
+* Vanilla diseases renamed into TES diseases
+* Replaced health bonus from Alchemy innovation with epidemic resistance
+* Veneration of Diseases now only consider infectious diseases as virtue
+* Follower of Peryite now gives reduced plague resistance
+
+OTHER:
+
+* Restored the ability for the AI to create holy orders
+* Streamlined some Extend Lifespan decision script
+* Extend Lifespan now tells you how much remains of the cooldown before you may attempt it again
+* AI Mannimarco will no longer attempt to extend his lifespan, instead focusing on achieving lichdom
+* Becoming immortal while already pretty old won't make you instantly grow ancient visually
+* Becoming a lich now removes the immortality trait
+* Improved some Compendium entries
+* Adjusted life_expectancy and years_of_fertility values of life extending traits (lifespan, tsaescence) to be more accurate to their actual values
+* Reworded description of lifespan traits to be less misleading about expected lifespan
+* You can no longer do a Pilgrimage or University Visit somewhere if you're at war with the holder
+* Pirates can now unlock the Pillage Legacy
+* Renamed "Star Signs" to "Constellations"
+* Reachfolk now call Constellations "Sky Tales"
+* Furstock traits now link to the game concept, similar to Birthsigns
+* Furstock trait descriptions rewritten to be more consistent
+* Added line about the child's furstock to birth events
+* Changed Ayleid cultural name for Nibenay from Mackamentain to Nibenu
+* Holder of the Cyrodiilic Potentate can no longer form Cyrodiil unless they complete all Elder Council tasks
+* If neither Attrebus nor Aixnieras hold the Potentate, the title will be destroyed. If Attrebus still holds the Colovian Estates, it will also be destroyed at this time
+* The Shadowscale court position now directly boosts murder schemes, but no longer grant intrigue
+* Cut three special buildings: Dov Vahl Shrine, Shadow Dance Temple, Hakoshae Tombs
+* Rebalanced several special buildings. In general they'll give less money and more specific bonuses, such as unlocking unique decisions
+* Sulfur Deposits of Aalto renamed to Sulfur Mine, made into generic mine type special building
+* If Legends of the Dead is active, adapted "Bury a Relative in Cath Bedraud" decision into funeral activity
+* The vanilla peasant factions are now stronger, to keep up with the more powerful EK factions
+* Rework of some faction code to work better, accounting for development level and legitimacy
+* Reduced chance for characters to join the House of Reveries
+* A character that secludes themselves during an epidemic is now unavailable for most actions
+* Decision to seclude yourself is no longer available if you're a disease worshipper
+* Reduced occurence of certain mustaches for Bosmer and Goblins
+* Physicians now wear new physician clothes unless they are also court mage (they will wear mage clothes then)
+* Only old goblins now have beards, young ones will be mostly clean-shaven
+* Restored the vanilla effect giving every county a passive +0.1 control growth
+* The White Queen given Ghost Scale instead of Albino
+* Swapped the build speed modifier from Ku-Vastei and Shunatei tenets to development growth
+* Forming e_cyrodiil now requires legitimacy level greater or equal to 4
+* Added legitimacy values to EK traits and other relevent places
+* Ritual suicide decision is now also available if your overall age is 320 or more, equalling to around 60 years old with lifespan 4. This way it is actually viable for lifespan 5 or immortals to use it
+* Removed mentions of Tax Jurisdictions, as EK don't use these for the moment
+* Renamed the Jizya contract law, previously named Religious Champion, to Champion of Faith
+
+**Fixes:**
+
+* Fixed the crash when editing certain ethnicities in Ruler Designer
+* Mage and spellblade accolades are now available to Khajiit
+* Accolade names now account for different lifespans
+* Fixed some cases where "age considerations" and "low fertility" for marriage acceptance didn't account for different lifespans
+* Fixed the Khajiiti Lunar Mysteries innovation replacing Codified Magical Studies not properly unlocking everything that innovation did, including higher levels of the Mage Towers building
+* Khajiit now gain access to the Schools of Magic innovation
+* Fixed being unable to usurp titles from faiths that are Astray
+* Fixed magically extended lifespans being inheritable
+* Fixed the second tier of Shalidor's Maze being unbuildable
+* Added our ek_character_setup_effect to several generated characters that were missing this, which should reduce issues caused by missing lifespan and race checks
+* Added back in desc for Cyrodiilic Heritage we accidentally deleted
+* Fixed broken alert icon for Dark Arts lifestyle perk available
+* Fixed Yokudan Swordmasters not scaling properly by innovation era
+* Fixed Bruma not being considered part of the harsh winter region for the purpose of cultural traditions
+* Fixed winter severity being broken for many provinces
+* Fixed one event checking for Sanies Lupinus when it should check for Sanguinare Vampiris
+* Fixed some triggers checking for mines not including our mine special buildings
+* Fixed issue that causes crashes on custom submodded bookmarks
+* Fixed the Dwemer and Dragon script CoA emblems not showing up ingame
+* Replaced some real life references in the eulogy desc upon succession
+* Fixed ai war priorities not being applied properly, which should among other things make Dunmer less interested in Cyrodiil, Altmer less interested in Hew's Bane and the Mane less likely to conquer the world
+* Fixed several cases of the names of Daedric Princes infinitely being shuffled in decision tooltips and nicknames
+* Fixed the ports on the Istrius river in Colovia being affected by the Bridges of Leyawiin
+* Fixed Fort Legion and Arcane University gaining dynamic wall models (they have custom ones)
+* Children can no longer become Daedric Champions
+* Fixed weird and broken math for higher lifespan fertility calculation
+* Fixed Pirate Court Amenities not displaying properly for non-players
+* Fixed Consume interaction being unable to grant Eccentric
+* Fixed the unavailable vanilla Uplands Skirmishers tradition being visible
+* Simplified requirements for Orc core traditions, removing unnecessary check for both culture and heritage
+* Scrapped some unused Hierocracy code
+* Sorcerous Elective now actually states that it favours mages
+* Fixed vanilla bug where a guest in a funeral got a funeral description based on their own faith, not that of the host
+* Fixed undead being able to be tortured
+* Fixed undead being able to become infirm
+* Fixed undead being able to gain diseases
+* Fixed a missing check for Imga race in marriage acceptance modifiers
+* Fixed bookmark text not being fully displayed
+* Fixed some errors with AI magic casting
+* Fixed Daedric Race innovation not explaining that it cannot be removed
+* Fixed guardians of a dead culture being able to convert culture of their wards
+* Fixed it being possible under some very specific circumstances to promote a dead culture in a county
+* Fixed culture revival event not properly scoping to your heritage
+* Fixed the "the Reclaimer" nickname saying Thornmarsh as brought under Argonian control, and not Dunmer
+* Fixed the Old Orc duel event falsely claiming the duel is a 50/50 chance
+* Fixed (for real this time) being able to renounce vampirism or lycantrophy by going on pilgrimage
+* Fixed lifestyle event that could trigger conversion to Alessian Order being available to non-Nedic-Nordic faiths
+* Fixed Jel language description not showing up
+* Fixed Agluk dynasty being named Argluk
+* Fixed Forge-Wife court position using the same description as Lorekeeper
+* Fixed various missing loc strings
+* Fixed assorted errors, typos and minor bugs
+
+**Known Issues:**
+
+* Some animations may not play or display incorrectly
+* One option during hunt activities fails to find the right animal, and invalidates the activity. This option has been disabled as a bandaid fix while we work on this
+* Curse of Undead spell does not work when used on a county held by a vassal ruler
+* Some tooltips are too large to click the button beneath them (Temporary fix: enable tooltip delay in settings)
+* Crown Authority effects of other rulers than yourself don't display properly
+
 ## Elder Kings II v.0.13.3 'Warp in the West'(February 26th, 2024)
 **EK2 updated to CK3 1.11.5**
 **New:**
