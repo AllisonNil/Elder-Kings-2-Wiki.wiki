@@ -9,7 +9,7 @@
 
 ### The Pact
 * [Green Pact](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Green-Pact)
-* [Vinedusk Exemptions](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Vinedusk-Exemptions)
+* [Pact Exemptions](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Pact-Exemptions)
 * [Blacksap Movement](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Blacksap-Movement)
 * [Wilderking's Law](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Wilderking's-Law)
 
