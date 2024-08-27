@@ -1,3 +1,181 @@
+## Elder Kings II v.0.13.3 'Warp in the West'(February 26th, 2024)
+**EK2 updated to CK3 1.11.5**
+**New:**
+
+Events: 
+* 2 new pilgrimage events
+* 2 new yearly events
+* 2 new lifestyle events
+* 1 new inspiration event
+
+Faith:
+* New faith icon for Scaled Court added
+* Added Magna-Ge secondary pantheon
+* Added Cyrodiilic Heroes secondary pantheon
+
+Coat of Arms:
+* CoA templates for Altmer + Balfieri variant
+* CoA templates for Argonians
+* CoA Templates for Ashlanders
+* CoA templates for Bretons + Galen/Bjoule variant
+* CoA templates for Bosmer 
+* CoA templates for Cyrodiilics (and Ojel)
+* CoA templates for Dremora
+* CoA templates for Dunmer, with variants depending on faith (Tribunal/Velothi/Sixth House) and Great House culture
+* CoA templates for Goblins
+* CoA templates for Imga, with variants depending on faith (Anui-El/Marukhati)
+* CoA templates for Orcs
+* CoA templates for Pirate government rulers, with cultural variants
+* CoA templates for Redguards and Yokudans
+* CoA templates for Tsaesci
+* ~30 new dynastic CoA
+* Added dynamic CoA to Skyrim when its capital is based in Bruma
+* Added fancier CoA for Skyrim when its capital is based in Falkreath, the Rift, the Pale or Hjaalmarch
+
+Summerset Isles:
+* New Xarxean Investiture succession law for empire tier Ceremoniarchy realms
+* New Praxis Elective title succession law for kingdom tier Ceremonairchy realms
+* Added the Syrabanis, Xarxesar and Phynastris dynasties, descended of the god-ancestors themselves
+
+DLC visuals:
+* Nibenu and dead Central Nedic cultures now use Persian crowns if Legacy of Persia is installed
+* Dwemer culture now use Persian fashion and hair/beards if Legacy of Persia is installed
+* Yokudan culture now uses North African fashion if North African Attire is installed
+* Some Breton cultures now use Couture of the Capets fashion is installed
+* Dunmer, Dwemer and Chimer heritage now use Persian UI if Legacy of Persia is installed
+
+Other:
+* New clothing for Orc cultures
+* New armour for Kothringi and Horwalli
+* Added back in mudcrab chitin helmets for Dunmeri travellers and lowborns, accidentally removed at one point
+* Reachfolk now get tattoos
+* Added the Companions as a Military Order based in Jorrvaskr
+* New MaA illustrations for Equestrian Brigades, Armored Legionaires and Saxhleel Rel-ka
+* Replaced DLC illustrations for Huscarls and Skaal Hunters MaA
+* Added decisions to reveal yourself as a vampire or lycan if your faith is accepting of it
+* Added golden skull icon to divinity related death reasons, such as "ascended to godhood"
+* Added Woodland Man faith, Atmoran heritage Hermaeus Mora faith
+* Integrated Cultural Conversion Enhanced submod, reworking how choosing a culture to convert a province to works
+* Enabled converting province culture to cultures *not* of your own heritage, when Cultural Acceptance is very high
+* Added some new dynasty mottos
+* Added some new gainable nicknames
+* Added Accolades for mages and spellblades
+* The Main Menu DLC icons now explain how they apply to EK, and the EK "DLC" icon no longer shows as "Not enabled"
+* Pirates can use the Contract Assistance interaction if Fate of Iberia is installed
+* Added Lore Compendium entry for Ooze
+* Added new Atronach and Oblivion modifier icons, for related modifiers
+* Added Dwemer/Dovah letter CoA Emblems (available in CoA Designer) by rustyrobot
+* Added Inner Sea Specific Character & Event Background when at sea
+
+**Changes:**
+
+Ethnicities:
+* Revamped Elven ethnicities
+* Tweaks to Nord ethnicities
+* Tweaks to Ashlander ethnicities
+* Tweaks to Orc ethnicities
+* Tweaks to South Nedic ethnicities
+* Tweaks to Reachfolk ethnicities
+* Maormer now have scales
+* Reworked some character DNA to fit new ethnicities
+
+Faith:
+* Malada gains the Magna-Ge secondary pantheon, adding Xero-Lyg and Mnemo-Li to its patrons
+* Malada now sees Meridia as Shunned rather than Criminal
+* Lorkhan pantheon doctrine renamed to Missing God
+* Trinimac Cult set to Orc heritage identity
+* Beldama Wyrd and Glenmoril Wyrd set to Breton heritage identity
+* Druid Circles set to no cultural identity (they're spread across two different heritages)
+* County of Doomcrag set to Magnus Cult faith
+
+Summerset Isles:
+* Summerset ruler history somewhat fleshed out
+* Ceremoniarchy/Divine Blood HoF type cut
+* Throne of Auri-El HoF title is now Spiritual, renamed to Xarxean Priesthood
+* House Aunsamiran of Dusk is now a Xarxesar cadet
+* House Vaelata, previously Aunsamiran cadet, is now also a Xarxesar cadet
+* House Errinorne of Skywatch is now an Auri-El cadet
+* House Arelsamirmo of Vulkhal is now a Phynastris cadet
+* Itecerie dynasty of Shimmerene replaced by the Syrabanis dynasty
+* Various traits given Praxis values
+
+Other:
+* Updated papermap, reintroducing icons to represent terrain
+* Cadet house CoA no longer makes quarters, instead generates a new CoA
+* Added a cap to possible prowess gain from the Train Commanders councillor action
+* Reduced or replaced prowess gain from most patron traits
+* Replaced some EK unit type icons with vanilla ones, for the sake of consistency
+* Removed the Elder Kings Renames game rule, as it didn't do much anyway
+* Send to the Imperial Legion interaction is now tied to Traditions, not Heritage
+* Spells cast on Counties now explain this a little better
+* Rebalanced Extend Lifespan decision: Success chance is generally reduced and each attempt applies a cooldown, scaling based on current lifespan
+* Huscarl MaA renamed to Housecarl
+* Daedric worship secrets cut, replaced with the new vanilla Crypto-Religionist secret
+* Various content related to Deadric worship secrets reworked to fit the new secret setup
+* Argonians and undead can no longer drown
+* Drowning can now be prevented by knowing how to magically breathe underwater
+* Daedric Artifacts cannot be stolen through sieges or raids
+* Hircine's Ring artifact made slightly rarer
+* Lifestyle XP gain malus for Tsaescence IV, Undead, Lich and Vampire traits capped at 50%
+* Removed some vanilla trash artifact trinkets
+* Counties of Rockguard, Glenbridge and Shajuhe made Kothringi culture
+* Rockguard and Glenbridge made Nedic Sect faith, Shajue made Ideal Masters
+* County of Norg-Tzel made tribal
+* Updated Promote Culture event desc if your culture is dead or Daedric
+* Replaced the "Prester John" nickname with the more generic "the Crusader"
+* "Make the Reach a Nord Hold" decision no longer makes Westholder native to the Reach if there already is an Atmoran heritage culture native to it
+* Golden Skull of Beela-Kar artifact is now a trinket, not a pedestal artifact
+* Characters of Lilmothiit heritage will no longer hunt foxes
+* Gave some Skyrim mountain impassables their lore accurate names
+* Added Chaste trait to Viana the Pure
+* Greatly reduced Divayth Fyr's fertility, so he's unlikely to have natural children
+* Landed priests of most temples will now gain appropriate patron traits
+* Minor nerf to Imperial City cash cooldown
+* Slightly reduced vampirism chance from two sources
+
+**Fixes:**
+
+* Fixed "Proclaim the Empire of Tamriel" decision not changing the year from the Second Era to the Third Era (Huge thanks to TypicalCrusader of Thedas at War, AGOT!)
+* Enabled changing hair and beard options for Argonians in Ruler Designer, as a temporary measure to fix the toxic pink hair they're stuck with
+* Fixed underage characters participating in Heart's Day holiday
+* Adjusted some cultural names for custom cultures
+* Fixed some tooltips about DLC features being visible despite not owning the DLCs in question
+* Fixed Character Window backgrounds not displaying where the character is currently located
+* Redguard knights now wear pants
+* Fixed the Orc Wife court positions requiring the court owner is male
+* Fixed only dynasty heads being able to abdicate
+* Fixed Blackrose Prison being a tribe held by an Autocracy
+* Fixed White-Gold and Temple of the Ancestors HS effects stacking
+* Fixed random Necromancers converting to inappropriate necromantic faiths (Ghost-Hist Tharns etc)
+* Fixed Mannimarco gaining a beard when dead
+* Betrayed are now properly bald
+* Reworked backend localisation for names, dynasties and houses to make translation easier
+* Fixed some character templates not doing proper Elder Kings character setup (lifespan, compatible races etc)
+* Fixed broken Cultural and Heritage Identity doctrines tooltips when creating a new faith
+* Fixed missing unique localisation when uniting Nibenay and Colovia back into Cyrodiil as a Heartlander
+* Fixed some issues with Great Chapel holy site triggers
+* Fixed missing terrain localisation
+* Fixed missing icon for dreugh artifacts
+* Fixed the new immortality trait (lifespan_6) not using the correct trait icon
+* Undead can no longer extend lifespan by decision
+* Fixed Sanctity of Life tenet not reducing faith hostility with faiths that criminalise vampirism
+* Added the EK content_source icon to many events lacking it
+* Fixed calculation of lifespan, causing many elves to die at too young an age
+* Culture with the Headhunters tradition no longer loses access to their MaA if no longer of a Nedic heritage due to hybridisation
+* Fixed Necromancers with faiths where undead are criminal executing all their summoned skeletons and undead thralls
+* Made generic CK3 Achievements available to unlock while playing EK2
+* Fixed the Spellbook not showing the effects of rituals on hover
+* Fixed EK date format not fitting on the character memory entries screen
+* Fixed tribal realm backgrounds always being desert
+* Fixed various missing loc strings
+* Fixed assorted errors, typos and minor bugs
+
+**Known Issues:**
+
+* Curse of Undead spell does not work when used on a county held by a vassal ruler
+* Some tooltips are too large to click the button beneath them (Temporary fix: enable tooltip delay in settings)
+* Crown Authority effects of other rulers than yourself don't display properly
+
 ## Elder Kings II v.0.13.2 'Warp in the West'(December 3rd, 2023)
 **UPDATE IS FOR CK3 1.10.2**
 Compatch is coming
