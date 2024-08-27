@@ -127,6 +127,7 @@
 
 ### Hermaeus Mora Worship
 * [Cult of Hermaeus Mora](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cult-of-Hermaeus-Mora)
+* [Woodland Man](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Woodland-Man)
 
 ### Hircine Worship
 * [Cult of Hircine](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cult-of-Hircine)
