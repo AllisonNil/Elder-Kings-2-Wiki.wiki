@@ -1,3 +1,11 @@
+**Links to Changenotes:**
+* [Elder Kings II v.0.14a 'The Crimson Ship'(August 4th, 2024)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v014a-the-crimson-shipaugust-4th-2024)
+* [Elder Kings II v.0.14.0 'The Crimson Ship'(July 28th, 2024)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v0140-the-crimson-shipjuly-28th-2024)
+* [Elder Kings II v.0.13.3 'Warp in the West'(February 26th, 2024)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v0133-warp-in-the-westfebruary-26th-2024)
+* [Elder Kings II v.0.13.2 'Warp in the West'(December 3rd, 2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v0132-warp-in-the-westdecember-3rd-2023)
+* [Elder Kings II v.0.13.1 'Warp in the West'(October 15th, 2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v0131-warp-in-the-westoctober-15th-2023)
+* [Elder Kings II v.0.13 'Warp in the West'(October 8th, 2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v013-warp-in-the-westoctober-8th-2023)
+
 ## Elder Kings II v.0.14a 'The Crimson Ship'(August 4th, 2024)
 **Changes:**
 
