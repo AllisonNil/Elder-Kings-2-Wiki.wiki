@@ -85,6 +85,7 @@
 ### The Hist
 * [Hist](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Hist)
 * [Amber-Hist](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Amber–Hist)
+* [Sun-Hist](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Sun-Hist)
 * [Ghost-Hist](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ghost-Hist)
 * [Living Law](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Living-Law)
 
