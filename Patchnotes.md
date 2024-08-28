@@ -5,6 +5,12 @@
 * [Elder Kings II v.0.13.2 'Warp in the West'(December 3rd, 2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v0132-warp-in-the-westdecember-3rd-2023)
 * [Elder Kings II v.0.13.1 'Warp in the West'(October 15th, 2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v0131-warp-in-the-westoctober-15th-2023)
 * [Elder Kings II v.0.13 'Warp in the West'(October 8th, 2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v013-warp-in-the-westoctober-8th-2023)
+* [Elder Kings II v.0.12.2 'Eye of Magnus'(June 17th, 2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v0122-eye-of-magnusjune-17th-2023)
+* [Elder Kings II v.0.12.1 'Eye of Magnus'(May 28th, 2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v0121-eye-of-magnusmay-28th-2023)
+* [Version: v.0.12 'Eye of Magnus' (07/May/2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#version-v012-eye-of-magnus-07may2023)
+* [Version: 0.11.2 "Topal the Pilot" (25/Feb/2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#version-0112-topal-the-pilot-25feb2023)
+* [Version: 0.11.1 "Topal the Pilot" (21/Feb/2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#version-0111-topal-the-pilot-21feb2023)
+* [Version: 0.11 "Topal the Pilot" (5/Feb/2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#version-011-topal-the-pilot-5feb2023)
 
 ## Elder Kings II v.0.14a 'The Crimson Ship'(August 4th, 2024)
 **Changes:**
