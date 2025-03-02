@@ -1,4 +1,4 @@
 ## Description
-"Whilst the Ra'Gada conquered much of the Deathlands, the Na-Totambu settled in and tried their best to emulate old Yokuda in the foreign lands. Representing the high nobility and spiritual leaders they stayed much less permeable to Tamrielic influences and scoffed at the Forebears’ partial assimilation. They still keep a very strong taboo against striking down the honored dead for example. The tension with Forebears is such that foreign and internal threats alike have successfully exploited their mutual hostility to their benefit."
+"The Na-Totambu fled their old homeland, but treasure what they have kept of their past. The names of ancient Yokuda sing through their culture, and they see their history and future dance in the stars above. The rich culture of the Yokudan high nobility steeps their cities in transplanted traditions, and they hoist their republic's wisdom onto the Crown that gives the Na-Totambu their name."
 
 <img src="https://i.imgur.com/qPwpcWp.png" width=33%>
