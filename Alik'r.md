@@ -1,4 +1,4 @@
 ## Description
-"The Crown aligned nomads of the Alik’r Desert live a frugal lifestyle, eking out a living through trade and raiding. They have a particular reverence for the Yokudan god Satakal. Legends say a pariah tribe of Alik’r called the Ash’abah shoulder the great sin of striking down the honored dead to safekeep other pious Redguards. This is but one way in which the Alik’r are an invaluable part of Redguard society."
+"The Alik'r are sinews of the society of the Redguards. Where the wildest Yokuda nomads dance the dangers of the deserts into the more urbane lands, and the organised Crown and Forebear bends the land to his will, the Alik'r nomad walks in all the worlds of Tamriel, moving from trading to raiding as swiftly as the wind from the desert hills. The nomad's haste brings together the cultures on the desert's fringes, and the nomad's anger unites the city-dwellers in hatred. It is this humblest of existences which connects together all Redguards."
 
 <img src="https://i.imgur.com/wpVr82s.png" width=33%>
