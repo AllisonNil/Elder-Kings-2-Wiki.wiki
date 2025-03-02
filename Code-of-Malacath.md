@@ -34,10 +34,13 @@ Malacath is the go-king of the orcs. He is the Sworn Oath and Bloody curse, and 
       <br> Piety: +2.0/month
       <br> Zealot Vassal Opinion: 20
       <br>&bull; Makes Arbitary a Sin
+      <br> Code of Malacath Opinion: -20
+      <br> Piety: -2.0/month
+      <br> Zealot Vassal Opinion: -20
     </td>
   </tr>
   <tr>
-    <td><i>"Faith of war hand in hand. One who refuses to fight in the name of the divine cannot be called a true believer"</i></td>
+    <td><i>"Our society is built on simple rules. The respect for the art of blacksmithing. The role of our chief and his wives. Each chief should be selected with a trial by combat. Any insult to honor must be avenged. Those who die in combat will be rewarded to Malacath. Those who refuse to abide by these rules have to pay the Blood price."</i></td>
   </tr>
  
   
@@ -100,14 +103,14 @@ Zealot Vassal Opinion: +10
 
 ## Virtues & Sins
 ### Virtues
-&bull; Wrathfull
+&bull; Wrathful
 <br>&bull; Brave
-<br>&bull; Vengeful
+<br>&bull; Just
 <br>&bull; Champion of Malacath
 <br>&bull; Hale
 <br>&bull; Strong
 ### Sins
-&bull; Deceitful
+&bull; Arbitrary
 <br>&bull; Craven
 <br>&bull; Forgiving
 <br>&bull; Delicate
