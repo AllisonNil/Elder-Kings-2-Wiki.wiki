@@ -8,7 +8,7 @@ The Cult of Malacath honours the Keeper of the Bloody Curse, and uphold his stri
     <th>Effects</th>
   </tr>
 <tr>
-    <th rowspan="2">Gruesome Festivals</td>
+    <th rowspan="2">Unrelenting Faith</td>
     <td>
       &bull; Members of The Clergy can Serve as Commanders or Champions
       <br>&bull; All Malacath Cultist
