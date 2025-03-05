@@ -50,7 +50,7 @@ The Cult of Azura dedicates itself to the Queen of Dawn and Dusk. Among their te
       <br>Piety: -1.0/month
       <br>Zealot Vassal Opinion: -10
 
-    </td>
+    
   </tr>
   <tr>
     <td><i>"Only by understanding one's own self can we understand the world. The journey of self-discovery is important as it is long and difficult."</i></td>
@@ -74,7 +74,7 @@ The Cult of Azura dedicates itself to the Queen of Dawn and Dusk. Among their te
 
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"At the center of our worship is the Queen of Dawn and Dusk, the Mother of the Rose. She will guide us for the centuries to come, in this world and in the next"</i></td>
   </tr>
 </table>
 
@@ -96,3 +96,6 @@ The Cult of Azura dedicates itself to the Queen of Dawn and Dusk. Among their te
 <br>&bull;Humble
 <br>&bull;Wrathful
 <br>&bull;Sadistic
+
+### Holy Sites
+![Oops Link is Dead](https://i.ibb.co/4wB1FH6R/Cult-of-Azura.jpg)
