@@ -80,10 +80,10 @@ The Cult of Azura dedicates itself to the Queen of Dawn and Dusk. Among their te
 
 ## Virtues & Sins
 ### Virtues
-&bull; Cal,
+&bull; Calm
 <br>&bull;Gregarious
 <br>&bull;Arrogant
-<br>&bull;Wise man
+<br>&bull;Wise Man
 <br>&bull;Temperate
 <br>&bull;Patient
 <br>&bull;Champion of Azura
@@ -97,7 +97,7 @@ The Cult of Azura dedicates itself to the Queen of Dawn and Dusk. Among their te
 <br>&bull;Wrathful
 <br>&bull;Sadistic
 
-### Holy Sites
+## Holy Sites
 
 ![Cult of Azura](https://github.com/user-attachments/assets/5cf36522-d437-41ce-a124-9c5d9065b947)
 <table>
