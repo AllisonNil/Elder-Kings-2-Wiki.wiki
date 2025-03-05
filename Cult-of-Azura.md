@@ -98,7 +98,7 @@ The Cult of Azura dedicates itself to the Queen of Dawn and Dusk. Among their te
 <br>&bull;Sadistic
 
 ### Holy Sites
-![Oops Link is Dead](https://i.ibb.co/4wB1FH6R/Cult-of-Azura.jpg)
+
 ![Cult of Azura](https://github.com/user-attachments/assets/5cf36522-d437-41ce-a124-9c5d9065b947)
 ## Tenets
 <table>
