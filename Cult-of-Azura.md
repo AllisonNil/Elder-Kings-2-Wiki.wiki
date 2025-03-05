@@ -100,7 +100,6 @@ The Cult of Azura dedicates itself to the Queen of Dawn and Dusk. Among their te
 ### Holy Sites
 
 ![Cult of Azura](https://github.com/user-attachments/assets/5cf36522-d437-41ce-a124-9c5d9065b947)
-## Tenets
 <table>
   <tr>
     <th>Name</th>
@@ -112,65 +111,51 @@ The Cult of Azura dedicates itself to the Queen of Dawn and Dusk. Among their te
       &bull; All Azura Cultists:
       <br>Piety: +0.5 Month
     </td>
-    <th rowspan="2">Pariah's Abbey</td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Pariah's Abbey</td>
     <td>
       &bull; All Azura Cultists:
       <br>Different Faith Opinion: +5
     </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
     <th rowspan="2">Laeloria</td>
     <td>
       &bull; All Azura Cultists:
       <br>Dynasty Opinion: +5
     </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
     <th rowspan="2">Ahallarddon</td>
     <td>
       &bull; All Azura Cultists:
       <br>Piet: Clergy Opinion: +10
     </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
     <th rowspan="2">Dun-Ahhe</td>
     <td>
       &bull; All Azura Cultists:
       <br>Prestige per Knight: +0.1/month
     </td>
-
   </tr>
-  <tr>
-    <td><i>"The Great Mysteries of the Divine may be beyond mortal comprehension, but that is not excuse for ignorance. Their very existence compels us to seek knowledge and understanding of the world around us. "</i></td>
-  </tr>
-  <tr>
-    <th rowspan="2">Asceticism</td>
-    <td>
-      &bull; Characters can Decide to Meditate in Seclusion, reducing Stress and possibly gaining theological insights
-      <br>&bull; Make Temperate a Virtue
-      <br>Cult of Azura Opinion: +10
-      <br>Piety: +1.0/month
-      <br>Zealot Vassal Opinion: +10
-      <br>&bull;Makes the following traits Sins: Gluttonous, Greedy, Eager Reveler
-      <br>Cult of Azura opinion:-10
-      <br>Piety: -1.0/month
-      <br>Zealot Vassal Opinion: -10
-    </td>
-  </tr>
-  <tr>
-    <td><i>"Materialistic pursuits blind us to the divine truth. Only by devoting ourselves to live simple lives without luxury can to achieve spiritual enlightenment"</i></td>
-  </tr>
-  <tr>
-    <th rowspan="2">Inner Journey</td>
-    <td>
-      &bull; Characters can Decide to meditate in Seclusion, reducing Stress and possibly theological insights
-      <br>&bull;Makes Patient a Virtue
-      <br>Cult of Azura Opinion: +10
-      <br>Piety: +1.0/month
-      <br>Zealot Vassal Opinion: +10
-      <br>&bull;Makes Impatient a Sin
-      <br>Cult of Azura Opinion: -10
-      <br>Piety: -1.0/month
-      <br>Zealot Vassal Opinion: -10
-
-    
-  </tr>
-  <tr>
-    <td><i>"Only by understanding one's own self can we understand the world. The journey of self-discovery is important as it is long and difficult."</i></td>
-  </tr>
+<tr>
 </table>
  
