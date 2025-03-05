@@ -124,7 +124,7 @@ The Cult of Boethiah seeks to honour the Deceiver of Nations, by adhering to its
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Dragon Star Arena</td>
+    <th rowspan="2">Dragonstar Arena</td>
     <td>
       &bull; All Boethiah Cultists:
       <br>Prowess: +2
