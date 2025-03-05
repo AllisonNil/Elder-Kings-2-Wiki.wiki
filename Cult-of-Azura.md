@@ -1,0 +1,98 @@
+## Description
+The Cult of Azura dedicates itself to the Queen of Dawn and Dusk. Among their tenets is the constant search for meaning and purpose within the mortal plane, which can only be achieved by perpetual self-reflection and mediation. 
+
+## Tenets
+<table>
+  <tr>
+    <th>Tenet</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Esotericism</td>
+    <td>
+      &bull; Children with the Learning Education Focus may gain the Wise Man trait if they do well at their studies
+      <br>&bull; Makes Wise Man a Virtue
+      <br>Cult of Azura Opinion: +10
+      <br>Piety +1.0/month
+      <br>Zealot Vassal Opinion: +10
+    </td>
+  </tr>
+  <tr>
+    <td><i>"The Great Mysteries of the Divine may be beyond mortal comprehension, but that is not excuse for ignorance. Their very existence compels us to seek knowledge and understanding of the world around us. "</i></td>
+  </tr>
+  <tr>
+    <th rowspan="2">Asceticism</td>
+    <td>
+      &bull; Characters can Decide to Meditate in Seclusion, reducing Stress and possibly gaining theological insights
+      <br>&bull; Make Temperate a Virtue
+      <br>Cult of Azura Opinion: +10
+      <br>Piety: +1.0/month
+      <br>Zealot Vassal Opinion: +10
+      <br>&bull;Makes the following traits Sins: Gluttonous, Greedy, Eager Reveler
+      <br>Cult of Azura opinion:-10
+      <br>Piety: -1.0/month
+      <br>Zealot Vassal Opinion: -10
+    </td>
+  </tr>
+  <tr>
+    <td><i>"Materialistic pursuits blind us to the divine truth. Only by devoting ourselves to live simple lives without luxury can to achieve spiritual enlightenment"</i></td>
+  </tr>
+  <tr>
+    <th rowspan="2">Inner Journey</td>
+    <td>
+      &bull; Characters can Decide to meditate in Seclusion, reducing Stress and possibly theological insights
+      <br>&bull;Makes Patient a Virtue
+      <br>Cult of Azura Opinion: +10
+      <br>Piety: +1.0/month
+      <br>Zealot Vassal Opinion: +10
+      <br>&bull;Makes Impatient a Sin
+      <br>Cult of Azura Opinion: -10
+      <br>Piety: -1.0/month
+      <br>Zealot Vassal Opinion: -10
+
+    </td>
+  </tr>
+  <tr>
+    <td><i>"Only by understanding one's own self can we understand the world. The journey of self-discovery is important as it is long and difficult."</i></td>
+  </tr>
+</table>
+
+## Patrons
+<table>
+  <tr>
+    <th>Patron</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Azura</td>
+    <td>
+      &bull; Adds Azura to the Faith Pantheon
+      <br>&bull; Uses Deadric Shrines as Holy Special Buildings
+      <br>&bull; Makes Champion of Azura a Virtue
+    </td>
+  </tr>
+
+  </tr>
+  <tr>
+    <td><i>"Flavour Text"</i></td>
+  </tr>
+</table>
+
+## Virtues & Sins
+### Virtues
+&bull; Cal,
+<br>&bull;Gregarious
+<br>&bull;Arrogant
+<br>&bull;Wise man
+<br>&bull;Temperate
+<br>&bull;Patient
+<br>&bull;Champion of Azura
+
+### Sins
+&bull;Gluttonous
+<br>&bull;Greedy
+<br>&bull;Eager Reveler
+<br>&bull;Impatient
+<br>&bull;Humble
+<br>&bull;Wrathful
+<br>&bull;Sadistic
