@@ -74,3 +74,65 @@ Description of the religion found in game
 ### Sins
 &bull; Sin 1
 <br>&bull; All Other Sins
+## Holy Sites
+
+Put Picture
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Name1</td>
+    <td>
+      &bull; All "Worshipers
+      <br>Effect
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Name2</td>
+    <td>
+      &bull; All "Worshipers:
+      <br>Effect
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Name3</td>
+    <td>
+      &bull; All "Worshipers
+      <br>Effect
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Name4</td>
+    <td>
+      &bull; All "Worshipers:
+      <br> Effect
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Name5*May be optional</td>
+    <td>
+      &bull; All "worshipers"
+      <br>Effect
+    </td>
+  </tr>
+<tr>
+</table>
+ 
