@@ -74,7 +74,7 @@ The Cult of Azura dedicates itself to the Queen of Dawn and Dusk. Among their te
 
   </tr>
   <tr>
-    <td><i>"At the center of our worship is the Queen of Dawn and Dusk, the Mother of the Rose. She will guide us for the centuries to come, in this world and in the next"</i></td>
+    <td><i>"Deadric Prince of Dawn and Dusk, Azura rules over Moonshadow in Oblivion. She is typically depicted as a woman holding a star and cresent moon. Azura is known for the curse that transformed the Chimer into the Dunmer after the Battle of Red Mountain."</i></td>
   </tr>
 </table>
 
