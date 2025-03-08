@@ -64,11 +64,11 @@ The Order of the Hidden Moon has its origin in the deserts of Elsweyr. The Khaji
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Azura</td>
-    <td>
-      &bull; Adds Azura to the Faith Pantheon
-      <br>&bull; Uses Deadric Shrines as Holy Special Buildings
-      <br>&bull; Makes Champion of Azura a Virtue
+    <th rowspan="2">Azurah</td>
+      <td>
+      &bull; Learning: +1
+      <br>&bull; Piety: +0.1/month
+      <br>&bull; General Opinion: +5
     </td>
   </tr>
 
