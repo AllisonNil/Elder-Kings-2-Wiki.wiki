@@ -66,9 +66,9 @@ The Cult of Azura dedicates itself to the Queen of Dawn and Dusk. Among their te
   <tr>
     <th rowspan="2">Azura</td>
     <td>
-      &bull; Adds Azura to the Faith Pantheon
-      <br>&bull; Uses Deadric Shrines as Holy Special Buildings
-      <br>&bull; Makes Champion of Azura a Virtue
+      &bull; Learning: +1
+      <br>&bull; Piety: +0.1/month
+      <br>&bull; General Opinion: +5
     </td>
   </tr>
 
