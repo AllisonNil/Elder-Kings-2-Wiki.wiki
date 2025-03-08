@@ -64,12 +64,9 @@ The Cult of Boethiah seeks to honour the Deceiver of Nations, by adhering to its
   <tr>
     <th rowspan="2">Boethiah</td>
     <td>
-      &bull; Adds Boethiah to the Faith Pantheon
-      <br>&bull; Uses Deadric Shrines as Holy Special Buildings
-      <br>&bull; Makes Champion of Azura a Virtue
-      <br> Cult of Boethiah Opinion: +10
-      <br> Piety: +1.0/month
-      <br> Zealot Vassal Opinion +10
+      &bull; MartialL +1
+      <br>&bull; Prowess: +2
+      <br>&bull; Piety: +0.1/month
     </td>
   </tr>
 
