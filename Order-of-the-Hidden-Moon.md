@@ -74,7 +74,7 @@ The Order of the Hidden Moon has its origin in the deserts of Elsweyr. The Khaji
 
   </tr>
   <tr>
-    <td><i>"At the center of our worship is the Queen of Dawn and Dusk, the Mother of the Rose. She will guide us for the centuries to come, in this world and in the next"</i></td>
+    <td><i>"Sinister to Nirni, Azurah is the goddess upon which the Khajiti dwell, attributing to her both their current form and the mysterious tie between them and the Lunar Lattice."</i></td>
   </tr>
 </table>
 
