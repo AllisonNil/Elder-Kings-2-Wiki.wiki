@@ -4,13 +4,13 @@ A violent and fanatical cult born in the ash of the first Orsinium after it fell
 ## Tenets
 <table>
   <tr>
-    <th>Tenet</th>
+    <th>Tenet</th>ddd
     <th>Effects</th>
   </tr>
   <tr>
     <th rowspan="2"> Warmonger</td>
     <td>
-      &bull; _At Peace Opinion_ instead of _Offensive War Opinion_
+      &bull; At Peace Opinion instead of Offensive War Opinion
       <br>&bull;Can Use Conquest Casus Belli without the required Innovations. If the attacker's culture has the required Innovation, the Casus Belli requires one less Level of Fame or Level of Devotion
       <br>&bull;Members of The Cleregy can Serve as Commanders or Champions
       <br>&bull;Can use Holy Wars against Faiths considered Hostile instead of Evil
@@ -102,3 +102,65 @@ Zealot Vassal Opinion: +10
 <br>&bull; Forgiving
 <br>&bull; Delicate
 <br>&bull; Weak
+## Holy Sites
+![Holy Site Code of Malacath](https://github.com/user-attachments/assets/ada12e79-9449-4a4c-a5c0-81dd9d165cb4)
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Duskwatch</td>
+    <td>
+      &bull; All Brutal Breed:
+      <br>Piety: +0.5/month
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Fharun</td>
+    <td>
+      &bull; All Brutal Breed:
+      <br>Prestige: +0.5/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Scarp</td>
+    <td>
+      &bull; All Brutal Breed:
+      <br>Prestige per Knight" +0.1/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Old Orsinium</td>
+    <td>
+      &bull; All Brutal Breed:
+      <br> Same culture Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Betnikh</td>
+    <td>
+      &bull; All Brutal Breed:
+      <br>Prestige: 0.5/month
+    </td>
+  </tr>
+<tr>
+</table>
+ 
