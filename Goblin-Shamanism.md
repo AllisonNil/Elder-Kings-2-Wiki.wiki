@@ -92,46 +92,43 @@ Similarly to their Orcish cousins, Goblin tribes worship Muluk "the Blue God", a
 
 ## Virtues & Sins
 ### Virtues
-&bull; Virtue 1
-<br>&bull; All Other Virtues
+&bull; Wrathful
+<br>&bull; Brave
+<br>&bull; Vengeful
+<br>&bull; Wise Man
+<br>&bull; Champion of Malacath
+<br>&bull; Hale (or Greater)
+<br>&bull; Strong
 ### Sins
-&bull; Sin 1
-<br>&bull; All Other Sins
+&bull; Deceitful
+<br>&bull; Craven
+<br>&bull; Forgiving
+<br>&bull; Delicate
+<br>&bull; Weak
 ## Holy Sites
+![Holy Site Code of Malacath](https://github.com/user-attachments/assets/9cc0bc3c-ec19-4226-a59a-9f914af988ea)
 
-Put Picture
 <table>
   <tr>
     <th>Name</th>
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name1</td>
+    <th rowspan="2">Moesring</td>
     <td>
-      &bull; All "Worshipers
-      <br>Effect
+      &bull; All Goblins
+      <br>Piety per Knight: +0.1/month
     </td>
   </tr>
   <tr>
   </tr>
   </tr>
   <tr>
-  <th rowspan="2">Name2</td>
+  <th rowspan="2">Bonerock</td>
     <td>
-      &bull; All "Worshipers:
-      <br>Effect
+      &bull; All Goblins:
+      <br>Different Culture Opinion: +5
     </td>
-    </td>
-  </tr>
-  <tr>
-<tr>
-<tr>
-  </tr>
-  <tr>
-    <th rowspan="2">Name3</td>
-    <td>
-      &bull; All "Worshipers
-      <br>Effect
     </td>
   </tr>
   <tr>
@@ -139,10 +136,10 @@ Put Picture
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Name4</td>
+    <th rowspan="2">Old Orsinium</td>
     <td>
-      &bull; All "Worshipers:
-      <br> Effect
+      &bull; All Goblins:
+      <br>Same Culture Opinion
     </td>
   </tr>
   <tr>
@@ -150,10 +147,21 @@ Put Picture
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Name5*May be optional</td>
+    <th rowspan="2">Calcal</td>
     <td>
-      &bull; All "worshipers"
-      <br>Effect
+      &bull; All Goblins:
+      <br> Prestige per Knight: +0.1/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Hunding</td>
+    <td>
+      &bull; All Goblins:
+      <br>Different Culture Opinion: +5
     </td>
   </tr>
 <tr>
