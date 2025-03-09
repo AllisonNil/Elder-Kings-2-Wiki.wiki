@@ -115,3 +115,65 @@ Zealot Vassal Opinion: +10
 <br>&bull; Forgiving
 <br>&bull; Delicate
 <br>&bull; Weak
+## Holy Sites
+
+Put Picture
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Duskwatch</td>
+    <td>
+      &bull; All Pariahs:
+      <br>Piety: +0.5/month
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Fharun</td>
+    <td>
+      &bull; All Pariahs:
+      <br>Prestige: +0.5/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Abamath</td>
+    <td>
+      &bull; All Pariahs
+      <br>Different Culture Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Scarp</td>
+    <td>
+      &bull; All Pariahs:
+      <br> Prestige per Knight: +0.100/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Old Orsinium</td>
+    <td>
+      &bull; All Pariahs:
+      <br>Same Culture Opinion: +5
+    </td>
+  </tr>
+<tr>
+</table>
+ 
