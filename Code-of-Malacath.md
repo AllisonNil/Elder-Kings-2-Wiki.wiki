@@ -63,17 +63,17 @@ Piety: +1.0/month
 Zealot Vassal Opinion: +10
 <br>Makes the following traits Virtues: Robust, Herculean
 <br>With the following effects:
-<br>Brutal Breed Opinion: <color=green>+20</color>
+<br>Code of Malacath Opinion: <color=green>+20</color>
 <br>Piety: +2.0/month
 <br>Zealot Vassal Opinion: +20
 <br>Makes the following traits Sins: Delicate, Weak 
 <br>With the following effects:
-<br>Brutal Breed Opinion: -10
+<br>Code of Malacath Opinion: -10
 <br>Piety: -1.0/month
 <br>Zealot Vassal Opinion: -10
 <br>Makes the following traits Sins: Frail, Feeble 
 <br>With the following effects:
-<br>Brutal Breed Opinion: -20
+<br>Code of Malacath Opinion: -20
 <br>Piety: -2.0/month
 <br>Zealot Vassal Opinion: -20
     </td>
