@@ -139,7 +139,7 @@ Similarly to their Orcish cousins, Goblin tribes worship Muluk "the Blue God", a
     <th rowspan="2">Old Orsinium</td>
     <td>
       &bull; All Goblins:
-      <br>Same Culture Opinion
+      <br>Same Culture Opinion: +5
     </td>
   </tr>
   <tr>
