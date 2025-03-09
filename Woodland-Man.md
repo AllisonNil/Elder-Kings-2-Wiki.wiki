@@ -60,24 +60,16 @@ To the ancient Atmorans the Woodlad man, or Herma-Mora, was a fell foe. A testin
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name of Patron</td>
+    <th rowspan="2">Hermaeus Mora</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Learning: +2
+      <br>&bull; Health: Tiny Penalty
+      <br>&bull; Piety: +0.1/month
+      <br>&bull; Arcana: +1
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
-  </tr>
-  <tr>
-    <th rowspan="2">Name of Patron</td>
-    <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
-    </td>
-  </tr>
-  <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Deadric Prince of Forbidden Knowledge, Hermaeus Mora rules over Apocrypha in Oblivion. He is typically depicted as the Wretched Abyss, a swirling mass of eyes and tentacles. Nordic Myth tells that Ysgramor was almost tricked by Hermaeus Mora int becoming an Elf"</i></td>
   </tr>
 </table>
 
