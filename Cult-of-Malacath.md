@@ -106,3 +106,65 @@ Zealot Vassal Opinion: +10
 <br>&bull; Forgiving
 <br>&bull; Delicate
 <br>&bull; Weak
+## Holy Sites
+![Holy Site Code of Malacath](https://github.com/user-attachments/assets/38d168e8-9543-4472-9956-11d55ff6aeda)
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Duskwatch</td>
+    <td>
+      &bull; All Malacath Cultists:
+      <br>Piety: +0.5/month
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Giant's Grove</td>
+    <td>
+      &bull; All Malacath Cultists:
+      <br>Piety per Knight: +0.1/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Fharun</td>
+    <td>
+      &bull; All Malacath Cultists
+      <br>Piety per Knight: +0.1/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Abamath</td>
+    <td>
+      &bull; All Malacath Cultists:
+      <br> Different Culture Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Assurdirapal</td>
+    <td>
+      &bull; All Malacath Cultists
+      <br>Clergy Opinion: +10
+    </td>
+  </tr>
+<tr>
+</table>
+ 
