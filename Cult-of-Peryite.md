@@ -1,5 +1,5 @@
 ## Description
-Description of the religion found in game
+A sect devoted to Peryite, the Peryite Cultists Dedicate their life, including their health and wellbeing, to Peryite the Lord of Infection and Pestilence. Most seek to honour their Prince by carrying untold numbers of diseases, including some specially created by the Taskmaster himself. Among their command is the spread of such illnesses throughout the world, going as fars as letting corpses rot in the open.
 
 ## Tenets
 <table>
