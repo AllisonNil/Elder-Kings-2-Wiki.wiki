@@ -106,7 +106,7 @@ Dedicated to the Master of the Great hunt, the Hircine Cultists worship Hircine 
   <th rowspan="2">Bloated Man's Grotto</td>
     <td>
       &bull; All Hircine Cultists:
-      <br>Prestige per Knight: 0.1/month
+      <br>Prestige per Knight: +0.1/month
     </td>
     </td>
   </tr>
