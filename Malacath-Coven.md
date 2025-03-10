@@ -94,14 +94,20 @@ Some Reachfolk clans, most prominetly the Winterborn clan, dedicate themselves t
     <td><i>"Deadric Prince of the Spurned, Malacath rules over the Ashpit in Oblivion. He is typically depicted as an Orc Wielding a Sword or Axe. Malacath has a dedicated following among the orsimer, with many living by his creed- The Code of Malacath"</i></td>
   </tr>
 </table>
-
-## Virtues & Sins
+## Virtue & Sins
 ### Virtues
-&bull; Virtue 1
-<br>&bull; All Other Virtues
+&bull; Wrathfull
+<br>&bull; Brave
+<br>&bull; Vengeful
+<br>&bull; Champion of Malacath
+<br>&bull; Hale
+<br>&bull; Strong
 ### Sins
-&bull; Sin 1
-<br>&bull; All Other Sins
+&bull; Deceitful
+<br>&bull; Craven
+<br>&bull; Forgiving
+<br>&bull; Delicate
+<br>&bull; Weak
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/0348f961-9a93-4f2e-aaa0-8e3c6fdbe240)
 
