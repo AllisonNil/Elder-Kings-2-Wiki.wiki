@@ -83,7 +83,7 @@ While the so-called Old Gods of the Reach are many, some clans dedicae themselve
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/632e9c51-56e4-4db8-84be-f7eed056cb59)
 
-Put Picture
+
 <table>
   <tr>
     <th>Name</th>
