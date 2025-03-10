@@ -56,7 +56,7 @@ While the so-called Old Gods of the Reach are many, some clans dedicae themselve
     <th>Effects</th>
   </tr>
   <<tr>
-    <th rowspan="2">Hircine/td>
+    <th rowspan="2">Hircine</td>
     <td>
       &bull; Martial: +1
       <br>&bull; Health: Small Boost
