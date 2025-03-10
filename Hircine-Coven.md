@@ -1,5 +1,5 @@
 ## Description
-Description of the religion found in game
+While the so-called Old Gods of the Reach are many, some clans dedicae themselves to specific deities - such as Hircine, Lord of the Arena. Among these Reachfolk lycanthropes are especially respected - not as gifted by the Spirit of the Hunt, but as one who self-sacrifice to better serve the clan
 
 ## Tenets
 <table>
@@ -8,34 +8,44 @@ Description of the religion found in game
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <th rowspan="2">Ancestor Worship</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Prestige from Level of Splendour for newborns: +100%
+      <br>&bull; Prestige from Level of Splendour when getting Married: +100%
+      <br>&bull; Maximum Long Reign opinion bonus: +50%
+      <br>&bull; Characters of this Faith gain a additional bonus upon the successful completion of a Pilgrimage
+      <br>&bull; All Hircine Followers:
+      <br> Monthly Learning Lifestyle Experience: +20%
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Our ancestors watch over us from beyond the grave, guiding us and showing us the way forward. For this we must respect and honor them."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <th rowspan="2">Blessings of Lycanthropy</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Increases Faith Hostility with Faiths were Lycanthropy is criminal by +10
+      <br>&bull; Makes Lycanthrope a Virtue
+      <br>Hircine Coven Opinion +20
+      <br>Piety: +2.0/month
+      <br>Zealot Vassal Opinion: +20
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"We must not forget our roots to nature and to the hunt. The lycanthropes lead the way, as the ultimate hunters."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <th rowspan="2">Ritual Hunts</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Hosting a Hunt earns Piety
+      <br>&bull; Makes Hunter a Virtue
+      <br>Hircine Coven Opinion: +10
+      <br>Piety: +1.0/month
+      <br>Zealot Vassal Opinion: +10
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"The Gods created the lower and wild creatures to challenge us, and force us to fight for our survival. We may have passed the point where we struggled everyday to survive, but the old tradition of the hunt is still strong."</i></td>
   </tr>
 </table>
 
@@ -45,27 +55,33 @@ Description of the religion found in game
     <th>Patron</th>
     <th>Effects</th>
   </tr>
-  <tr>
-    <th rowspan="2">Mephala</td>
+  <<tr>
+    <th rowspan="2">Hircine/td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
-      <br>&bull;
+      &bull; Martial: +1
+      <br>&bull; Health: Small Boost
+      <br>&bull; Piety: +0.1/month
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Deadric Prince of the Hunt, Hircine rules over the Hunting Grounds in Oblivion. He is typically depicted as a humanoid figure with the head replaced by the skull of a buck deer."</i></td>
   </tr>
 </table>
 
 ## Virtues & Sins
 ### Virtues
-&bull; Virtue 1
-<br>&bull; All Other Virtues
+&bull; Diligent
+<br>&bull; Brave
+<br>&bull; Wrathfull
+<br>&bull; Hunter
+<br>&bull; Champion of Hircine
+<br>&bull; Lycanthrope
 ### Sins
-&bull; Sin 1
-<br>&bull; All Other Sins
+&bull; Lazy
+<br>&bull; Craven
+<br>&bull; Deceitful
 ## Holy Sites
+![Holy Site Code of Malacath](https://github.com/user-attachments/assets/632e9c51-56e4-4db8-84be-f7eed056cb59)
 
 Put Picture
 <table>
@@ -74,32 +90,21 @@ Put Picture
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name1</td>
+    <th rowspan="2">Hroldan</td>
     <td>
-      &bull; All "Worshipers
-      <br>Effect
+      &bull; All Hircine Followers:
+      <br>Same culture Opinion: +5
     </td>
   </tr>
   <tr>
   </tr>
   </tr>
   <tr>
-  <th rowspan="2">Name2</td>
+  <th rowspan="2">Hraggen</td>
     <td>
-      &bull; All "Worshipers:
-      <br>Effect
+      &bull; All Hircine Followers:
+      <br>Temple Holding Construciton Time: -20%
     </td>
-    </td>
-  </tr>
-  <tr>
-<tr>
-<tr>
-  </tr>
-  <tr>
-    <th rowspan="2">Name3</td>
-    <td>
-      &bull; All "Worshipers
-      <br>Effect
     </td>
   </tr>
   <tr>
@@ -107,10 +112,10 @@ Put Picture
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Name4</td>
+    <th rowspan="2">Bloated Man's Grotto</td>
     <td>
-      &bull; All "Worshipers:
-      <br> Effect
+      &bull; All Hircine Followers:
+      <br>Prestige per Knight: +0.1/month
     </td>
   </tr>
   <tr>
@@ -118,10 +123,21 @@ Put Picture
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Name5*May be optional</td>
+    <th rowspan="2">Mingo</td>
     <td>
-      &bull; All "worshipers"
-      <br>Effect
+      &bull; All Hircine Followers:
+      <br> Piety: +0.5/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Fallen Grotto</td>
+    <td>
+      &bull; All Hircine Followers:
+      <br>Prowess: +2
     </td>
   </tr>
 <tr>
