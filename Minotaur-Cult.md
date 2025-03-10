@@ -60,17 +60,18 @@ Description of the religion found in game
     <th>Patron</th>
     <th>Effects</th>
   </tr>
-  <tr>
-    <th rowspan="2">Mephala</td>
+ <tr>
+    <th rowspan="2">Hircine/td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
-      <br>&bull;
+      &bull; Martial: +1
+      <br>&bull; Health: Small Boost
+      <br>&bull; Piety: +0.1/month
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Deadric Prince of the Hunt, Hircine rules over the Hunting Grounds in Oblivion. He is typically depicted as a humanoid figure with the head replaced by the skull of a buck deer."</i></td>
   </tr>
+
 </table>
 
 ## Virtues & Sins
