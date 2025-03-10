@@ -31,7 +31,7 @@ Dedicated to the Master of the Great hunt, the Hircine Cultists worship Hircine 
       <br>&bull; Makes Lycanthrope a Virtue
       <br>Cult of Hircine Opinion +20
       <br>Piety: 2.0/month
-      <br>Zealot Vassal Opinion: =20
+      <br>Zealot Vassal Opinion: +20
     </td>
   </tr>
   <tr>
