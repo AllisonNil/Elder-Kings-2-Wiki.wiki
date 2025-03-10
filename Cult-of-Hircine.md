@@ -30,7 +30,7 @@ Dedicated to the Master of the Great hunt, the Hircine Cultists worship Hircine 
       &bull; Increases Faith Hostility with Faiths were Lycanthropy is criminal by +10
       <br>&bull; Makes Lycanthrope a Virtue
       <br>Cult of Hircine Opinion +20
-      <br>Piety: 2.0/month
+      <br>Piety: +2.0/month
       <br>Zealot Vassal Opinion: +20
     </td>
   </tr>
@@ -43,7 +43,7 @@ Dedicated to the Master of the Great hunt, the Hircine Cultists worship Hircine 
       &bull; Hosting a Hunt earns Piety
       <br>&bull; Makes Hunter a Virtue
       <br>Cult of Hircine Opinion: +10
-      <br>Piety: 1.0/month
+      <br>Piety: +1.0/month
       <br>Zealot Vassal Opinion: +10
     </td>
   </tr>
