@@ -8,34 +8,49 @@ Description of the religion found in game
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <th rowspan="2">Ancestor Worship</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Prestige from Level of Splendour for newborns: +100%
+      <br>&bull; Prestige from Level of Splendour when getting Married: +100%
+      <br>&bull; Maximum Long Reign opinion bonus: +50%
+      <br>&bull; Characters of this Faith gain a additional bonus upon the successful completion of a Pilgrimage
+      <br>&bull; All Minotaur Cultist:
+      <br> Close Family Opinion: +5
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
-  </tr>
-  <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <td><i>"Our ancestors watch over us from beyond the grave, guiding us and showing us the way forward. For this we must respect and honor them."</i></td>
+<tr>
+    <th rowspan="2">Sanctity of Nature</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; All Minotaur Cultists: 
+      <br>Bulding Construcion Cost: +10%
+      <br>Popular Opinion: +5
+      <br>Attrition Taken in Jungle: -25%
+      <br>Advantage in Jungle: +5
+      <br>Attrition Taken in Forest: -25%
+      <br>Advantage in Forest: +5
+      <br>Attrition Taken in Taiga: -25%
+      <br>Advantage in Taiga: +5
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"The natural world is the creation of the divine and we are merely guest in it. We must respect and honour every tree, every animal, and even the ground itself."</i></td>
   </tr>
-  <tr>
-    <th rowspan="2">Name of Tenet</td>
+  <<tr>
+    <th rowspan="2"> Warmonger</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; _At Peace Opinion_ instead of _Offensive War Opinion_
+      <br>&bull;Can Use Conquest Casus Belli without the required Innovations. If the attacker's culture has the required Innovation, the Casus Belli requires one less Level of Fame or Level of Devotion
+      <br>&bull;Members of The Clergy can Serve as Commanders or Champions
+      <br>&bull;Can use Holy Wars against Faiths considered Hostile instead of Evil
+      <br>&bull;Unlocks the Champion of Faith Vassal Contract
+      <br>&bull; All Minotaur Cultist:
+      <br> Accolade Glory Gain: +10
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Faith of war hand in hand. One who refuses to fight in the name of the divine cannot be called a true believer"</i></td>
   </tr>
 </table>
 
@@ -60,46 +75,39 @@ Description of the religion found in game
 
 ## Virtues & Sins
 ### Virtues
-&bull; Virtue 1
-<br>&bull; All Other Virtues
+&bull; Wrathful
+<br>&bull; Brave
+<br>&bull; Vengeful
+<br>&bull; Champion of Hircine
 ### Sins
-&bull; Sin 1
-<br>&bull; All Other Sins
+&bull; Deceitful
+<br>&bull; Craven
+<br>&bull; Forgiving
 ## Holy Sites
+![Holy Site Code of Malacath](https://github.com/user-attachments/assets/076c49c1-645d-42b9-a969-836c968d4c60)
 
-Put Picture
+
 <table>
   <tr>
     <th>Name</th>
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name1</td>
+    <th rowspan="2">Hroldan</td>
     <td>
-      &bull; All "Worshipers
-      <br>Effect
+      &bull; All Minotaur Cultists:
+      <br>Same Culture Opinion
     </td>
   </tr>
   <tr>
   </tr>
   </tr>
   <tr>
-  <th rowspan="2">Name2</td>
+  <th rowspan="2">Hraggen</td>
     <td>
-      &bull; All "Worshipers:
-      <br>Effect
+      &bull; All Minotaur Cultists:
+      <br>Temple Holding Construcion Time: -20%
     </td>
-    </td>
-  </tr>
-  <tr>
-<tr>
-<tr>
-  </tr>
-  <tr>
-    <th rowspan="2">Name3</td>
-    <td>
-      &bull; All "Worshipers
-      <br>Effect
     </td>
   </tr>
   <tr>
@@ -107,10 +115,10 @@ Put Picture
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Name4</td>
+    <th rowspan="2">Sancre Tor</td>
     <td>
-      &bull; All "Worshipers:
-      <br> Effect
+      &bull; All Minotaur Cultists:
+      <br>Martial: +1
     </td>
   </tr>
   <tr>
@@ -118,10 +126,21 @@ Put Picture
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Name5*May be optional</td>
+    <th rowspan="2">Sungrad</td>
     <td>
-      &bull; All "worshipers"
-      <br>Effect
+      &bull; All Minotaur Cultists:
+      <br> Different Culture Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Bloated man's Grotto</td>
+    <td>
+      &bull; All Minotaur Cultists:
+      <br>Prestige pre Knight: +0.1/month
     </td>
   </tr>
 <tr>
