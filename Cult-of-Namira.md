@@ -132,7 +132,7 @@ Living as their Prince intends, the Cultist of Namira are known to live by the t
     <th rowspan="2">Lost Valley</td>
     <td>
       &bull; All Namira Cultists:
-      <br>Same Faith Opinion
+      <br>Same Faith Opinion: +5
     </td>
   </tr>
 <tr>
