@@ -51,7 +51,7 @@ Living as their Prince intends, the Cultist of Namira are known to live by the t
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Namira/td>
+    <th rowspan="2">Namira</td>
     <td>
       &bull; Intrigue: +1
       <br>&bull; Health: Small Boost
