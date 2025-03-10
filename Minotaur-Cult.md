@@ -1,6 +1,5 @@
 ## Description
-Description of the religion found in game
-
+Followed most prominently by the Dreadhorn Clan, the Minotaur Cult worships Hircine in his aspect as the Father of Manbeasts, one permanently suspended in that exalted space between the man and beast.
 ## Tenets
 <table>
   <tr>
@@ -38,10 +37,10 @@ Description of the religion found in game
   <tr>
     <td><i>"The natural world is the creation of the divine and we are merely guest in it. We must respect and honour every tree, every animal, and even the ground itself."</i></td>
   </tr>
-  <<tr>
+  <tr>
     <th rowspan="2"> Warmonger</td>
     <td>
-      &bull; _At Peace Opinion_ instead of _Offensive War Opinion_
+      &bull; At Peace Opinion instead of Offensive War Opinion
       <br>&bull;Can Use Conquest Casus Belli without the required Innovations. If the attacker's culture has the required Innovation, the Casus Belli requires one less Level of Fame or Level of Devotion
       <br>&bull;Members of The Clergy can Serve as Commanders or Champions
       <br>&bull;Can use Holy Wars against Faiths considered Hostile instead of Evil
