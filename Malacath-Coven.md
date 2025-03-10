@@ -94,7 +94,8 @@ Some Reachfolk clans, most prominetly the Winterborn clan, dedicate themselves t
     <td><i>"Deadric Prince of the Spurned, Malacath rules over the Ashpit in Oblivion. He is typically depicted as an Orc Wielding a Sword or Axe. Malacath has a dedicated following among the orsimer, with many living by his creed- The Code of Malacath"</i></td>
   </tr>
 </table>
-## Virtue & Sins
+
+## Virtues & Sins
 ### Virtues
 &bull; Wrathfull
 <br>&bull; Brave
