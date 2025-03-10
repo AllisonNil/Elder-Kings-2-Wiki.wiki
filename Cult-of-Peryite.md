@@ -77,14 +77,14 @@ A sect devoted to Peryite, the Peryite Cultists Dedicate their life, including t
 <br>&bull; Patient
 <br>&bull; Stuborn
 <br>&bull; Champion of Peryite
-<br>&bull;Ataxia, 
-<br>&bull;Wither, 
-<br>&bull;Witches' Pox, 
-<br>&bull;Greenspore, 
-<br>&bull;Droops, 
-<br>&bull;Rattles, 
-<br>&bull;Chrondiasis, 
-<br>&bull;Peryite's Affliction
+<br>&bull; Ataxia, 
+<br>&bull; Wither, 
+<br>&bull; Witches' Pox, 
+<br>&bull; Greenspore, 
+<br>&bull; Droops, 
+<br>&bull; Rattles, 
+<br>&bull; Chrondiasis, 
+<br>&bull; Peryite's Affliction
 
 ### Sins
 &bull; Gluttonous
