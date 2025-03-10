@@ -56,7 +56,7 @@ The first worshippers of Meridia uphold her first command on this earth. To Hunt
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Meridia/td>
+    <th rowspan="2">Meridia</td>
     <td>
       &bull; Stewardship: +2
       <br>&bull; Piety: +0.1/month
