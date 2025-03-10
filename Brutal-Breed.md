@@ -44,10 +44,10 @@ A violent and fanatical cult born in the ash of the first Orsinium after it fell
 <br>+0.1 Monthly County Control <i>(You need Steward for that effect to take place)</i> 
       <br>&bull; enables 'Rule by Might' Succession Law. A Successor is chosen among a ruler's eligible children, whic will have to face any sibling who contest their claim in Duel to the Death.
       <br>&bull; Makes the following traits Virtues: Hale, Strong
-With the following effects:
-Brutal Breed Opinion: +20
-Piety: +1.0/month
-Zealot Vassal Opinion: +10
+<br>With the following effects:
+<br>Brutal Breed Opinion: +20
+<br>Piety: +1.0/month
+<br>Zealot Vassal Opinion: +10
 <br>Makes the following traits Virtues: Robust, Herculean
 <br>With the following effects:
 <br>Brutal Breed Opinion: <color=green>+20</color>
