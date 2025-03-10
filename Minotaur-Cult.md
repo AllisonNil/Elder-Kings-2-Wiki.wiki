@@ -20,6 +20,7 @@ Description of the religion found in game
   </tr>
   <tr>
     <td><i>"Our ancestors watch over us from beyond the grave, guiding us and showing us the way forward. For this we must respect and honor them."</i></td>
+</tr>
 <tr>
     <th rowspan="2">Sanctity of Nature</td>
     <td>
