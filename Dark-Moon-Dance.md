@@ -86,7 +86,7 @@ The Dark-Moon Dance, also known in Ta'agra as Zha'ja Lorkhaj meaning "Bent Dance
 <br>&bull; Patient
 <br>&bull; Deceitful
 <br>&bull; Ambitious
-<br>&bulll Intricate Webweaver (or Greater)
+<br>&bull; Intricate Webweaver (or Greater)
 <br>&bull; Cannibal
 <br>&bull; Disloyal
 <br>&bull; Champion of Namira
