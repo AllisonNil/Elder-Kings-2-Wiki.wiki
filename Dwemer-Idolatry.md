@@ -27,12 +27,12 @@ Description of the religion found in game
       <br>&bull; Prestige from Level of Splendour when getting Married: +100%
       <br>&bull; Maximum Long Reign opinion bonus: +50%
       <br>&bull; Characters of this Faith gain a additional bonus upon the successful completion of a Pilgrimage
-      <br>&bull; All Dwemer Idolatrists:
+      <br>&bull; All Minotaur Cultits:
       <br> Monthly Learning Lifestyle Experience: +20%
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Our ancestors watch over us from beyond the grave, guiding us and showing us the way forward. For this we must respect and honor them."</i></td>
   </tr>
    <tr>
     <th rowspan="2">Veneration of Knowledge</td>
