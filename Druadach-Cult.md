@@ -1,5 +1,5 @@
 ## Description
-Description of the religion found in game
+The Druadach Mountains are the home of every Reachfolk, But some see in Druadach not only a home, but also a divine father who led their ancestors to this land. Life in the druadach can be arduous, but the Druaid are sure that they are protected rom the worst whims of Kyne.
 
 ## Tenets
 <table>
