@@ -61,7 +61,7 @@ Description of the religion found in game
     <th>Effects</th>
   </tr>
  <tr>
-    <th rowspan="2">Hircine/td>
+    <th rowspan="2">Hircine</td>
     <td>
       &bull; Martial: +1
       <br>&bull; Health: Small Boost
