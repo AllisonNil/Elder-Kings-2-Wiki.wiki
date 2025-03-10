@@ -1,5 +1,5 @@
 ## Description
-Description of the religion found in game
+To the Reachfolk, Namira is the Goddess of the Realm of Spirit. Beside Hircine, the God of the Realm of Flesh, she is among the most important of the Great Spirits. She is primal duality - life and death, beginnings and ends, and a giver and taker in equal measure. While her worship varied, many of her followers practice ritual sacrifice. 
 
 ## Tenets
 <table>
