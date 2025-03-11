@@ -23,7 +23,7 @@ The Cult of Malacath honours the Keeper of the Bloody Curse, and uphold his stri
   <tr>
     <th rowspan="2"> Warmonger</td>
     <td>
-      &bull; _At Peace Opinion_ instead of _Offensive War Opinion_
+      &bull; At Peace Opinion instead of Offensive War Opinion
       <br>&bull;Can Use Conquest Casus Belli without the required Innovations. If the attacker's culture has the required Innovation, the Casus Belli requires one less Level of Fame or Level of Devotion
       <br>&bull;Members of The Clergy can Serve as Commanders or Champions
       <br>&bull;Can use Holy Wars against Faiths considered Hostile instead of Evil
