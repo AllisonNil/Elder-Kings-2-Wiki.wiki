@@ -98,7 +98,7 @@ Some of Sanguione Cultists claim that not much efforts is necessary to please th
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Sanguine Demesne</td>
+    <th rowspan="2">Sanguine's Demesne</td>
     <td>
       &bull; All Sanguine Cultists:
       <br>Courtier and Guest Opinion: +10
@@ -110,7 +110,7 @@ Some of Sanguione Cultists claim that not much efforts is necessary to please th
   <tr>
   <th rowspan="2">Dirich</td>
     <td>
-      &bull; All Sanguine Cultist:
+      &bull; All Sanguine Cultists:
       <br>Piety: +0.5/month
     </td>
     </td>
@@ -120,10 +120,10 @@ Some of Sanguione Cultists claim that not much efforts is necessary to please th
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Moongrave Fane</td>
+    <th rowspan="2">Mongrove Fane</td>
     <td>
       &bull; All Sanguine Cultists:
-      <br>Prestige per Powerful Vassal on the Council: +0.2/month
+      <br> Prestige per Powerful Vassal on the Council: +0.2/month
     </td>
   </tr>
   <tr>
@@ -131,10 +131,10 @@ Some of Sanguione Cultists claim that not much efforts is necessary to please th
 <tr>
   </tr>
   <tr>
-    <th rowspan="2>Sanguine Barrows</td>
+    <th rowspan="2">Sanguine Barrows</td>
     <td>
-      &bull; All Sanguine Cultists:
-      <br> House Opinion: +10
+      &bull; All Sanguine Cultists
+      <br>House Opinion: +10
     </td>
   </tr>
   <tr>
