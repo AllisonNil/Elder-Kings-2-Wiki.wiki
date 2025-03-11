@@ -169,17 +169,19 @@ Description of the religion found in game
 ## Virtues & Sins
 ### Virtues
 &bull; Wrathful
-&bull; Brave
-&bull; Vengeful
-<br>&bull; All Other Virtues
+<br>&bull; Brave
+<br>&bull; Vengeful
+
 ### Sins
 &bull; Deceitful
-&bull; Craven
-&bull; Forgiving
-<br>&bull; All Other Sins
-## Holy Sites
+<br>&bull; Craven
+<br>&bull; Forgiving
 
-Put Picture
+## Holy Sit
+![Holy Site Code of Malacath](https://github.com/user-attachments/assets/340d09b7-c838-4412-b5e6-ae1e1dbe8dc1)
+es
+
+
 <table>
   <tr>
     <th>Name</th>
