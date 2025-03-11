@@ -120,7 +120,7 @@ Some of Sanguione Cultists claim that not much efforts is necessary to please th
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Mongrove Fane</td>
+    <th rowspan="2">Moongrave Fane</td>
     <td>
       &bull; All Sanguine Cultists:
       <br> Prestige per Powerful Vassal on the Council: +0.2/month
