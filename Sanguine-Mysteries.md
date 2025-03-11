@@ -111,7 +111,7 @@ A faith born of lack and apathy made yearning for comfort, the Sanguine Mysterie
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Mongrove Fane</td>
+    <th rowspan="2">Moongrave Fane</td>
     <td>
       &bull; All Sanguine Cultists:
       <br> Prestige per Powerful Vassal on the Council: +0.2/month
