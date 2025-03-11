@@ -58,35 +58,35 @@ Description of the religion found in game
   <tr>
     <th rowspan="2">Dibella</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
-      <br>&bull;
+      &bull; Piety: +0.1/month
+      <br>&bull; General Opinion: +5
+      <br>&bull; Attraction Opinion: +5
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Revered goddess of passion, carousing and the harvest. The Matron of Joy is often invoked by the faithful in merry occasions and festivals of harvest. In a world dominated by the benevolent but rather cruel Hircine, Dibella provides a much welcome harbour of happiness"</i></td>
   </tr>
   <tr>
     <th rowspan="2">Mara</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
-      <br>&bull;
+      &bull; Fertility: +15
+      <br>&bull; Piety: +0.1/month
+      <br>&bull; Dynasty Opinion: +5
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"None is beyond the reach of the Forgiving Mother, goddess of the hearth and medicine. Reachfolk devoted to Mara are found in all clans, most taking up occupations as healers, teachers, arbiters, tempering but not eliminating the trails of Hircine"</i></td>
   </tr>
   <tr>
     <th rowspan="2">Lorkh</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
-      <br>&bull;
+      &bull; Prowess: +2
+      <br>&bull; Piety: +0.1/month
+      <br>&bull; Prestige: +0.5/month
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Lorkh, spirit of Man. It was Lorkh who convinced Namira the Spirit Queen to allow him the creation of a realm for wayward spirits -the Mortal Realm, for which he sacrificed himself. Yet he walks among mortals and in times of great need will again reveal himself."</i></td>
   </tr>
   <tr>
     <th rowspan="2">Hircine</td>
