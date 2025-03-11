@@ -1,6 +1,5 @@
 ## Description
-Description of the religion found in game
-
+Sangiin is a spirit of reckless abandon, a testing god who lures Khajiit awayy from the Path to indulge in base pleasures of blood and the flesh. While reverence of the Blood Cat often manifests in gluttony and feasts - Sangiin is credited with the gift of wine, the "blood of grapes" - Khajiiti worship of this Deadra takes a more sinister form as well: vampirism, usually associated with the Demon King Molagh, finds acceptance among the Blood Kittens. After all, is the curse nota an urge of the blood?
 ## Tenets
 <table>
   <tr>
