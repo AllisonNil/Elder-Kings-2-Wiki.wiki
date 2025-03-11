@@ -8,34 +8,47 @@ Description of the religion found in game
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <th rowspan="2">Hedonistic</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Hosting a Feast earns Piety
+      <br>&bull; Makes Gluttonous a Virtue
+      <br>Blood Cat Opinion: +20
+      <br>Piety: +2.0/month
+      <br>Zealot Vassal Opinion: +20
+      <br>&bull; Makes Temperate a Sim
+      <br>Blood Cat Opinion: -20
+      <br>Piety: -2.0/month
+      <br>Zealot Vassal Opinion: -20
+      <br>&bull; All Blood Kittens:
+      <br>Stress Loss: +20%
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"The Divine filled this world with a bounty of pleasures for us to indulge in and enjoy - to not partake of such things is to snub the very work of creation itself."</i></td>
   </tr>
-  <tr>
-    <th rowspan="2">Name of Tenet</td>
+   <tr>
+    <th rowspan="2">Human Sacrifice</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Executions earn Piety Instead of Costing Piety
+      <br>&bull; Executions never cost Prestige when Sharing Power
+      <br>&bull; Grants the Raid for Captives Casus Belli against neighbouring realms
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"the best way to prove our devotion is through the act of sacrifice. The most valuable sacrifice we can offer is the sacrifice of human life"</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <th rowspan="2">Vampiric Blessings</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Increases Faith Hostility with Faiths where Vampirism is Criminal by +10
+      <br>&bull; Makes Vampire a Virtue
+      <br>Blood Cat Opinion: +20
+      <br>Piety: +2.0/month
+      <br>Zealot Vassal Opinion: +20
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"The blessing of Vampirism puts us above the rest of mortalkind. They are mere prey, and we are the hunters"</i></td>
   </tr>
 </table>
 
@@ -46,60 +59,54 @@ Description of the religion found in game
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Mephala</td>
+    <th rowspan="2">Sangiin</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
-      <br>&bull;
+      &bull; Diplomacy: +2
+      <br>&bull; Stewardship: -1
+      <br>&bull; Piety: +0.1/month
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"A spirit who test the Khajiit on the Path, the Blood Cat tempts you to embrace the urges of blood."</i></td>
   </tr>
 </table>
 
 ## Virtues & Sins
 ### Virtues
-&bull; Virtue 1
-<br>&bull; All Other Virtues
+&bull; Gluttonous
+<br>&bull;  Gregarious
+<br>&bull; Callous
+<br>&bull; Champion of Sanguine
+<br>&bull; Vampire
 ### Sins
-&bull; Sin 1
-<br>&bull; All Other Sins
+&bull; Temperate
+<br>&bull; Shy
+<br>&bull; Compassionate
 ## Holy Sites
+![Holy Site Code of Malacath](https://github.com/user-attachments/assets/cedc42e1-4528-438c-a3da-8168caff1082)
 
-Put Picture
+
 <table>
   <tr>
     <th>Name</th>
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name1</td>
+    <th rowspan="2">Dirich</td>
     <td>
-      &bull; All "Worshipers
-      <br>Effect
+      &bull; All Blood Kittens:
+      <br>Piety: +0.5/month
     </td>
   </tr>
   <tr>
   </tr>
   </tr>
   <tr>
-  <th rowspan="2">Name2</td>
+  <th rowspan="2">Moongrave Fane</td>
     <td>
-      &bull; All "Worshipers:
-      <br>Effect
+      &bull; All Blood Kittens:
+      <br>Prestige per Powerful Vassal on the Council: +0.2/month
     </td>
-    </td>
-  </tr>
-  <tr>
-<tr>
-<tr>
-  </tr>
-  <tr>
-    <th rowspan="2">Name3</td>
-    <td>
-      &bull; All "Worshipers
-      <br>Effect
     </td>
   </tr>
   <tr>
@@ -107,10 +114,10 @@ Put Picture
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Name4</td>
+    <th rowspan="2">Torpal isle</td>
     <td>
-      &bull; All "Worshipers:
-      <br> Effect
+      &bull; All Blood Kittens:
+      <br>Different Faith Opinion: +5
     </td>
   </tr>
   <tr>
@@ -118,10 +125,21 @@ Put Picture
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Name5*May be optional</td>
+    <th rowspan="2">Meirvale</td>
     <td>
-      &bull; All "worshipers"
-      <br>Effect
+      &bull; All Blood Kittens:
+      <br> Courtier and Guest Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Moonmont</td>
+    <td>
+      &bull; All Blood Kittens:
+      <br>Same Culture Opinion: +5
     </td>
   </tr>
 <tr>
