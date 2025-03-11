@@ -13,7 +13,7 @@ The Cult of Clavicus Vile worships the Master of Insidious Wishes, always seekin
       &bull; County Conversion Resistance: +30%
       <br>&bull; Infidel Vassals are less likely to join Independence and Populist Factions
       <br>&bull;The size penality on Fervor Equilibrium is reduced
-      <br>&bull; Alll clavicus Vile Cultists:
+      <br>&bull; All Clavicus Vile Cultists:
       <br> Opinion on different Faith Liege: +15
       <br> Different Faith Liege Opinion: +15
       <br> Different Faith Popular Opinion: -25%
