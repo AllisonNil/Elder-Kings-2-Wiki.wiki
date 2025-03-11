@@ -1,6 +1,5 @@
 ## Description
-Description of the religion found in game
-
+Much like their lineage, the faith of the Reachfolk is a syncretic mixture derived from the many peoples who inhabit the Reach. The Reachfolk have no defined pantheon, instead worshiping a variety of Deadra, Aedra, and totemic animal spirits. The most important of the 'Old Gods" are Hircine and Namira as lords of the World of Flesh and the World of Spirit. The worship of the Old Gods has few defined rituals or practices and most Reach clans have their own unique priest class, tradition, and beliefs. Hedge magic and sacrifice play a key role in many rituals, which led to the inhabitants of the Reach being derided as the 'Witchmen.'
 ## Tenets
 <table>
   <tr>
@@ -179,7 +178,7 @@ Description of the religion found in game
 
 ## Holy Sit
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/340d09b7-c838-4412-b5e6-ae1e1dbe8dc1)
-es
+
 
 
 <table>
