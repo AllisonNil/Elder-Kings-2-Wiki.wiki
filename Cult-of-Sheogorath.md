@@ -8,34 +8,45 @@ Description of the religion found in game
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <th rowspan="2"Last Pilgrimage to the Asylums</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Adherent can Decide to end their life when old, incapable, or near death; doing so does not incur any of the normal penalties from suicide
+      <br>&bull; All Sheogorath Cultists
+      <br>Short Reign Duration: -50%
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Sometimes the weight of the mortal world can be too much to bear. But we always know that the Asylums, our Lord's plane, is always there for us."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <th rowspan="2">Radical Detachment</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Law Costs: +25%
+      <br>&bull; Makes Fickle a Virtue
+      <br>Cult of Sheogorath Opinion: +10
+      <br>Piety: +1.0/month
+      <br>Zealot Vassal Opinion: +10
+      <br>&bull; Makes the following traits Virtued: Lunatic, Lunatic
+      <br>Cult of Sheogorath Opinion: +20
+      <br>Piety: +2.0/month
+      <br>Zealot Vassal Opinion: +20
+      <br>&bull; Makes Stuborn a Sin
+      <br>Cult of Sheogorath Opinion: +10
+      <br>Piety: +1.0/month
+      <br>Zealot Vassal Opinion: +10
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"The gods are fickle and distant, and the world is full of the wondrous and incomprehensible. Some ruin their lives trying to order them, others debase themselves in the pursuit of cheap hedonism. Our Faith teaches valuable lessons for life, but foremost to not take things so seriously. Embrace the good, embrace the bad, lead a life of enlightened contradiction!"</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <th rowspan="2">Thriving in Chaos</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Each Stress Level gives additional Piety
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Most of the world despises chaos and disorder. We prefer to view it as a blessing, the proof that both mortals and divines can have an impact on the world. And if our spirit has to break for the world to finally bear our mark, so be it."</i></td>
   </tr>
 </table>
 
@@ -46,15 +57,16 @@ Description of the religion found in game
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Mephala</td>
+    <th rowspan="2">Sheogorath</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
-      <br>&bull;
+      &bull; Diplomacy: -1
+      <br>&bull; Stewardship: -1
+      <br>&bull; Health: Small Boost
+      <br>&bull; Piety: +0.1/month
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Deadric Prince of Madness, Sheogorath rules over the Shivering Isles in Oblivion. He is typically depicted as a man in fine clothes holding a cane. He was Originally the Prince of Order, but was cures to madness by the other Princes as they feared his power."</i></td>
   </tr>
 </table>
 
@@ -62,6 +74,8 @@ Description of the religion found in game
 ### Virtues
 &bull; Virtue 1
 <br>&bull; All Other Virtues
+<br>&bull;
+<br>&bull;
 ### Sins
 &bull; Sin 1
 <br>&bull; All Other Sins
