@@ -1,5 +1,5 @@
 ## Description
-Description of the religion found in game
+Devoted to Sorvereign of the Shivering Isles the Sheogorath Cultists reverse their master in his most basic form. Sharing the philosophy seeing the world as an essentially chaotic and dangerous place, they have the utmost respect for those who embrace the inherent incoherence of the mortal condition. 
 
 ## Tenets
 <table>
@@ -72,13 +72,15 @@ Description of the religion found in game
 
 ## Virtues & Sins
 ### Virtues
-&bull; Virtue 1
-<br>&bull; All Other Virtues
-<br>&bull;
-<br>&bull;
+&bull; Gregarious
+<br>&bull; Arbitrary
+<br>&bull; Fickle
+<br>&bull; Champion of Sheogorath
+<br>&bull; Lunatic
 ### Sins
-&bull; Sin 1
-<br>&bull; All Other Sins
+&bull; Shy
+<br>&bull; Just
+<br>&bull; Stubborn
 ## Holy Sites
 
 Put Picture
@@ -88,32 +90,21 @@ Put Picture
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name1</td>
+    <th rowspan="2">Trariraj</td>
     <td>
-      &bull; All "Worshipers
-      <br>Effect
+      &bull; All All Sheogorath Cultists:
+      <br> Piety: +0.5
     </td>
   </tr>
   <tr>
   </tr>
   </tr>
   <tr>
-  <th rowspan="2">Name2</td>
+  <th rowspan="2">Firebrand</td>
     <td>
-      &bull; All "Worshipers:
-      <br>Effect
+      &bull; All Sheogorath Cultists:
+      <br>Different Faith Opinion: +5
     </td>
-    </td>
-  </tr>
-  <tr>
-<tr>
-<tr>
-  </tr>
-  <tr>
-    <th rowspan="2">Name3</td>
-    <td>
-      &bull; All "Worshipers
-      <br>Effect
     </td>
   </tr>
   <tr>
@@ -121,10 +112,10 @@ Put Picture
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Name4</td>
+    <th rowspan="2">Sathran</td>
     <td>
-      &bull; All "Worshipers:
-      <br> Effect
+      &bull; All Sheogorath Cultists:
+      <br> Different Culture Opinion: +5
     </td>
   </tr>
   <tr>
@@ -132,10 +123,21 @@ Put Picture
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Name5*May be optional</td>
+    <th rowspan="2">Vivec</td>
     <td>
-      &bull; All "worshipers"
-      <br>Effect
+      &bull; All Sheogorath Cultists:
+      <br> Clergy Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Fourth Corner</td>
+    <td>
+      &bull; All Sheogorath Cultists:
+      <br> Prestige: +0.5/month
     </td>
   </tr>
 <tr>
