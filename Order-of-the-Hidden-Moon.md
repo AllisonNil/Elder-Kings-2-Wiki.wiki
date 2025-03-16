@@ -12,11 +12,11 @@ The Order of the Hidden Moon has its origin in the deserts of Elsweyr. The Khaji
     <td>
       &bull; Courtiers can Take the Vows and become a Monk
       <br>&bull; Make Temperate a Virtue
-      <br>Cult of Azura Opinion: +10
+      <br>Order of Hidden Moon Opinion: +10
       <br>Piety: +1.0/month
       <br>Zealot Vassal Opinion: +10
       <br>&bull;Makes Gluttonous a Sin
-      <br>Cult of Azura opinion:-10
+      <br>Order of Hidden Moon opinion:-10
       <br>Piety: -1.0/month
       <br>Zealot Vassal Opinion: -10
     </td>
@@ -29,7 +29,7 @@ The Order of the Hidden Moon has its origin in the deserts of Elsweyr. The Khaji
     <td>
       &bull; Children with the Learning Education Focus may gain the Wise Man trait if they do well at their studies
       <br>&bull; Makes Wise Man a Virtue
-      <br>Cult of Azura Opinion: +10
+      <br>Order of Hidden Moon Opinion: +10
       <br>Piety +1.0/month
       <br>Zealot Vassal Opinion: +10
     </td>
@@ -42,11 +42,11 @@ The Order of the Hidden Moon has its origin in the deserts of Elsweyr. The Khaji
     <td>
       &bull; Characters can Decide to meditate in Seclusion, reducing Stress and possibly theological insights
       <br>&bull;Makes Patient a Virtue
-      <br>Cult of Azura Opinion: +10
+      <br>Order of Hidden MoonOpinion: +10
       <br>Piety: +1.0/month
       <br>Zealot Vassal Opinion: +10
       <br>&bull;Makes Impatient a Sin
-      <br>Cult of Azura Opinion: -10
+      <br>Order of Hidden Moon Opinion: -10
       <br>Piety: -1.0/month
       <br>Zealot Vassal Opinion: -10
 
