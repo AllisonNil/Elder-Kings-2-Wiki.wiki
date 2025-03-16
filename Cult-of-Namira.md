@@ -8,7 +8,7 @@ Living as their Prince intends, the Cultist of Namira are known to live by the t
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Adorcismtd>
+    <th rowspan="2">Adorcism<td>
     <td>
       &bull; Enables the 'Seek Aid of The Spirits' Decision
       <br>&bull; Makes the following traits Virtues: Possessed, Possessed
@@ -20,7 +20,19 @@ Living as their Prince intends, the Cultist of Namira are known to live by the t
   <tr>
     <td><i>"The Spirits of this world can do great works of both good and evil. By honouring and respecting them we can only hope that they will do their good to us and their evil to our foes"</i></td>
   </tr>
-  
+   <tr>
+    <th rowspan="2">Ritual Cannibalism</td>
+    <td>
+      &bull; The Cannibal trait is no longer considered Criminal
+      <br>&bull; Makes Cannibal a Virtue:
+      <br> Cult of Namira Opinion: +20
+      <br> Piety: +2.0/month
+      <br> Zealot Vassal Opinion: +20 
+    </td>
+  </tr>
+  <tr>
+    <td><i>"Mankind is blessed to have been bestowed wit he spark of the divine. Human flesh is therefore sacred, its presence something to be savored, not buried or burned"</i></td>
+  </tr>
   <tr>
     <th rowspan="2">Vows of Squalor</td>
     <td>
