@@ -8,7 +8,7 @@ Living as their Prince intends, the Cultist of Namira are known to live by the t
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Adorcism<td>
+    <th rowspan="2">Adorcism</td>
     <td>
       &bull; Enables the 'Seek Aid of The Spirits' Decision
       <br>&bull; Makes the following traits Virtues: Possessed, Possessed
