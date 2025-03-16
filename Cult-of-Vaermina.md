@@ -7,35 +7,52 @@ Description of the religion found in game
     <th>Tenet</th>
     <th>Effects</th>
   </tr>
-  <tr>
-    <th rowspan="2">Name of Tenet</td>
+ <tr>
+    <th rowspan="2">Monasticism</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Courtiers can Take the Vows and become a Monk
+      <br>&bull; Make Temperate a Virtue
+      <br>Order of Hidden Moon Opinion: +10
+      <br>Piety: +1.0/month
+      <br>Zealot Vassal Opinion: +10
+      <br>&bull;Makes Gluttonous a Sin
+      <br>Order of Hidden Moon opinion:-10
+      <br>Piety: -1.0/month
+      <br>Zealot Vassal Opinion: -10
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"The pleasure of fine food and drink only serve to distract us from service to the divine. Isolating ourselves in remote monasteries is the best way to avoid these temptations."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <th rowspan="2">Sacred Alchemy</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Children with the Learning Education Focus may gain the Herbalist traits if they do well at their studies.
+      <br>&bull; Makes the following traits Virtues: Novice Physician, Herbalist
+      <br> Cult of Vaermina Opinion: +10
+      <br> Piety: +1.0/month
+      <br> Zealot Vassal Opinion: +10
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"To the uneducated, what looks like an irrelevant flower is a potent poison in waiting. To the coward, collecting the ashes of a vampire is reserved to a fool, while it is a core ingredient in a very expensive potion. But we are neither."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Name of Tenet</td>
+    <th rowspan="2">Ritual Nightmare</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
+      &bull; Characters can Decide to call for Nightmares, potentially increasing their stress if they fail to surpass them, or gaining Piety if they strong enough
+      <br>&bull; Makes Brave a Virtue
+      <br> Cult of Vaermina Opinion: +10
+      <br> Piety: +1.0/month
+      <br> Zealot Vassal Opinion: +10
+      <br>&bull; Makes Craven a Sin
+      <br> Cult of Vaermina Opinion: +10
+      <br> Piety: +1.0/month
+      <br> Zealot Vassal Opinion: +10
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Our gods contact us when we sleep, challenging us with nightmares and sleepless nights. Only the strong can make it through the night without breaking, and they are rewarded."</i></td>
   </tr>
 </table>
 
@@ -46,60 +63,59 @@ Description of the religion found in game
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Mephala</td>
+    <th rowspan="2">Vaermina</td>
     <td>
-      &bull; Effect 1
-      <br>&bull; All Other Effects
-      <br>&bull;
+      &bull; Learning: +2
+      <br>&bull; Health: Tiny Penalty
+      <br>&bull; Piety: +0.1/month
     </td>
   </tr>
   <tr>
-    <td><i>"Flavour Text"</i></td>
+    <td><i>"Deadric Prince of Dreams, Vaermina rules over Quagmire in Oblivion. She is typically depicted as an older oman wielding a staff, sometimes accompanied by a snake. Her followers are often alchemists, their most notable concoction being Vaermina's Torpor."</i></td>
   </tr>
 </table>
 
 ## Virtues & Sins
 ### Virtues
-&bull; Virtue 1
-<br>&bull; All Other Virtues
+&bull; Temperate
+<br>&bull; Brave
+<br>&bull; Ambitious
+<br>&bull; Arbitrary
+<br>&bull; Callous
+<br>&bull; Novice Physician
+<br>&bull; Herbalist
+<br>&bull; Champion of Vaermina
 ### Sins
-&bull; Sin 1
-<br>&bull; All Other Sins
+&bull; Gluttonous
+<br>&bull; Craven
+<br>&bull; Content
+<br>&bull; Just
+<br>&bull; Compassionate
 ## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/e38c2bc5-9caf-4d9b-a849-933f4187d867)
 
-Put Picture
+
 <table>
   <tr>
     <th>Name</th>
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name1</td>
+    <th rowspan="2">Poppad</td>
     <td>
-      &bull; All "Worshipers
-      <br>Effect
+      &bull; All Vaermina Cultists:
+      <br>Piety: +0.5/month
     </td>
   </tr>
   <tr>
   </tr>
   </tr>
   <tr>
-  <th rowspan="2">Name2</td>
+  <th rowspan="2">Nightcaller Temple</td>
     <td>
-      &bull; All "Worshipers:
-      <br>Effect
+      &bull; All Vermina Cultists:
+      <br> Piety per Powerful Vassal on the Council: +0.2/month
     </td>
-    </td>
-  </tr>
-  <tr>
-<tr>
-<tr>
-  </tr>
-  <tr>
-    <th rowspan="2">Name3</td>
-    <td>
-      &bull; All "Worshipers
-      <br>Effect
     </td>
   </tr>
   <tr>
@@ -107,10 +123,10 @@ Put Picture
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Name4</td>
+    <th rowspan="2">Gelders Tot</td>
     <td>
-      &bull; All "Worshipers:
-      <br> Effect
+      &bull; All Vaermina Cultists:
+      <br>Clergy Opinion: +10
     </td>
   </tr>
   <tr>
@@ -118,10 +134,21 @@ Put Picture
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Name5*May be optional</td>
+    <th rowspan="2">Meirvale</td>
     <td>
-      &bull; All "worshipers"
-      <br>Effect
+      &bull; All Vaermina Cultists:
+      <br> Courtier and Guest Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Norvulk</td>
+    <td>
+      &bull; All  Vaermina Cultists:
+      <br>Piety per Knight: +0.1/month
     </td>
   </tr>
 <tr>
