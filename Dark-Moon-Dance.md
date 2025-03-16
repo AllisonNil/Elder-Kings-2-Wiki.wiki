@@ -35,20 +35,20 @@ The Dark-Moon Dance, also known in Ta'agra as Zha'ja Lorkhaj meaning "Bent Dance
     <td>
       &bull; The Cannibal trait is no longer considered Criminal
       <br>&bull; Makes Cannibal a Virtue:
-      <br> Cult of Namira Opinion: +20
+      <br> Dark Moon Opinion: +20
       <br> Piety: +2.0/month
       <br> Zealot Vassal Opinion: +20 
     </td>
   </tr>
   <tr>
-    <td><i>"Mankind is blessed to have been bestowed wit he spark of the divine. Human flesh is therefore sacred, its presence something to be savored, not buried or burned"</i></td>
+    <td><i>"Mankind is blessed to have been bestowed wit he spark of the divine. Human flesh is therefore sacred, its presence something to be savoured, not buried or burned"</i></td>
   </tr>
 <tr>
     <th rowspan="2">Shadow Worship</td>
     <td>
       &bull; Children are more likely to receive and do well in an Intrigue education
       <br>&bull; Makes the following traits Virtues: Intricate Webweaver, Elsive Shadow, Conniving Puppetmaster
-      <br> Black-Moon Opinion: +10
+      <br> Dark-Moon Opinion: +10
       <br> Piety: +1.0/mounth
       <br> Zealot Wassal Opinion: +10
       <br>&bull; All Dark-Moon Dancers;
