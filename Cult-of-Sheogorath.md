@@ -82,8 +82,8 @@ Devoted to Sorvereign of the Shivering Isles the Sheogorath Cultists reverse the
 <br>&bull; Just
 <br>&bull; Stubborn
 ## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/23e91e54-9bef-429f-9b60-f01fd1a1dab3)
 
-Put Picture
 <table>
   <tr>
     <th>Name</th>
