@@ -27,7 +27,7 @@ Description of the religion found in game
       <br>&bull; Prestige from Level of Splendour when getting Married: +100%
       <br>&bull; Maximum Long Reign opinion bonus: +50%
       <br>&bull; Characters of this Faith gain a additional bonus upon the successful completion of a Pilgrimage
-      <br>&bull; All Minotaur Cultits:
+      <br>&bull; All Dwener Idolatrists:
       <br> Monthly Learning Lifestyle Experience: +20%
     </td>
   </tr>
