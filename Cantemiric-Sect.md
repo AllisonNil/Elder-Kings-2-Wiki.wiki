@@ -111,8 +111,9 @@ So numerous were the successors of Veloth's ministry that many fell into obscuri
 <br>&bull; Craven
 <br>&bull; Forgiving
 ## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/c4538946-1e88-4c4c-b4de-ff44e7553a92)
 
-Put Picture
+
 <table>
   <tr>
     <th>Name</th>
