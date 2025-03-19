@@ -8,7 +8,7 @@ Devoted to Sorvereign of the Shivering Isles the Sheogorath Cultists reverse the
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2"Last Pilgrimage to the Asylums</td>
+    <th rowspan="2">Last Pilgrimage to the Asylums</td>
     <td>
       &bull; Adherent can Decide to end their life when old, incapable, or near death; doing so does not incur any of the normal penalties from suicide
       <br>&bull; All Sheogorath Cultists
