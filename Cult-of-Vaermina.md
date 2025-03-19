@@ -1,5 +1,5 @@
 ## Description
-Description of the religion found in game
+Obeying the Weaver of the Panoply, the Vaermina Cultists give their night and sleep to Vaermina. The constant nightmares they are plagued with allow them to prevail in all the challenges they can face during the day. Her priests are also know to be master Alchemists, as it is said they are able to concoct a potion capable of transporting someone to the Dreamside without needing to dream...
 
 ## Tenets
 <table>
