@@ -38,6 +38,9 @@ The Tribunal Temple is the native religion of Morrowind, founded by St. Veloth a
     </td>
   </tr>
   <tr>
+    <td><i>"Our ancestors watch over us from beyond the grave, guiding us and showing us the way forward. For this we must respect and honor them."</i></td>
+  </tr>
+  <tr>
     <th rowspan="2">Living Gods</td>
     <td>
       &bull; Country Conversion Resistance: +30%
