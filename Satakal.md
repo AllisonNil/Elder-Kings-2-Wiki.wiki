@@ -1,5 +1,5 @@
 ## Description
-The Old Yokudans traditionally worshipped Satakal the Worldskin, the First Serpent who ate itself and shed its skin continually. In contrast to the Ruptga-centered religion of Hammerfell, the Yokudans still hold Sakatal as chief of their pantheon due to its cyclical nature as The Snake Who Came Before.
+The Alik’r nomads of inner Hammerfell have rejected the polytheist pantheon of their kin in favour of Satakal uniquely, as an all-compassing entity of creation and entropy. To outsiders their beliefs and practices seem strange and devilish, obscured behind a veil of mysticism and serpent imagery.\n\nTo them, the great truth is that where the Gods go mortal life cannot, and it must invariably end as the cycle requires. Appeasement of the World-Serpent is paramount in delaying this inevitable doom.
 
 ## Tenets
 <table>
