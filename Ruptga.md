@@ -25,7 +25,7 @@ Over thousands of years in Tamriel, these Redguards have come to accept certain 
   <tr>
     <th rowspan="2">War Worship</td>
     <td>
-      &bull; Cildren are more likely to receive and do well in a Martial education
+      &bull; Children are more likely to receive and do well in a Martial education
       <br>&bull; Monthly Martial Lifestyle Experience: +20%
     </td>
   </tr>
