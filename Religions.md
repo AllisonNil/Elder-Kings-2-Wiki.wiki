@@ -35,6 +35,7 @@
 * [Herd-Mother](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Herd–Mother)
 * [Ruptga](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ruptga)
 * [Satakal](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Satakal)
+* [Yoku Spirits](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Yoku-Spirits)
 
 ## Aurbic
 
