@@ -31,7 +31,7 @@
 * [Trinimac Cult](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Trinimac-Cult)
 * [Vosh Rakh](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Vosh-Rakh)
 
-### Yoku Traditions
+### Spirits of Yokuda
 * [Herd-Mother](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Herd–Mother)
 * [Ruptga](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ruptga)
 * [Satakal](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Satakal)
