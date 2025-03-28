@@ -85,13 +85,70 @@ The Living Law is a spiritual codex drawn up between the Hist trees and the anci
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Patient
-<br>&bull; Content
-<br>&bull; Just
-<br>&bull; Fickle
-### Sins
-&bull; Arrogant
-<br>&bull; Arbitrary
-<br>&bull; Stubborn
-<br>&bull; Vengeful
+|Virtues|Sins|
+|----|----|
+|Patient|Impatient|
+|Just|Arbitrary|
+|Fickle|Stubborn|
+||Vengeful|
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/00f05e55-6b93-45ab-a10e-c090e8ac80b9)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Limolith</td>
+    <td>
+      &bull; All Litigants:
+      <br>County Conversion Resistance: +50%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Blackrose</td>
+    <td>
+      &bull; All Litigants:
+      <br>Direct Vassal Opinion: +5
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Murkwood</td>
+    <td>
+      &bull; All Litigants:
+      <br> County Conversion speed in Black Marsh: +20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Eldenroot</td>
+    <td>
+      &bull; All Litigants:
+      <br> Direct Vassal Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Tseol's Heart</td>
+    <td>
+      &bull; All Litigants:
+      <br>Intrigue: +1
+    </td>
+  </tr>
