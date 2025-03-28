@@ -49,6 +49,7 @@ Much like their lineage, the faith of the Reachfolk is a syncretic mixture deriv
 </table>
 
 ## Patrons
+
 <table>
   <tr>
     <th>Patron</th>
@@ -143,7 +144,7 @@ Much like their lineage, the faith of the Reachfolk is a syncretic mixture deriv
     <td><i>"Deadric Prince of Ancient Darkness, Namira rules over the Scuttling voind in Oblicion. She is typically depicted as a woman in heavy robe. she has a strong association with beggars, granting the Gift of Pity to the Beggar Prince according to the book by the same name."</i></td>
   </tr>
   <tr>
-    <th rowspan="2">Nocturnal/td>
+    <th rowspan="2">Nocturnal</td>
     <td>
       &bull; Intrigue: +2
       <br>&bull; Piety: +0.1/month
@@ -165,7 +166,8 @@ Much like their lineage, the faith of the Reachfolk is a syncretic mixture deriv
   </tr>
 </table>
 
-##Special Doctrines
+## Special Doctrines
+
 <table>
   <tr>
     <th>Name</th>
@@ -182,18 +184,15 @@ Much like their lineage, the faith of the Reachfolk is a syncretic mixture deriv
     <td><i>"The Reach is home to many beliefs, all of which make a greater whole. Their disparate tribes may serve different gods, but ultimately they are all people of the Reach"</i></td>
   </tr>
 </table>
+
 ## Virtues & Sins
-### Virtues
-&bull; Wrathful
-<br>&bull; Brave
-<br>&bull; Vengeful
+|Virtues|Sins|
+|----|----|
+|Wrathful|Deceitful|
+|Brave|Craven|
+|Vengeful|Forgiving|
 
-### Sins
-&bull; Deceitful
-<br>&bull; Craven
-<br>&bull; Forgiving
-
-## Holy Sit
+## Holy Sites
 ![Bez tytułu](https://github.com/user-attachments/assets/4fe60cbf-2bb6-467a-a77d-698d09bff500)
 
 
