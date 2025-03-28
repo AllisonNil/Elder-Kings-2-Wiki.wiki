@@ -48,14 +48,74 @@ The Imga who created this faith revere Anui-El as the flow of time itself, attri
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Diligent
-<br>&bull; Arrogant
-<br>&bull; Just
-<br>&bull; Zealous
-<br>&bull; Diplomacy Education 3-5
-### Sins
-&bull; Lazy
-<br>&bull; Deceitful
-<br>&bull; Arbitary
-<br>&bull; Cynical
+
+|Virtues|Sins|
+|---|---|
+|Diligent|Lazy|
+|Arrogant|Deceitful|
+|Just|Arbitary|
+|Zealous|Cynical|
+|Charismatic Negotiatior +||
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/ae84507a-0371-4020-a502-d146ea7ee67d)
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Crystal-like-Law</td>
+    <td>
+      &bull; All Anui-El Followers:
+      <br>County Conversion Speed in Summerset Isles: +20%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Ada-Mantia</td>
+    <td>
+      &bull; All Anui-El Followers:
+      <br> County Conversion Speed in Summerset isles: +20%
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Alinor</td>
+    <td>
+      &bull; All Anui-El Followers:
+      <br> Same Faith Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Shrouded Vale</td>
+    <td>
+      &bull; All Anui-El Followers:
+      <br> Temple Holding Construction Time: -20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Lynpan March</td>
+    <td>
+      &bull; All Anui-El Followers:
+      <br> Clergy Opinion: +10
+    </td>
+  </tr>
+<tr>
+</table>
+ 
