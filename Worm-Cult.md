@@ -44,15 +44,73 @@ The Order of the Black Worm - commonly known as the Worm Cult or Fellowship of A
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Diligent
-<br>&bull; Patient
-<br>&bull; Ambitious
-<br>&bull; Callous
-<br>&bull; Necromancer
-<br>&bull; Lich
-### Sins
-&bull; Lazy
-<br>&bull; Impatient
-<br>&bull; Content
-<br>&bull; Compassionate
+|Virtues|Sins|
+|-----|-----|
+|Diligent|Lazy|
+|Patient|Impatient|
+|Ambitious|Compassionate|
+|Necromancer||
+|Lich||
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/ce67a169-a978-446b-8ce5-4466d3587301)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Thunder Falls</td>
+    <td>
+      &bull; All Worm Cultists:
+      <br> Same Faith Opinion: +5
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Cheydinhal</td>
+    <td>
+      &bull; All Worm Cultists:
+      <br>Prestige: +0.5/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Sancre Tor</td>
+    <td>
+      &bull; All Worm Cultists:
+      <br>Martial: +1
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Firsthold</td>
+    <td>
+      &bull; All Worm Cultists:
+      <br> Piety per Powerful Vassal on the Council: +0.2/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">White-Gold</td>
+    <td>
+      &bull; All Worm Cultists:
+      <br>County Conversion Speed in Cyrodiil: +20%
+    </td>
+  </tr>
+<tr>
+</table>
+ 
