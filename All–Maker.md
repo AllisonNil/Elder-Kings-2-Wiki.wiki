@@ -48,13 +48,54 @@ The All-Maker, God of the Skaal, is a mysterious deity revered as the wellspring
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Diligent
-<br>&bull; Calm
-<br>&bull; Honest
-### Sins
-&bull; Greedy
-<br>&bull; Lazy
-<br>&bull; Wrathful
-<br>&bull; Deceitful
+|Virtues|Sins|
+|---|---|
+|Generous|Greedy|
+|Diligent|Lazy|
+|Calm|Wrathful|
+|Honest|Deceitful|
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/f4d6d8d2-e485-4986-ba90-05c98b78ec2c)
+
+
+Put Picture
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Skaalara</td>
+    <td>
+      &bull; All All-Maker Followers:
+      <br>Monthly piety: +20%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Water Stone</td>
+    <td>
+      &bull; All All-Maker Followers:
+      <br>Monthly piety: +20%
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Wind Stone</td>
+    <td>
+      &bull; All All-Maker Followers:
+      <br>Monthly piety: +20%
+    </td>
+  </tr>
+ 
+  </tr>
+ 
+</table>
+ 
