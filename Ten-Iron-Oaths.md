@@ -49,16 +49,65 @@ Once upon a time the Iron Orcs, or ‘Osh Ornim’ in their own language, were a
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Brave
-<br>&bull; Zealous
-<br>&bull; Paranoid
-<br>&bull; Callous
-<br>&bull; Positive Physical Traits 1-3
-<br>&bull; Strong
-### Sins
-&bull; Cynical
-<br>&bull; Compassionate
-<br>&bull; Forgiving
-<br>&bull; Negative Physical Traits 1-3
-<br>&bull; Weak
+|Virtues|Sins|
+|----|----|
+|Brave|Cynical|
+|Zealous|Compassionate|
+|Paranoid|Forgiving|
+|Callous|Delicate +|
+|Hale +|Weak|
+|Strong||
+
+## Holy Sites
+
+Put Picture
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Scar/td>
+    <td>
+      &bull; All Osh Ornim:
+      <br>Monthly Prestige: +20%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">The Spellscar</td>
+    <td>
+      &bull; All Osh Ornim:
+      <br>Different Culture Opinion: +5
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Crystal-like-Law</td>
+    <td>
+      &bull; All Osh Ornim:
+      <br>County Conversion Speed in Summerset Isles: 20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Ontus</td>
+    <td>
+      &bull; All Osh Ornim:
+      <br> Temple Golding Construction Cost: -10%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+</table>
