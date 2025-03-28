@@ -100,6 +100,7 @@ Followed most prominently by the Dreadhorn Clan, the Minotaur Cult worships Hirc
     <td><i>"The Reach is home to many beliefs, all of which make a greater whole. Their disparate tribes may serve different gods, but ultimately they are all people of the Reach"</i></td>
   </tr>
 </table>
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/076c49c1-645d-42b9-a969-836c968d4c60)
 
