@@ -64,6 +64,7 @@ The Druadach Mountains are the home of every Reachfolk, But some see in Druadach
 
 ## Virtues & Sins
 |Virtues|Sins|
+|----|----|
 |Wrathful|Deceitful|
 |Brave|Craven|
 |Vengeful|Forgiving|
