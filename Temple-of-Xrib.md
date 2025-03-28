@@ -50,12 +50,72 @@ The Temple of Xrib is a gruesome mystery cult found among the Betrayed focused o
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Patient
-<br>&bull; Brave
-<br>&bull; Vengeful
-<br>&bull; Giant
-### Sins
-&bull; Impatient
-<br>&bull; Craven
-<br>&bull; Forgiving
+|Virtues|Sins|
+|---|---|
+|Patient|Impatient|
+|Brave|Craven|
+|Vengeful|Forgiving|
+|Giant||
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/684b71e0-fb44-4910-87c5-dbf2108c4e2f)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Temple of Xrib</td>
+    <td>
+      &bull; All Listeners:
+      <br>Popular Opinion: +10
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Southern Blackreach</td>
+    <td>
+      &bull; All Listeners:
+      <br>Monthly Piety: +20%
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Northern Blackreach</td>
+    <td>
+      &bull; All Listeners:
+      <br>Monthly Piety: +20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Eastern Blackreach</td>
+    <td>
+      &bull; All Listeners:
+      <br> Monthly Piety: +20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Central Blackreach</td>
+    <td>
+      &bull; All Listeners:
+      <br>Monthly Piety: +20%
+    </td>
+  </tr>
+<tr>
+</table>
+ 
