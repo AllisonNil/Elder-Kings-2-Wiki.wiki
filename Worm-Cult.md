@@ -49,6 +49,8 @@ The Order of the Black Worm - commonly known as the Worm Cult or Fellowship of A
 |Diligent|Lazy|
 |Patient|Impatient|
 |Ambitious|Compassionate|
+|Callous|Content|
+|Disloyal|Loyal|
 |Necromancer||
 |Lich||
 ## Holy Sites
