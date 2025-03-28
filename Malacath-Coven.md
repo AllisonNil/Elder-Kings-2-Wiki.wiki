@@ -96,19 +96,33 @@ Some Reachfolk clans, most prominetly the Winterborn clan, dedicate themselves t
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Wrathfull
-<br>&bull; Brave
-<br>&bull; Vengeful
-<br>&bull; Champion of Malacath
-<br>&bull; Hale
-<br>&bull; Strong
-### Sins
-&bull; Deceitful
-<br>&bull; Craven
-<br>&bull; Forgiving
-<br>&bull; Delicate
-<br>&bull; Weak
+|Virtues|Sins|
+|----|----|
+|Wrathful|Deceitful|
+|Brave|Craven|
+|Vengeful|Forgiving|
+|Hale +|Delicate +|
+|Strong|Weak|
+|Champion of Malacath||
+
+## Special Doctrines
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Spirit of the Reach</td>
+    <td>
+      &bull; Reduces Faith Hostility with Faiths sharing this Doctrine by -25
+      <br>&bull; Is kept when creating new Faith
+    </td>
+  </tr>
+  <tr>
+    <td><i>"The Reach is home to many beliefs, all of which make a greater whole. Their disparate tribes may serve different gods, but ultimately they are all people of the Reach"</i></td>
+  </tr>
+</table>
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/0348f961-9a93-4f2e-aaa0-8e3c6fdbe240)
 
