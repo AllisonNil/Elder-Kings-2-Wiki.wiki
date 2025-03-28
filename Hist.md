@@ -44,6 +44,11 @@ The Hist are an ancient race of sentient trees native to Black Marsh, who create
 </table>
 
 ## Virtues & Sins
+|Virtues|Sins|
+|----|----|
+|Patient|Arrogant|
+|Fickle|Stubborn|
+
 ### Virtues
 &bull; Patient
 <br>&bull; Humble
@@ -55,3 +60,63 @@ The Hist are an ancient race of sentient trees native to Black Marsh, who create
 &bull; Arrogant
 <br>&bull; Stubborn
 <br>&bull; Vengeful
+
+## Holy Sites
+
+Put Picture
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Name1</td>
+    <td>
+      &bull; All "Worshipers
+      <br>Effect
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Name2</td>
+    <td>
+      &bull; All "Worshipers:
+      <br>Effect
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Name3</td>
+    <td>
+      &bull; All "Worshipers
+      <br>Effect
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Name4</td>
+    <td>
+      &bull; All "Worshipers:
+      <br> Effect
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Name5*May be optional</td>
+    <td>
+      &bull; All "worshipers"
+      <br>Effect
+    </td>
+  </tr>
