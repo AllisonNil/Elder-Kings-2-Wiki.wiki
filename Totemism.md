@@ -159,11 +159,73 @@ The first Atmoran settlers in Skyrim worshipped totems, sacred symbolic represen
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Diligent
-<br>&bull; Honest
-### Sins
-&bull; Greedy
-<br>&bull; Lazy
-<br>&bull; Deceitful
+|Virtues|Sins|
+|---|---|
+|Generous|Greedy|
+|Diligent|Lazy|
+|Honest|Deceitful|
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/20b1c97b-e7de-4b74-a89e-c9fdc5952f3c)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">High Hrothgar</td>
+    <td>
+      &bull; All Totemists
+      <br>County Conversion Speed in Skyrim: +20%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Bromjunnar</td>
+    <td>
+      &bull; All Totemists:
+      <br>Prowess: +2
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Mistwatch</td>
+    <td>
+      &bull; All Totemists:
+      <br>Piety: +0.5/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Storm-Hawk</td>
+    <td>
+      &bull; All Totemists:
+      <br> Same Faith Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Eldergleam</td>
+    <td>
+      &bull; All Totemists:
+      <br>County Conversion Resistance: +50%
+    </td>
+  </tr>
+<tr>
+</table>
+ 
+ 
