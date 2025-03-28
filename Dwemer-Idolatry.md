@@ -106,16 +106,30 @@ Description of the religion found in game
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Wrathfuk
-<br>&bull; Brave
-<br>&bull; Vengeful
-<br>&bull; Astute Intellectual (or Greater)
-<br>&bull; Scholar
-### Sins
-&bull; Deceitful
-<br>&bull; Craven
-<br>&bull; Forgiving
+|Virtues|Sins|
+|Wrathful|Deceitful|
+|Brave|Craven|
+|Vengeful|Forgiving|
+|Astute Intellectual +||
+|Scholar||
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Spirit of the Reach</td>
+    <td>
+      &bull; Reduces Faith Hostility with Faiths sharing this Doctrine by -25
+      <br>&bull; Is kept when creating new Faith
+    </td>
+  </tr>
+  <tr>
+    <td><i>"The Reach is home to many beliefs, all of which make a greater whole. Their disparate tribes may serve different gods, but ultimately they are all people of the Reach"</i></td>
+  </tr>
+</table>
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/1e3675e8-7466-424e-956c-e00bad9ae990)
 
