@@ -51,13 +51,73 @@ An old coven of witches, dedicated to the Jephre, the Forest God of the Bretons.
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Diligent
-<br>&bull; Calm
-<br>&bull; Honest
-### Sins
-&bull; Greedy
-<br>&bull; Wrathful
-<br>&bull; Deceitful
-<br>&bull; Sadistic
+|Virtues|Sins|
+|---|---|
+|Generous|Greedy|
+|Diligent|Wrathful|
+|Calm|Deceitful|
+|Honest|Sadistic|
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/77696da0-ab39-4b4b-8001-8e54f5f88845)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Beldama</td>
+    <td>
+      &bull; All Beldama Faithful:
+      <br>Different Faith Opinion: +5
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Eldergleam</td>
+    <td>
+      &bull; All Beldama Faithful:
+      <br>County Conversion Speed: +50%
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Viridian Woods</td>
+    <td>
+      &bull; All Beldama Faithful:
+      <br>Different Culture Opinion: 5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Gildergreen</td>
+    <td>
+      &bull; All Beldama Faithful:
+      <br> Popular Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Guardian's Vale</td>
+    <td>
+      &bull; All Beldama Faithful:
+      <br>Popular Opinion: +10
+    </td>
+  </tr>
+<tr>
+</table>
+ 
