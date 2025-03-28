@@ -69,20 +69,32 @@ While the so-called Old Gods of the Reach are many, some clans dedicae themselve
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Diligent
-<br>&bull; Brave
-<br>&bull; Wrathfull
-<br>&bull; Hunter
-<br>&bull; Champion of Hircine
-<br>&bull; Lycanthrope
-### Sins
-&bull; Lazy
-<br>&bull; Craven
-<br>&bull; Deceitful
-## Holy Sites
-![Holy Site Code of Malacath](https://github.com/user-attachments/assets/632e9c51-56e4-4db8-84be-f7eed056cb59)
+|Virtues|Sins|
+|----|----|
+|Digilent|Deceitful|
+|Brave|Craven|
+|Wrathful|Lazy|
+|Hunter||
+|Champion of Hircine||
+|Lycanthrope||
 
+## Special Doctrines
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Spirit of the Reach</td>
+    <td>
+      &bull; Reduces Faith Hostility with Faiths sharing this Doctrine by -25
+      <br>&bull; Is kept when creating new Faith
+    </td>
+  </tr>
+  <tr>
+    <td><i>"The Reach is home to many beliefs, all of which make a greater whole. Their disparate tribes may serve different gods, but ultimately they are all people of the Reach"</i></td>
+  </tr>
+</table>
 
 <table>
   <tr>
