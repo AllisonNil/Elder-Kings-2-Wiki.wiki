@@ -48,54 +48,35 @@ The Hist are an ancient race of sentient trees native to Black Marsh, who create
 |----|----|
 |Patient|Arrogant|
 |Fickle|Stubborn|
-
-### Virtues
-&bull; Patient
-<br>&bull; Humble
-<br>&bull; Fickle
-<br>&bull; Forgiving
-<br>&bull; Pregnant
-<br>&bull; Laid Egg
-### Sins
-&bull; Arrogant
-<br>&bull; Stubborn
-<br>&bull; Vengeful
+|Forgiving|Vengeful|
+|Pregnant||
+|Laid Egg||
 
 ## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/9a83f50d-3e10-4b3f-9e12-8fe019f89b98)
 
-Put Picture
+
 <table>
   <tr>
     <th>Name</th>
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name1</td>
+    <th rowspan="2">Murkwood</td>
     <td>
-      &bull; All "Worshipers
-      <br>Effect
+      &bull; All Hist Followers:
+      <br> County Conversion Speed in Black Marsh: +20%
     </td>
   </tr>
   <tr>
   </tr>
   </tr>
   <tr>
-  <th rowspan="2">Name2</td>
+  <th rowspan="2">Hissmir</td>
     <td>
-      &bull; All "Worshipers:
-      <br>Effect
+      &bull; All Hist Followers:
+      <br>Different Culture Opinion: +10
     </td>
-    </td>
-  </tr>
-  <tr>
-<tr>
-<tr>
-  </tr>
-  <tr>
-    <th rowspan="2">Name3</td>
-    <td>
-      &bull; All "Worshipers
-      <br>Effect
     </td>
   </tr>
   <tr>
@@ -103,10 +84,10 @@ Put Picture
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Name4</td>
+    <th rowspan="2">Hatching Pools</td>
     <td>
-      &bull; All "Worshipers:
-      <br> Effect
+      &bull; All Hist Followers:
+      <br>Popular Opinion: +10
     </td>
   </tr>
   <tr>
@@ -114,9 +95,20 @@ Put Picture
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Name5*May be optional</td>
+    <th rowspan="2">Root-Whisper</td>
     <td>
-      &bull; All "worshipers"
-      <br>Effect
+      &bull; All Hist Followers:
+      <br> Piety: +0.5/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Thorn</td>
+    <td>
+      &bull; All Hist Followers:
+      <br>Prestige per Knight: +0.1/month
     </td>
   </tr>
