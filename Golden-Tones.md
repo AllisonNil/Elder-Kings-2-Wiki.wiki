@@ -39,14 +39,75 @@ The ancient Dwemer saw all things in the universe, including themselves, as made
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Diligent
-<br>&bull; Patient
-<br>&bull; Arrogant
-<br>&bull; Cynical
-<br>&bull; Learning Education 3-4
-### Sins
-&bull; Lazy
-<br>&bull; Impatient
-<br>&bull; Humble
-<br>&bull; Zealous
+|Virtues|Sins|
+|---|---|
+|Diligent|Lazy|
+|Patient|Impatient|
+|Arrogant|Humble|
+|Cynical|Zealous|
+|Astute Intelectual+||
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/ae40678d-f84c-46de-9b68-e218a63eb215)
+
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Red Mountain</td>
+    <td>
+      &bull; All Tones:
+      <br>County Conversion Speed in Morrowind: +20%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Bthalft</td>
+    <td>
+      &bull; All Tones:
+      <br>Martial: +1
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Bthungthumz</td>
+    <td>
+      &bull; All Tones:
+      <br>Same Culture Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Volenfell</td>
+    <td>
+      &bull; All Tones:
+      <br> Prestige per Knight: +0.1/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Arkngthamz</td>
+    <td>
+      &bull; All Tones:
+      <br>Prestige per Powerful Vassal on the Council: +0.2/month
+    </td>
+  </tr>
+<tr>
+</table>
+ 
