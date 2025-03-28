@@ -41,14 +41,74 @@ Long ago in the Merethic Era, a powerful cabal of necromancers discovered a way 
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Arrogant
-<br>&bull; Ambitious
-<br>&bull; Callous
-<br>&bull; Learning Education 3-4
-<br>&bull; Necromancer
-<br>&bull; Lich
-### Sins
-&bull; Content
-<br>&bull; Compassionate
-<br>&bull; Forgiving
+|Virtues|Sins|
+|----|----|
+|Arrogant|Content|
+|Ambitious|Compassionate|
+|Callous|Forgiving|
+|Astute Intellectual+||
+|Necromancer||
+|Lich||
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/8281fd4c-b044-4dde-bb84-83dd65942874)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Volkihar</td>
+    <td>
+      &bull; All Ideal Servants:
+      <br>Diplomacy: +1
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Cheydinhal</td>
+    <td>
+      &bull; All Ideal Servants:
+      <br> Prestige: +0.5/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Great Graveyard</td>
+    <td>
+      &bull; All Ideal Servants:
+      <br> Prestige per Knight: +0.1/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Necrom</td>
+    <td>
+      &bull; All Ideal Servants:
+      <br> House Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Deep Graves</td>
+    <td>
+      &bull; All  Ideal Servants:
+      <br> Natural Dread:+5
+    </td>
+  </tr>
+<tr>
+</table>
+ 
