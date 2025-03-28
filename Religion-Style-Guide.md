@@ -68,12 +68,14 @@ Description of the religion found in game
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Virtue 1
-<br>&bull; All Other Virtues
-### Sins
-&bull; Sin 1
-<br>&bull; All Other Sins
+|Virture|Sin|
+|---|----|
+|Virtue1|Sin1|
+|Virtue2|Sin2|
+|Virtue3|Sin3|
+|Virtue4|Sin4|
+|Virtue5|Sin5|
+
 ## Holy Sites
 
 Put Picture
