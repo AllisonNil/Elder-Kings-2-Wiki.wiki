@@ -43,13 +43,71 @@ Some Hist trees believe that everything that ensures their own survival and that
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Deceitful
-<br>&bull; Callous
-<br>&bull; Forgiving
-<br>&bull; Necromancer
-<br>&bull; Lich
-### Sins
-&bull; Gluttonous
-<br>&bull; Honest
+|Virtues|Sins|
+|----|----|
+|Temperate|Gluttonous|
+|Deceitful|Honest|
+|Callous|Forgiving|
+|Lich||
+|Ghost Bound+||
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/5082ed13-9484-4cc6-97c8-dd303676abaa)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Murkwood</td>
+    <td>
+      &bull; All Veeskhleel:
+      <br>County Conversion Speed: +20%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Bogwraith</td>
+    <td>
+      &bull; All Veeskhleel:
+      <br>Dynasty Opinion: +5
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Hatching Pools</td>
+    <td>
+      &bull; All Veeskhleel:
+      <br> Popular Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Lilmoth</td>
+    <td>
+      &bull; All Veeskhleel:
+      <br> County Conversion Resistance: +50%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Hissmir</td>
+    <td>
+      &bull; All VeeskhleelL
+      <br> Different Culture Opinion: +10%
+    </td>
+  </tr>
