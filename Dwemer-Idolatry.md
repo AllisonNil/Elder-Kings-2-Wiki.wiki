@@ -1,5 +1,5 @@
 ## Description
-Description of the religion found in game
+"An obscure folk belief found in some Reach tribes which settled in or around Dwemer ruins. Contrary to popular scholarship, they believe that the Dwemer were a beneficial precursor people who nurtured and guided the Reachfolk in an ancient era. They value scholarship and wisdom, and believe that one day the Dwemer will return and lead them to a harmonious future."
 
 ## Tenets
 <table>
@@ -106,13 +106,16 @@ Description of the religion found in game
 </table>
 
 ## Virtues & Sins
+
 |Virtues|Sins|
+|----|----|
 |Wrathful|Deceitful|
 |Brave|Craven|
 |Vengeful|Forgiving|
 |Astute Intellectual +||
 |Scholar||
 
+## Special Doctrines
 <table>
   <tr>
     <th>Name</th>
