@@ -51,13 +51,73 @@ Dubbed the True Way of Jephre by its faithful, the Druidic traditions of the Bre
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Diligent
-<br>&bull; Calm
-<br>&bull; Honest
-### Sins
-&bull; Greedy
-<br>&bull; Wrathful
-<br>&bull; Deceitful
-<br>&bull; Sadistic
+|Virtues|Sins|
+|---|---|
+|Generous|Greedy|
+|Diligent|Wrathful|
+|Calm|Deceitful|
+|Honest|Sadistic|
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/8188ed05-8f0d-4458-a902-39481f96f7ab)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Galen</td>
+    <td>
+      &bull; All Druidists:
+      <br> Direct Vassal Opinion: +5
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Mount Firesong</td>
+    <td>
+      &bull; All Druidists:
+      <br>Different Faith Opinion: +5
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Eldergleam</td>
+    <td>
+      &bull; All Druidists:
+      <br>County Conversion Resitance: +50%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Viridian Woods</td>
+    <td>
+      &bull; All Druidists:
+      <br> Different Culture Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Jackdaw Cove</td>
+    <td>
+      &bull; All Druidists:
+      <br>Clergy Opinion: +10
+    </td>
+  </tr>
+<tr>
+</table>
+ 
