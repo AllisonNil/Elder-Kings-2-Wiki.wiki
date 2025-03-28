@@ -75,15 +75,31 @@ Followed most prominently by the Dreadhorn Clan, the Minotaur Cult worships Hirc
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Wrathful
-<br>&bull; Brave
-<br>&bull; Vengeful
-<br>&bull; Champion of Hircine
-### Sins
-&bull; Deceitful
-<br>&bull; Craven
-<br>&bull; Forgiving
+|Virtues|Sins|
+|----|----|
+|Wrathful|Deceitful|
+|Brave|Craven|
+|Vengeful|Forgiving|
+|Champion of Hircine||
+
+
+## Special Doctrines
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Spirit of the Reach</td>
+    <td>
+      &bull; Reduces Faith Hostility with Faiths sharing this Doctrine by -25
+      <br>&bull; Is kept when creating new Faith
+    </td>
+  </tr>
+  <tr>
+    <td><i>"The Reach is home to many beliefs, all of which make a greater whole. Their disparate tribes may serve different gods, but ultimately they are all people of the Reach"</i></td>
+  </tr>
+</table>
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/076c49c1-645d-42b9-a969-836c968d4c60)
 
