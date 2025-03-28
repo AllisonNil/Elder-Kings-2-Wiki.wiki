@@ -173,13 +173,73 @@ A traditional folk faith of the Iliac Bay, with origins in the druidism of the a
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Generous
-<br>&bull; Diligent
-<br>&bull; Honest
-### Sins
-&bull; Gluttonous
-<br>&bull; Greedy
-<br>&bull; Deceitful
-<br>&bull; Sadistic
+|Virtues|Sins|
+|---|---|
+|Temperate|Gluttonous|
+|Generous|Greedy|
+|Diligent|Deceitful|
+|Honest|Sadistic|
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/4b3a7281-d95f-48a2-8132-662777cc3ef2)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Menevia</td>
+    <td>
+      &bull; All Memorites:
+      <br>Popular Opinion: +10
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Ebonarm's Rose</td>
+    <td>
+      &bull; All Memorites:
+      <br>Prestige per Knight: +0.1/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Sai's Ritual</td>
+    <td>
+      &bull; All Memorites:
+      <br>Courtier and Guest Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Aldcroft</td>
+    <td>
+      &bull; All Memorites:
+      <br> Different Faith Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Mournoth</td>
+    <td>
+      &bull; All Memorites:
+      <br>Learning: +1
+    </td>
+  </tr>
+<tr>
+</table>
+ 
