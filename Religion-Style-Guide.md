@@ -77,7 +77,6 @@ Description of the religion found in game
 |Virtue5|Sin5|
 
 ## Holy Sites
-![Bez tytułu](https://github.com/user-attachments/assets/4468756d-28df-4ccb-87a9-a61b734c91b6)
 
 Put Picture
 <table>
@@ -86,32 +85,21 @@ Put Picture
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Bromjunaar</td>
+    <th rowspan="2">Name1</td>
     <td>
-      &bull; All Dragon Cultists:
-      <br>Prowess: +2
+      &bull; All "Worshipers
+      <br>Effect
     </td>
   </tr>
   <tr>
   </tr>
   </tr>
   <tr>
-  <th rowspan="2">Forelhost</td>
+  <th rowspan="2">Name2</td>
     <td>
-      &bull; All Dragon Cultists:
-      <br> Temple Holding Construction Time: -20%
+      &bull; All "Worshipers:
+      <br>Effect
     </td>
-    </td>
-  </tr>
-  <tr>
-<tr>
-<tr>
-  </tr>
-  <tr>
-    <th rowspan="2">Skuldafn</td>
-    <td>
-      &bull; All Dragon Cultists:
-      <br>Clergy Opinion: +10
     </td>
   </tr>
   <tr>
@@ -119,10 +107,10 @@ Put Picture
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Vahlok's Tomb</td>
+    <th rowspan="2">Name3</td>
     <td>
-      &bull; All Dragon Cultists:
-      <br> Piety per Powerful Vassal on the Council: +0.2/month
+      &bull; All "Worshipers
+      <br>Effect
     </td>
   </tr>
   <tr>
@@ -130,12 +118,24 @@ Put Picture
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Exile's Barrow</td>
+    <th rowspan="2">Name4</td>
     <td>
-      &bull; All Dragon Cultists:
-      <br>Prestige per Knight: +0.1/month
+      &bull; All "Worshipers:
+      <br> Effect
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Name5*May be optional</td>
+    <td>
+      &bull; All "worshipers"
+      <br>Effect
     </td>
   </tr>
 <tr>
 </table>
+ 
  
