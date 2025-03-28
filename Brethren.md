@@ -42,12 +42,64 @@ The Brethren are a bizarre cult originating in the Cyrodilic town of Hackdirt, w
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Patient
-<br>&bull; Humble
-<br>&bull; Zealous
-<br>&bull; Possessed
-### Sins
-&bull; Greedy
-<br>&bull; Arrogant
-<br>&bull; Cynical
+|Virtues|Sins
+|---|---|
+|Patient|Greedy|
+|Humble|Arrogant|
+|Zealous|Cynical|
+|Possessed||
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/e933af1e-6bc9-4a51-b685-0e6c71e3de04)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Chapel of the Brethern</td>
+    <td>
+      &bull; All Brethern:
+      <br>Popular Opinion: +10
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Chorrol</td>
+    <td>
+      &bull; All Brethern:
+      <br>Prestige: +0.5/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Deepscorn Hollow</td>
+    <td>
+      &bull; All Brethern:
+      <br>Same Faith Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Dagon</td>
+    <td>
+      &bull; All Brethern:
+      <br> Piety per Knight: +0.1/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+
+</table>
+ 
