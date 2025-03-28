@@ -43,11 +43,73 @@ The Ghost Snake is a spirit worshipped by the Mabrigash tribe of Ashlanders, whi
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Impatient
-<br>&bull; Callous
-<br>&bull; Sadistic
-### Sins
-&bull; Honest
-<br>&bull; Compassionate
-<br>&bull; Forgiving
+|Virtues|Sins|
+|----|----|
+|Impatient|Honest|
+|Callous|Compassionate|
+|Sadistic|Forgiving|
+
+## Holy Sites
+
+![Bez tytułu](https://github.com/user-attachments/assets/6fa8ba20-d36d-4b3d-8763-0571151dbf87)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Red Mountain</td>
+    <td>
+      &bull; All Walkers of the Coiled Path:
+      <br> County Conversion Speed in Morrowind: +20%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Ghost Snake</td>
+    <td>
+      &bull; All Walkers of the Coiled Path:
+      <br> Same Faith Opinion: +5
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Helstorm</td>
+    <td>
+      &bull; All Walkers of the Coiled Path:
+      <br> Powerful Vassal Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Teeth of Sithis</td>
+    <td>
+      &bull; All Walkers of the Coiled Path:
+      <br> Monthly Prestige: +20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Narsis</td>
+    <td>
+      &bull; All Walkers of the Coiled Path:
+      <br> Temple Buildings Construction Cost: -20%
+    </td>
+  </tr>
+<tr>
+</table>
+ 
