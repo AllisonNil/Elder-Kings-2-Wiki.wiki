@@ -41,13 +41,73 @@ In ancient times, Argonians feared and revered a version of Sithis called Ixtaxh
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Impatient
-<br>&bull; Deceitful
-<br>&bull; Paranoid
-<br>&bull; Callous
-<br>&bull; Sadistic
-### Sins
-&bull; Honest
-<br>&bull; Compassionate
-<br>&bull; Forgiving
+|Virtues|Sins|
+|----|----|
+|Impatient|Honest|
+|Deceitful|Compasionate|
+|Paranoid|Forgiving|
+|Callous||
+|Sadistic||
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/0ded5ece-7fcb-4da4-a2a4-2e93097fc3d1)
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Helstorm</td>
+    <td>
+      &bull; All Xanmeer-Builders:
+      <br>Powerful Vassal Opinion: +5
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Ixtaxh Xanmeer</td>
+    <td>
+      &bull; All Xanmeer-Builders:
+      <br> Different Faith Opinion: +5
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Xi-Tsei Xanmeer</td>
+    <td>
+      &bull; All  Xanmeer-Builders:
+      <br>Monthly Prestige: +20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Teeth of Sithis</td>
+    <td>
+      &bull; All Xanmeer-Builders:
+      <br> Monthly Prestige: +20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Mazzatun</td>
+    <td>
+      &bull; All  Xanmeer-Builders:
+      <br>House Opinion: +10
+    </td>
+  </tr>
+<tr>
+</table>
+ 
