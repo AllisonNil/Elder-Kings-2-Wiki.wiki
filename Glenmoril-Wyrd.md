@@ -67,13 +67,74 @@ The nature-witches of the Glenmoril Wyrd are dedicated to Hircine. Their powerfu
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Diligent
-<br>&bull; Honest
-<br>&bull; Witch
-<br>&bull; Champion of Hircine
-### Sins
-&bull; Greedy
-<br>&bull; Deceitful
-<br>&bull; Sadistic
+|Virtues|Sins|
+|---|---|
+|Generous|Greedy|
+|Diligent|Deceitful|
+|Honest|Sadistic|
+|Witch||
+|Champion of Hircine||
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/746521b4-f7ca-4e9c-b158-705098f20e18)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Eldergleam</td>
+    <td>
+      &bull; All Glenmoril Faithful:
+      <br> County Conversion Resistance: +50%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Viridian Woods</td>
+    <td>
+      &bull; All Glenmoril Faithful:
+      <br> Different Culture Opinion: +5
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Gloomy Cave</td>
+    <td>
+      &bull; All Glenmoril Faithful:
+      <br> Prestige: +0.5/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Jackdaw Cove</td>
+    <td>
+      &bull; All Glenmoril Faithful:
+      <br> Clergy Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Fallen Grotto</td>
+    <td>
+      &bull; All Glenmoril Faithful:
+      <br>Prowess: +2
+    </td>
+  </tr>
+<tr>
+</table>
+ 
