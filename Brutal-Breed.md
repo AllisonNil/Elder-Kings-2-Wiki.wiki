@@ -4,7 +4,7 @@ A violent and fanatical cult born in the ash of the first Orsinium after it fell
 ## Tenets
 <table>
   <tr>
-    <th>Tenet</th>ddd
+    <th>Tenet</th>
     <th>Effects</th>
   </tr>
   <tr>
