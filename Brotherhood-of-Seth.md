@@ -43,13 +43,74 @@ The Brotherhood of Seth, or Temple of Sethiete, is a secretive religious order o
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Impatient
-<br>&bull; Deceitful
-<br>&bull; Callous
-<br>&bull; Sadistic
-<br>&bull; Learning Education 3-4
-### Sins
-&bull; Honest
-<br>&bull; Compassionate
-<br>&bull; Forgiving
+|Virtues|Sins|
+|----|----|
+|Impatient|Honest|
+|Deceitful|Compassionate|
+|Callous|Forgiving|
+|Sadistic||
+|Astute Intelectual +||
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/5c045b2c-e728-40a5-9ba1-5ce64cea1f2a)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Gideon</td>
+    <td>
+      &bull; All Sethietes:
+      <br> Different Faith Opinion: +5
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Camlorn</td>
+    <td>
+      &bull; All Sethietes
+      <br> Prestige per Powerful Vassal on the Council: +0.2/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Sithian Stones</td>
+    <td>
+      &bull; All Sethietes:
+      <br>Temple Holding Construction Time: -20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Helstrom</td>
+    <td>
+      &bull; All Sethietes:
+      <br> Powerful Vassal Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Lucky Old Lady</td>
+    <td>
+      &bull; All Sethietes:
+      <br>Popular Opinion: +10
+    </td>
+  </tr>
+<tr>
+</table>
+ 
