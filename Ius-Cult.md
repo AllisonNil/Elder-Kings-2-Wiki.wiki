@@ -48,11 +48,72 @@ Ius the Extremly Agitated is a true trickster god; he delights in playing mischi
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Impatient
-<br>&bull; Fickle
-<br>&bull; Vengeful
-### Sins
-&bull; Chaste
-<br>&bull; Greedy
-<br>&bull; Stubborn
+
+|Virtues|Sins|
+|---|---|
+|Impatient|Chaste|
+|Fickle|Greedy|
+|Vengeful|Stubborn|
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/143a93a3-de85-4028-a1dc-18a2e18defad)
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Lynpan March</td>
+    <td>
+      &bull; All Ius Cultists:
+      <br>Clergy Opinion: +10
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Rockpark</td>
+    <td>
+      &bull; All Ius Cultists:
+      <br>Tax: +1.0/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Shrouded Vale</td>
+    <td>
+      &bull; All Ius Cultists:
+      <br> Temple Holding Construction Time: -20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Vulnim Gate</td>
+    <td>
+      &bull; All Ius Cultists:
+      <br> Piety: +0.5/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Predator Mesa</td>
+    <td>
+      &bull; All Ius Cultists:
+      <br>Prestige: +0.5/month
+    </td>
+  </tr>
+<tr>
+</table>
+ 
