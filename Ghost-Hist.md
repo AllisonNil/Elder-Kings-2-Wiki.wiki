@@ -108,6 +108,6 @@ Some Hist trees believe that everything that ensures their own survival and that
     <th rowspan="2">Hissmir</td>
     <td>
       &bull; All VeeskhleelL
-      <br> Different Culture Opinion: +10%
+      <br> Different Culture Opinion: +10
     </td>
   </tr>
