@@ -59,8 +59,9 @@ Once upon a time the Iron Orcs, or ‘Osh Ornim’ in their own language, were a
 |Strong||
 
 ## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/38cbc175-a456-4724-af4b-17ba6724e1ad)
 
-Put Picture
+
 <table>
   <tr>
     <th>Name</th>
