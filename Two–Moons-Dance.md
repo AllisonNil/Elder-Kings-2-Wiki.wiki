@@ -189,7 +189,7 @@
     </td>
   </tr>
   <tr>
-    <td><i>"Khajitt makes little distinction between those spirits who foreigners call "Aedra" and "Deadra". In truth, all spirits are of the same origin, the little of Ahnurr and Fadomai. Owning to this perspective, worship of deities that others would regard with disgust takes on benign and inoffensive characteristic among the Khajiitm, and not even the most zealous devotees of the Divines would describe the Khajiit as "Deadra-Worshippers"/i></td>
+    <td><i>"Khajitt makes little distinction between those spirits who foreigners call "Aedra" and "Deadra". In truth, all spirits are of the same origin, the little of Ahnurr and Fadomai. Owning to this perspective, worship of deities that others would regard with disgust takes on benign and inoffensive characteristic among the Khajiit, and not even the most zealous devotees of the Divines would describe the Khajiit as "Deadra-Worshippers"</i></td>
   </tr>
  
   </tr>
