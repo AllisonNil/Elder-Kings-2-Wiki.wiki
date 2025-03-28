@@ -43,13 +43,72 @@ Dragon worship first appears among the Atmoran settlers of Skyrim in the Late Mi
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Diligent
-<br>&bull; Honest
-<br>&bull; Ambitious
-### Sins
-&bull; Greedy
-<br>&bull; Lazy
-<br>&bull; Deceitful
-<br>&bull; Content
+|Virtues|Sins|
+|---|---|
+|Generous|Greedy|
+|Diligent|Lazy|
+|Honest|Deceitful|
+|Ambitious|Content|
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/4468756d-28df-4ccb-87a9-a61b734c91b6)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Bromjunaar</td>
+    <td>
+      &bull; All Dragon Cultists:
+      <br>Prowess: +2
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Forelhost</td>
+    <td>
+      &bull; All Dragon Cultists:
+      <br> Temple Holding Construction Time: -20%
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Skuldafn</td>
+    <td>
+      &bull; All Dragon Cultists:
+      <br>Clergy Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Vahlok's Tomb</td>
+    <td>
+      &bull; All Dragon Cultists:
+      <br> Piety per Powerful Vassal on the Council: +0.2/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Exile's Barrow</td>
+    <td>
+      &bull; All Dragon Cultists:
+      <br>Prestige per Knight: +0.1/month
+    </td>
+  </tr>
+<tr>
+</table>
