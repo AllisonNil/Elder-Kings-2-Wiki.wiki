@@ -83,14 +83,73 @@ An old and reclusive cult revering the Three Old Gods - the quick and crafty Fox
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Generous
-<br>&bull; Diligent
-<br>&bull; Honest
-### Sins
-&bull; Gluttonous
-<br>&bull; Greedy
-<br>&bull; Lazy
-<br>&bull; Deceitful
-<br>&bull; Reveler 1-3
+|Virtues|Sins|
+|---|---|
+|Temperate|Gluttonous|
+|Generous|Greedy|
+|Diligent|Lazy|
+|Honest|Deceitful|
+||Eager Reveler|
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/05990316-cdcd-4cd4-be8e-7cde904b6b13)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">High Hrothgar</td>
+    <td>
+      &bull; All Ternion Totemists: 
+      <br>County Conversion Speed in Skyrim: +20%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Mistwatch</td>
+    <td>
+      &bull; All Ternion Totemists: 
+      <br>Piety: +0.5/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Wind Stone</td>
+    <td>
+      &bull; All Ternion Totemists: 
+      <br>Monthly Piety: +20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Eldergleam</td>
+    <td>
+      &bull; All Ternion Totemists: 
+      <br> County Conversion Resistance: +50%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Ysgramor's Crypt</td>
+    <td>
+      &bull; All Ternion Totemists: 
+      <br>Prestige per Knight: +0.1/month
+    </td>
+  </tr>
+<tr>
+</table>
