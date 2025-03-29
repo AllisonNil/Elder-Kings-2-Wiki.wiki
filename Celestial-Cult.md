@@ -38,15 +38,67 @@ The Nedic tribes of Hammerfell worshipped the Constellations, which they believe
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Generous
-<br>&bull; Diligent
-<br>&bull; Honest
-<br>&bull; Learning Education 3-4
-<br>&bull; Scholar
-### Sins
-&bull; Gluttonous
-<br>&bull; Greedy
-<br>&bull; Deceitful
-<br>&bull; Sadistic
+|Virtues|Sins|
+|---|---|
+|Temperate|Gluttonous|
+|Generous|Greedy|
+|Diligent| Deceitful|
+|Honest|Sadistic|
+|Learning Education 3-4||
+|Scholar||
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/dc007f31-1e22-420e-9fc0-fcfc209cb96b)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Skyreach</td>
+    <td>
+      &bull; All Stargazers:
+      <br> Same Faith Opinion: +5
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">The Warrior</td>
+    <td>
+      &bull; All Stargazers:
+      <br>Monthly Piety: +20%
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">The Mage</td>
+    <td>
+      &bull; All Stargazers:
+      <br>Monthly Piety: +20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">The Thief</td>
+    <td>
+      &bull; All Stargazers:
+      <br> Monthly Piety: +20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+
+</table>
