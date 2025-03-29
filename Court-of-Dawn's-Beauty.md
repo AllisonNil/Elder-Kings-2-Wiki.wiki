@@ -152,14 +152,73 @@ The Akaviri who remained behind to serve and settle the Empire after their invas
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Diligent
-<br>&bull; Patient
-<br>&bull; Humble
-<br>&bull; Martial Education 3-4
-<br>&bull; Tsaescence 1-4
-### Sins
-&bull; Lazy
-<br>&bull; Impatient
-<br>&bull; Arrogant
-<br>&bull; Stubborn
+|Virtues|Sins|
+|----|----|
+|Diligent|Lazy|
+|Patient|Impatient|
+|Martial Education 3-4|Arrogant|
+|Tsaescence|Stubborn|
+
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/46dc42fa-3f37-4e83-80d9-ae117373f947)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">White-Gold</td>
+    <td>
+      &bull; All Dawn's Courtiers:
+      <br> County Conversion Speed in Cyrodiil: +20%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Rhalta</td>
+    <td>
+      &bull; All Dawn's Courtiers:
+      <br>Different Culture Opinion: +5
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Tonenaka Shrine</td>
+    <td>
+      &bull; All Dawn's Courtiers:
+      <br> Intrigue: +1
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Cloud Ruler Temple</td>
+    <td>
+      &bull; All Dawn's Courtiers:
+      <br> Prestige per Powerful Vassal on the Council: +0.2/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Dragonguard Sanctum</td>
+    <td>
+      &bull; All Dawn's Courtiers:
+      <br>Powerful Vassal Opinion: +10
+    </td>
+  </tr>
+<tr>
+</table>
