@@ -42,14 +42,10 @@ Trinimac is the Aldmer Hero-God of Truth, Honour and Justice; believed to have b
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Diligent
-<br>&bull; Patient
-<br>&bull; Brave
-<br>&bull; Just
-<br>&bull; Martial Education 3-4
-### Sins
-&bull; Lazy
-<br>&bull; Impatient
-<br>&bull; Craven
-<br>&bull; Arbitrary
+|Virtues|Sins|
+|---|---|
+|Diligent|Lazy|
+|Patient|Impatient|
+|Brave|Craven|
+|Just|Arbitrary|
+|Martial Education 3-4||
