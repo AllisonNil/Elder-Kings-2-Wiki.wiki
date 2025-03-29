@@ -49,3 +49,68 @@ Trinimac is the Aldmer Hero-God of Truth, Honour and Justice; believed to have b
 |Brave|Craven|
 |Just|Arbitrary|
 |Martial Education 3-4||
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/a9cec662-fe44-4ee8-a966-dfc81aa3183c)
+
+Put Picture
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Ada-Mantia</td>
+    <td>
+      &bull; AllT Trinimac Cultists: 
+      <br>County Conversion Speed in High Rock: +20%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Alinor</td>
+    <td>
+      &bull; All Trinimac Cultists: 
+      <br> Same Faith Opinion: +5
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2"Paragon's Remembrance</td>
+    <td>
+      &bull; All Trinimac Cultists: 
+      <br>Piety: +0.5/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Scrap</td>
+    <td>
+      &bull; All Trinimac Cultists: 
+      <br> Prestige per Knight: +0.1/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Visendel</td>
+    <td>
+      &bull; All Trinimac Cultists: 
+      <br>Piety per Knight; +0.1/month
+    </td>
+  </tr>
+<tr>
+</table>
+ 
+ 
