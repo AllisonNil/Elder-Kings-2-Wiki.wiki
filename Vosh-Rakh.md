@@ -43,14 +43,75 @@ The Vosh Rakh, meaning 'Blade of Courage', are a particularly radical and secret
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Diligent
-<br>&bull; Patient
-<br>&bull; Brave
-<br>&bull; Just
-<br>&bull; Martial Education 3-4
-### Sins
-&bull; Lazy
-<br>&bull; Impatient
-<br>&bull; Craven
-<br>&bull; Arbitrary
+|Virtues|Sins|
+|---|---|
+|Diligent|Lazy|
+|Patient|Impatient|
+|Brave|Craven|
+|Just|Arbitrary|
+|Martial Education 3-4||
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/62bfe867-c1d8-4847-8978-dca35ecd1774)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Ada-Mantia</td>
+    <td>
+      &bull; All Vosh Rakhi:
+      <br>County Conversion Speed in High Rock: +20%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Old Orsinium</td>
+    <td>
+      &bull; All Vosh Rakhi:
+      <br>Same Culture Opinion: +5
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Paragon's Remembrance</td>
+    <td>
+      &bull; All Vosh Rakhi:
+      <br> Piety: +0.5/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Scrap</td>
+    <td>
+      &bull; All Vosh Rakhi:
+      <br> Prestige per Knight: +0.1/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Betnikh</td>
+    <td>
+      &bull; All Vosh Rakhi:
+      <br>Prestige: +0.5/month
+    </td>
+  </tr>
+<tr>
+</table>
+ 
+ 
