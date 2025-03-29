@@ -131,13 +131,72 @@ The Wilderking is a divinely revered figure in southwestern Valenwood dating bac
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Gregarious
-<br>&bull; Just
-<br>&bull; Fickle
-### Sins
-&bull; Gluttonous
-<br>&bull; Shy
-<br>&bull; Arbitrary
-<br>&bull; Stubborn
+|Virtues|Sins|
+|---|---|
+|Temperate|Gluttonous|
+|Gregarious|Shy|
+|Just| Arbitrary|
+|Fickle|Stubborn|
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/0200894d-9b53-4b0b-979f-f5a634b1902d)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Wild Court</td>
+    <td>
+      &bull; All Wilderking Subjects:
+      <br>Effect
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Shrouded Vale</td>
+    <td>
+      &bull; All Wilderking Subjects:
+      <br>Temple Holding Construction Time: -20%
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Hollow's Den</td>
+    <td>
+      &bull; All Wilderking Subjects:
+      <br>Piety per Knight: +0.1/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Heart of Valenwood</td>
+    <td>
+      &bull; All Wilderking Subjects:
+      <br> Popular Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Quistrelle</td>
+    <td>
+      &bull; All Wilderking Subjects:
+      <br>Prestige: +0.5/month
+    </td>
+  </tr>
+<tr>
+</table>
