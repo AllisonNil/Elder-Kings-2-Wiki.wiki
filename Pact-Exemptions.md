@@ -129,13 +129,73 @@ The Green Pact; the sacred set of laws followed by Bosmer to help them live in h
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Gregarious
-<br>&bull; Just
-<br>&bull; Fickle
-### Sins
-&bull; Callous
-<br>&bull; Shy
-<br>&bull; Arbitrary
-<br>&bull; Stubborn
+|Virtues|Sins|
+|---|---|
+|Generous|Stubborn|
+|Gregarious|Arbitrary|
+|Just|Shy|
+|Fickle|Callous|
+
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/bceafcdf-e24a-4ca5-a2d3-8a52234140f2)
+
+Put Picture
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Silvenar</td>
+    <td>
+      &bull; All Exemptions Followers:
+      <br>Stewardship: +1
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Autumnsite</td>
+    <td>
+      &bull; All Exemptions Followers:
+      <br>Monthly Prestige: +20%
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Treehenge</td>
+    <td>
+      &bull; All Exemptions Followers:
+      <br>Piety per Knight: +0.1/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Heart of Valenwood</td>
+    <td>
+      &bull; All Exemptions Followers:
+      <br> Popular Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Eldenroot</td>
+    <td>
+      &bull; All Exemptions Followers:
+      <br>Direct Vassal Opinion: +5
+    </td>
+  </tr>
+<tr>
+</table>
