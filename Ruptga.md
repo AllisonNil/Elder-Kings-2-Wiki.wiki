@@ -158,14 +158,75 @@ Over thousands of years in Tamriel, these Redguards have come to accept certain 
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Patient
-<br>&bull; Brave
-<br>&bull; Just 
-<br>&bull; Martial Education 3-4
-### Sins
-&bull; Greedy
-<br>&bull; Impatient
-<br>&bull; Craven
-<br>&bull; Arbitary
+|Virtues|Sins|
+|---|---|
+|Generous|Greedy|
+|Patient|Impatient|
+|Brave|Craven|
+|Just|Arbitary|
+|Martial Education 3-4||
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/059f63b1-c21f-443b-8f2c-05d5b79224d7)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Hunding</td>
+    <td>
+      &bull; All Ruptgans:
+      <br>Different Culture Opinion: +5
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Sutch</td>
+    <td>
+      &bull; All Ruptgans:
+      <br>Different Faith Opinion: +5
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Old Totambu</td>
+    <td>
+      &bull; All Ruptgans:
+      <br>Powerful Vassal Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Hegathe</td>
+    <td>
+      &bull; All Ruptgans:
+      <br> Prestige: +0.5/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Hall of Heroes</td>
+    <td>
+      &bull; All Ruptgans:
+      <br>Prowess: +2
+    </td>
+  </tr>
+<tr>
+</table>
+ 
+ 
