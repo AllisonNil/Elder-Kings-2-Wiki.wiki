@@ -42,13 +42,66 @@ Regents guide the faithful in his name, as the followers of the Serpent consider
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Diligent
-<br>&bull; Deceitful
-<br>&bull; Vengeful
-<br>&bull; Intrigue Lifestyle 3-4
-<br>&bull; The Serpent Birthsign
-### Sins
-&bull; Lazy
-<br>&bull; Honest
-<br>&bull; Forgiving
+|Virtues|Sins|
+|----|----|
+|Diligent|Lazy|
+|Deceitful|Honest|
+|Vengeful|Forgiving|
+|Intrigue Lifestyle 3-4||
+|The Serpent Birthsign||
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/dc94e419-beb4-416d-9cae-66cdb8541b7f)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">The Serpent</td>
+    <td>
+      &bull; All Courtiers:
+      <br> Intrigue: +1
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">The Warrior</td>
+    <td>
+      &bull; All Courtiers:
+      <br>Monthly Piety: +20%
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">The Mage</td>
+    <td>
+      &bull; All Courtiers:
+      <br>Monthly Piety: +20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">The Thief</td>
+    <td>
+      &bull; All Courtiers:
+      <br> Monthly Piety: +20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+ 
+</table>
