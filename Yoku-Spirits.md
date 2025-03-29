@@ -165,12 +165,75 @@ In contrast to the Ruptga-oriented faith of the Redguards of Hammerfell, the one
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Generous
-<br>&bull; Just
-<br>&bull; Wise Man
-### Sins
-&bull; Gluttonous
-<br>&bull; Greedy
-<br>&bull; Arbitary
+|Virtues|Sins|
+|---|---|
+|Temperate|Gluttonous|
+|Generous|Greedy|
+|Just|Arbitary|
+|Wise Man||
+
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/fe007d33-02e6-446e-99a6-5f7307c911a7)
+
+Put Picture
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Satakalaam</td>
+    <td>
+      &bull; All Yokudans:
+      <br> Same Faith Opinion: +5
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Asil Yelir</td>
+    <td>
+      &bull; All Yokudans:
+      <br>Piety per Knight: +0.1/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Old Totambu</td>
+    <td>
+      &bull; All Yokudans:
+      <br>Powerful Vassal Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Mount Hattu</td>
+    <td>
+      &bull; All Yokudans:
+      <br> Prowess: +2
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Herne</td>
+    <td>
+      &bull; All Yokudans:
+      <br>Piety per Knight: +0.1/month
+    </td>
+  </tr>
+<tr>
+</table>
+ 
+ 
