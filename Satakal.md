@@ -144,11 +144,73 @@ The Alik’r nomads of inner Hammerfell have rejected the polytheist pantheon of
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Generous
-<br>&bull; Just
-### Sins
-&bull; Gluttonous
-<br>&bull; Greedy
-<br>&bull; Arbitary
+|Virtues|Sins|
+|---|---|
+|Temperate|Gluttonous|
+|Generous|Greedy|
+|Just|Arbitary|
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/1d2576d2-befd-441e-95bc-a714dc7b4353)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Satakalaam</td>
+    <td>
+      &bull; All Satakals
+      <br>Same Faith Opinion: +5
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Hegethe</td>
+    <td>
+      &bull; All Satakals
+      <br>Prestige: +0.5/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Old Totambu</td>
+    <td>
+      &bull; All Satakals:
+      <br>Powerful Vassal Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Nohotogrha Oasis</td>
+    <td>
+      &bull; All Satakals:
+      <br> Courtier and Guest Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Herne</td>
+    <td>
+      &bull; All Satakals:
+      <br>Piety per Knight; +0.1/month
+    </td>
+  </tr>
+<tr>
+</table>
+ 
+ 
