@@ -45,12 +45,74 @@ An obscure faith practiced by the Horse-Folk, a Yokudan herding people originati
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Generous
-<br>&bull; Just
-<br>&bull; Wise Man 1-2
-### Sins
-&bull; Gluttonous
-<br>&bull; Greedy
-<br>&bull; Arbitary
+|Virtues|Sins|
+|---|---|
+|Temperate|Gluttonous|
+|Generous|Greedy|
+|Just|Arbitary|
+|Wise Man||
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/a684fd74-4fec-4811-9aff-06b976c2acd3)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Silverhoof</td>
+    <td>
+      &bull; All Herders: 
+      <br>Presige per Knight: +0.1/month
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Sy'ut</td>
+    <td>
+      &bull; All "Herders: 
+      <br>Prestige: +0.5/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Viridian Woods</td>
+    <td>
+      &bull; All Herders:
+      <br> Different Culture Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Old Totambu</td>
+    <td>
+      &bull; All Herders:
+      <br> Powerful Vassal Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Horseshoe Island</td>
+    <td>
+      &bull; All Herders: 
+      <br>Same Faith Opinion: +5
+    </td>
+  </tr>
+<tr>
+</table>
+ 
+ 
