@@ -133,13 +133,73 @@ The Green Pact is a sacred set of rules given to the Bosmer people by Y’ffre t
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Gregarious
-<br>&bull; Just
-<br>&bull; Fickle
-### Sins
-&bull; Gluttonous
-<br>&bull; Shy
-<br>&bull; Arbitrary
-<br>&bull; Stubborn
+|Virtues|Sins|
+|---|---|
+|Temperate|Gluttonous|
+|Gregarious|Shy|
+|Just|Arbitrary|
+|Fickle|Stubborn|
+
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/3349dd19-3c56-438b-ab5e-691970baaf04)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Willowgrove</td>
+    <td>
+      &bull; All Green Pact Adherents:
+      <br>Piety per Knight: +0.1/month
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Treehenge</td>
+    <td>
+      &bull; All Green Pact Adherents:
+      <br>Piety per Knight: +0.1/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Eldenroot</td>
+    <td>
+      &bull; All Green Pact Adherents:
+      <br>Direct Vassal Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Heart of Valenwood</td>
+    <td>
+      &bull; All Green Pact Adherents:
+      <br> Popular Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Silvenar</td>
+    <td>
+      &bull; All Green Pact Adherents:
+      <br>Stewardship: +1
+    </td>
+  </tr>
+<tr>
+</table>
