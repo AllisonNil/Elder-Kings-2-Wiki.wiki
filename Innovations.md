@@ -20,8 +20,8 @@ A page listing all the various innovations/technologies available in each era an
 
 -Limited Crown Authority: Illustrious 
 
-High Crown Authority: Exalted Among Men
+-High Crown Authority: Exalted Among Men
 
-Absolute Crown Authority: Legendary Figure
+-Absolute Crown Authority: Legendary Figure
 
 * Some tenets and doctrines can change the requirements of Might Makes Right, by adding a potential Level of Devotion requirement or reducing the Level of Fame or Level of Devotion required
