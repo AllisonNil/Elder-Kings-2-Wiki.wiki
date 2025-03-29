@@ -41,11 +41,74 @@ Long ago the ancient Bretons readily took to the worship of Magnus, who was ackn
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Zealous
-<br>&bull; Callous
-### Sins
-&bull; Greedy
-<br>&bull; Cynical
-<br>&bull; Compassionate
+
+|Virtues|Sins|
+|---|---|
+|Generous|Greedy|
+|Zealous|Cynical|
+|Callous|Compassionate|
+
+
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/a827852b-4571-45cb-a096-ccde24eae044)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Ada-Mantia</td>
+    <td>
+      &bull; All Magnus Cultists:
+      <br> County Conversion Speed in High Rock: +20%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Mirror of Magnus2</td>
+    <td>
+      &bull; All Magnus Cultists:
+      <br> Arcana: +2
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Golden Staff Priory</td>
+    <td>
+      &bull; All Magnus Cultists:
+      <br>Powerful Vassal Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Beldama</td>
+    <td>
+      &bull; All Magnus Cultists:
+      <br> Different Faith Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Name5*May be optional</td>
+    <td>
+      &bull; All Magnus Cultists:
+      <br> Different Culture Opinion: +5
+    </td>
+  </tr>
+<tr>
+</table>
