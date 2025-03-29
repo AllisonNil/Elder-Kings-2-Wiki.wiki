@@ -90,14 +90,65 @@ The Magna-Ge, or Star Orphans, were those among the et'Ada who joined the god Ma
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Generous
-<br>&bull; Calm
-<br>&bull; Honest
-### Sins
-&bull; Gluttonous
-<br>&bull; Greedy
-<br>&bull; Wrathful
-<br>&bull; Deceitful
-<br>&bull; Reveler 1-3
+|Virtues|Sins|
+|---|---|
+|Temperate|Gluttonous|
+|Generous|Greedy|
+|Calm|Wrathful|
+|Honest|Deceitful|
+||Eager Reveler|
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/50f4e6c5-0a5d-471a-aec5-713cb3a62af3)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Ada-Mantia</td>
+    <td>
+      &bull; All Magna-Ge Disciples:
+      <br>County Conversion Speed in High Rock: +20%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Golden Staff Priory</td>
+    <td>
+      &bull; All Magna-Ge Disciples:
+      <br>Effect
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Mirror of Magnus</td>
+    <td>
+      &bull; All Magna-Ge Disciples:
+      <br>Arcana: +2
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">The Spellscar</td>
+    <td>
+      &bull; All "Magna-Ge Disciples:
+      <br> Different Culture Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+</table>
