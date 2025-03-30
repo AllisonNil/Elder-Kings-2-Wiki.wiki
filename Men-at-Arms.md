@@ -4,6 +4,39 @@ A page listing all the various Men-at-Arms available, their stats, what culture 
 
 ### Summon able Men-at-Arms:
 
-1. Deadra: (summon able after a character unlocks the master conjuration perk)
+*  Deadra: (summon able after a character unlocks the master conjuration perk)
 
-2. Risen dead: (summon able after a character unlocks the master Necromancy perk)
+* Risen dead: (summon able after a character unlocks the master Necromancy perk)
+
+### Cultural Men-at-Arms:
+
+* Armored Legionaries:
+
+* Akaviri Dragon Hunters:
+
+* Bosmer Stalkers
+
+* Camel Riders:
+
+* Direnni Sorcerers:
+
+* Dunmer Oathmen:
+
+* Equestrian Brigades:
+
+* Gryphon Knights:
+
+* Housecarls: 
+
+* Imga Frenzied:
+
+* Imga Shamans:
+
+* Imga Slingers:
+
+* Knight-Paladins
+
+* War Mammoths:
+
+
+
