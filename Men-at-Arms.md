@@ -66,9 +66,11 @@ A page listing all the various Men-at-Arms available, their stats, what culture 
 11. In forest: +8 Damage and +4 Toughness 
 12. In Jungle: +8 Damage and +4 Toughness
 
+* Summerset Justiciars:
+
 * War Mammoths:
 
-1. Category: elephant cavalry
+1. Category: Elephant cavalry
 2. Soldiers: 25
 3. Damage: 250
 4. Toughness: 50
