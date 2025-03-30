@@ -14,6 +14,21 @@ A page listing all the various Men-at-Arms available, their stats, what culture 
 
 * Akaviri Dragon Hunters:
 
+* Ayleid Sorcerers:
+
+1. Category: Mages
+2. Soldiers: 50
+3. Damage: 26
+4. Toughness: 22
+5. Pursuit: 5
+6. Screen: 10
+7. Siege Progress: 0.1/Day
+8. Max Fort Level: 5
+9. Counters Heavy Infantry 
+10. Counters Spearmen 
+11. In Jungle: +6 Damage and +4 Toughness 
+12. In Jungle Hills: +6 Damage and +4 Toughness 
+
 * Bosmer Stalkers
 
 * Camel Riders:
@@ -36,7 +51,35 @@ A page listing all the various Men-at-Arms available, their stats, what culture 
 
 * Knight-Paladins
 
+* Nibenese Battlemages:
+
+1. Category: Mages
+2. Soldiers: 50
+3. Damage: 30
+4. Toughness: 25
+5. Pursuit: 15
+6. Screen: 28
+7. Siege Progress: 0.1/Day
+8. Max Fort Level: 5
+9. Counters Heavy Infantry 
+10. Counters Spearmen 
+11. In forest: +8 Damage and +4 Toughness 
+12. In Jungle: +8 Damage and +4 Toughness
+
 * War Mammoths:
 
+1. Category: elephant cavalry
+2. Soldiers: 25
+3. Damage: 250
+4. Toughness: 50
+5. Siege Progress: 0.1/Day
+6. Counters Skirmishers
+7. Counters Heavy Infantry 
+8. In Glacial Tundra: +50 Damage 
+9. In Mountains: -100 Damage 
+10. In Desert Mountains: -100 Damage
+11. In Wetlands: -150 Damage and -20 Toughness 
+
+* Welkynar Knights
 
 
