@@ -33,6 +33,11 @@ A page listing all the various Men-at-Arms available, their stats, what culture 
 
 * Camel Riders:
 
+* Chaurus Riders:
+
+Unlocked by the Chaurus Husbandry Cultural Tradition 
+
+
 * Direnni Sorcerers:
 
 * Dunmer Oathmen:
@@ -49,7 +54,9 @@ A page listing all the various Men-at-Arms available, their stats, what culture 
 
 * Imga Slingers:
 
-* Knight-Paladins
+* Knight-Paladins:
+
+Unlocked by the Knight-Paladins Cultural Tradition 
 
 * Nibenese Battlemages:
 
@@ -65,6 +72,14 @@ A page listing all the various Men-at-Arms available, their stats, what culture 
 10. Counters Spearmen 
 11. In forest: +8 Damage and +4 Toughness 
 12. In Jungle: +8 Damage and +4 Toughness
+
+* Nightprowlers:
+
+Unlocked by the Pale Shamans Cultural Tradition 
+
+* Saxhleel Reel-Ka:
+
+Unlocked by the Histskin Cultural Tradition 
 
 * Summerset Justiciars:
 
