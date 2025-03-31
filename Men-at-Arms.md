@@ -2,7 +2,27 @@ Placeholder
 
 A page listing all the various Men-at-Arms available, their stats, what culture unlocks them, what technologies upgrade them, perhaps what buildings affect them. 
 
+### Regular Men-at-Arms:
+
+Regular Men-at-Arms are available to all cultures as long as the other requirements are met.
+
+* Armored Horsemen:
+
+* Armored Footmen:
+
+* Bowmen: 
+
+* Light Footman:
+
+* Light Horsemen:
+
+* Pikemen:
+
+* Spellswords:
+
 ### Summon able Men-at-Arms:
+
+Summonable Men-at-Arms are primarily obtained by summoning them via magic, but they can appear in holy orders.
 
 *  Deadra: (summon able after a character unlocks the master conjuration perk)
 
@@ -29,14 +49,13 @@ A page listing all the various Men-at-Arms available, their stats, what culture 
 11. In Jungle: +6 Damage and +4 Toughness 
 12. In Jungle Hills: +6 Damage and +4 Toughness 
 
-* Bosmer Stalkers
+* Bosmer Stalkers:
 
 * Camel Riders:
 
 * Chaurus Riders:
 
 Unlocked by the Chaurus Husbandry Cultural Tradition 
-
 
 * Direnni Sorcerers:
 
@@ -97,6 +116,6 @@ Unlocked by the Histskin Cultural Tradition
 10. In Desert Mountains: -100 Damage
 11. In Wetlands: -150 Damage and -20 Toughness 
 
-* Welkynar Knights
+* Welkynar Knights:
 
 
