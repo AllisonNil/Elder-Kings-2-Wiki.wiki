@@ -12,4 +12,9 @@ Many of these characters have a debriefing you can read in game however some cha
 * Courtiers
 
 ### Historical
-* Historical
+* Razum-dar
+* Gor Felim
+* Phrastus of Elinhir
+* Cinnabar of Taneth
+* The Unveiled Azadiyeh
+* Razotha Tale-Teller
