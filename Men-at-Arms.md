@@ -20,13 +20,27 @@ Regular Men-at-Arms are available to all cultures as long as the other requireme
 
 * Spellswords:
 
+* War Mages:
+
 ### Summon able Men-at-Arms:
 
 Summonable Men-at-Arms are primarily obtained by summoning them via magic, but they can appear in holy orders.
 
-*  Deadra: (summon able after a character unlocks the master conjuration perk)
+*  Deadra: 
 
-* Risen dead: (summon able after a character unlocks the master Necromancy perk)
+1. Category: Heavy Infantry 
+2. Soldiers: 50
+3. Damage: 
+4. Toughness: 
+5. Pursuit: 
+6. Counters Heavy Infantry 
+7. Counters Spearmen
+
+(summon able after a character unlocks the master conjuration perk)
+
+* Risen dead: 
+
+(summon able after a character unlocks the master Necromancy perk)
 
 ### Cultural Men-at-Arms:
 
