@@ -10,7 +10,14 @@ Regular Men-at-Arms are available to all cultures as long as the other requireme
 
 * Armored Footmen:
 
+* Ballistas:
+
 * Bowmen: 
+
+1. Category: Archers
+2. Soldiers: 
+3. Damage: 
+4. Toughness:
 
 * Light Footman:
 
@@ -21,6 +28,17 @@ Regular Men-at-Arms are available to all cultures as long as the other requireme
 * Spellswords:
 
 * War Mages:
+
+1. Category: Mages
+2. Soldiers: 50
+3. Damage: 
+4. Toughness: 
+5. Pursuit: 
+6. Screen: 
+7. Siege Progress: 0.1/Day
+8. Max Fort Level: 5
+9. Counters 
+10. Counters 
 
 ### Summon able Men-at-Arms:
 
