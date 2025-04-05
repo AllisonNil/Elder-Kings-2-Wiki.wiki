@@ -90,20 +90,16 @@ Those drawn to the worship of Molag Bal are about the most cruel and dangerous z
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Wrathful
-<br>&bull; Sadistic
-<br>&bull; Vengeful
-<br>&bull; Champion of Molag Bal
-<br>&bull; Hale (or Better)
-<br>&bull; Strong
-<br>&bull; Vampire
-### Sins
-&bull; Calm
-<br>&bull; Compassionate
-<br>&bull; Forgiving 
-<br>&bull; Delicate
-<br>&bull; Weak
+|Virtues|Sins|
+|---|---|
+|Wrathful| Calm|
+|Sadistic| Compassionate|
+|Vengeful|Forgiving |
+|Champion of Molag Bal|Delicate|
+|Hale +|Weak|
+|Strong||
+|Vampire||
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/5e0dbd29-1d57-44c9-b962-22a07c499cb5)
 
