@@ -81,21 +81,17 @@ The Dark-Moon Dance, also known in Ta'agra as Zha'ja Lorkhaj meaning "Bent Dance
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Calm
-<br>&bull; Patient
-<br>&bull; Deceitful
-<br>&bull; Ambitious
-<br>&bull; Intricate Webweaver (or Greater)
-<br>&bull; Cannibal
-<br>&bull; Disloyal
-<br>&bull; Champion of Namira
-### Sins
-&bull; Wrathful
-<br>&bull; Impatient
-<br>&bull; Honest
-<br>&bull; Temperate
-<br>&bull; Loyal
+|Virtues|Sins|
+|---|---|
+|Calm|Wrathful|
+|Patient|Impatient|
+|Deceitful|Honest|
+|Ambitious|Temperate|
+|Intricate Webweaver +|Loyal|
+|Cannibal||
+|Disloyal||
+|Champion of Namira||
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/22635beb-2584-42bb-b5d2-025991f1d3b3)
 
