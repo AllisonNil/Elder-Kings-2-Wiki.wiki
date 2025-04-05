@@ -71,18 +71,16 @@ Honouring the Demon of Knowledge, the followers of Hermaeus Mora are known to al
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Chaste
-<br>&bull; Calm
-<br>&bull; Patient
-<br>&bull; Astute Intellectual (or Greater)
-<br>&bull; Scholar
-<br>&bull; Wise Man
-<br>&bull; Champion of Hermaeus Mora
-### Sins
-&bull; Lustful
-<br>&bull; Wrathful
-<br>&bull; Impatient
+|Virtues|Sins|
+|---|---|
+|Chaste|Lustful|
+|Calm|Wrathful|
+|Patient|Impatient|
+|Astute Intellectual (or Greater)||
+|Scholar||
+|Wise Man||
+|Champion of Hermaeus Mora||
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/9e193b4a-1bc0-4349-8dd2-797925b71fb6)
 <table>
