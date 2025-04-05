@@ -4,7 +4,6 @@ Directory for the EK2 Wiki
 
 [Cultures](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Cultures)
 
-[Changelog](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Changelog) #Wip
 
 [Decisions](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Decisions) #WIP
 
