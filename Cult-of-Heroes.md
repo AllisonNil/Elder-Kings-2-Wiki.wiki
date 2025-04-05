@@ -141,12 +141,73 @@ The people of Cyrodiil have many legendary heroes in their history, some of whom
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Brave
-<br>&bull; Gregarious
-<br>&bull; Ambitious
-### Sins
-&bull; Gluttonous
-<br>&bull; Humble
-<br>&bull; Cynical
+|Virtues|Sins|
+|---|---|
+|Temperate|Gluttonous|
+|Brave|Humble|
+|Gregarious|Cynical|
+|Ambitious||
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/de8270ec-2743-4756-b843-ff2e1031ebfb)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Temple of the One</td>
+    <td>
+      &bull; All Hero Cultists: 
+      <br>Popular Opinion: +10
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Sardavar Leed</td>
+    <td>
+      &bull; All Hero Cultists: 
+      <br>Popular Opinion: +10
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Sancre Tor</td>
+    <td>
+      &bull; All Hero Cultists: 
+      <br>Martial: +1
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Great Chapel of Zenithar</td>
+    <td>
+      &bull; All Hero Cultists: 
+      <br> Temple Building Construction Cost: -20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Stirk</td>
+    <td>
+      &bull; All Hero Cultists: 
+      <br>Prestige: +0.5/month
+    </td>
+  </tr>
+<tr>
+</table>
+ 
