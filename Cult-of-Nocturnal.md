@@ -75,16 +75,14 @@ Devoted to their Prinve, the Nocturnal Cultists revere their Prince in the shado
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Calm
-<br>&bull; Patient
-<br>&bull; Ambitious
-<br>&bull; Intricate Webweaver (or Greater)
-<br>&bull; Champion of Nocturnal
-### Sins
-&bull; Wrathful
-<br>&bull; Impatient
-<br>&bull; Temperate
+|Virtues|Sins|
+|----|----|
+|Calm|Wrathful|
+|Patient|Impatient|
+|Ambitious|Temperate|
+|Intricate Webweaver +||
+|Champion of Nocturnal||
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/ce34f568-e9bc-41d2-a80d-c4ce413bfe2f)
 
