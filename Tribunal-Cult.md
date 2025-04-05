@@ -133,15 +133,11 @@ The Tribunal Cult is a persistent southern heterodoxy rooted in Chimeri folk bel
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Arrogant
-<br>&bull; Honest
-<br>&bull; Brave
-### Sins
-&bull; Lazy
-<br>&bull; Deceitful
-<br>&bull; Craven
-<br>&bull; Forgiving
+|Virtues|Sins|
+|Arrogant|Lazy|
+|Honest|Deceitful|
+|Brave|Craven|
+||Forgiving|
 ## Holy Sites
 ![Bez tytułu](https://github.com/user-attachments/assets/3a94ff1e-9d1a-4adb-a283-d4a8ad77420b)
 
