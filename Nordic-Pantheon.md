@@ -154,14 +154,75 @@ Over the years, the Nords of Skyrim have accepted the worship of eight main deit
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Generous
-<br>&bull; Honest
-<br>&bull; Compassionate
-<br>&bull; Martial Education 3-4
-### Sins
-&bull; Gluttonous
-<br>&bull; Greedy
-<br>&bull; Deceitful
-<br>&bull; Sadistic
+|Virtues|Sins|
+|---|---|
+|Temperate|Gluttonous|
+|Generous|Greedy|
+|Honest|Deceitful|
+|Compassionate|Sadistic|
+|Martial Education 3-4||
+
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/dfcaefc0-2555-42ec-971f-543cd0a7f827)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">High Hrothgar</td>
+    <td>
+      &bull; All Nordic Cultists:
+      <br>Effect
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Ysgramor's Crypt</td>
+    <td>
+      &bull; All Nordic Cultists:
+      <br>Prestige per Knight: +0.1/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Gildergreen</td>
+    <td>
+      &bull; All Nordic Cultists:
+      <br>Popular Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Shor's Heart</td>
+    <td>
+      &bull; All Nordic Cultists:
+      <br> Prowess: +2
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Eldergleam</td>
+    <td>
+      &bull; All Nordic Cultists:
+      <br>County Conversion Resistance: +50%
+    </td>
+  </tr>
+<tr>
+</table>
+ 
