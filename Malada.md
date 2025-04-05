@@ -146,13 +146,72 @@ Following the loss of their homes and ancestral lands, those Ayleids who remaine
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Diligent
-<br>&bull; Honest
+|Virtues|Sins|
+|---|---|
+|Generous|Greedy|
+|Diligent|Lazy|
+|Honest|Deceitful|
 
-### Sins
-&bull; Greedy
-<br>&bull; Lazy
-<br>&bull; Deceitful
-<br>&bull; Follower of Shezarr
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/7732627c-1224-46ca-a023-24792fbd0847)
+
+Put Picture
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">temple of the Ancestors</td>
+    <td>
+      &bull; All Malaburo: 
+      <br> Cunty Conversion Speed in Cyrodil: +20%
+    </td> 
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Lorianen</td>
+    <td>
+      &bull; All Malaburo: 
+      <br>Different Culture Opinion: +5
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Twyllbek</td>
+    <td>
+      &bull; All Malaburo: 
+      <br>Same Culture Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">The High Fane</td>
+    <td>
+      &bull; All Malaburo: 
+      <br> Piety: +0.5/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Loriasel</td>
+    <td>
+      &bull; All Malaburo: 
+      <br>Presitge per Powerful Vassal on the Council: +0.2/month
+    </td>
+  </tr>
+<tr>
+</table>
+ 
