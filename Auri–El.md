@@ -155,23 +155,83 @@ The traditional pantheon of the Altmer of Summerset, this faith holds the God of
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Diligent
-<br>&bull; Honest
-<br>&bull; Just
-<br>&bull; Beautiful
-<br>&bull; Genius
-<br>&bull; Herculean
-### Sins
-&bull; Greedy
-<br>&bull; Lazy
-<br>&bull; Deceitful
-<br>&bull; Arbitrary
-<br>&bull; Follower of Shezarr
+|Virtues|Sins|
+|---|---|
+|Generous|Greedy|
+|Diligent|Lazy|
+|Honest|Deceitful|
+|Just|Arbitrary|
+|Beautiful|Follower of Shezarr|
+|Genius||
+|Herculean||
+
 
 ## Mechanics
 ### Purity
 Auri-El has unique mechanics related to blood purity. Followers with impure bloodlines (bad congenital traits or mixed-race children) will be given a negative trait lowering same faith opinion and Diplomacy.
 ### Praxia
 Auri-El also has unique mechanics around 'Praxia' - how closely they follow the laws and traditions of Altmer society, Praxia is raised and lowered through various events and actions, offering various tiers of benefits or negatives.
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/c7549d5a-700d-49ef-a861-7c5e3c2606bb)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Crystal-like-Law</td>
+    <td>
+      &bull; All Auri-El Faithful:
+      <br>County Conversion Speed in Summerset Isles: +20%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Ada-Mantia</td>
+    <td>
+      &bull; All Auri-El Faithful:
+      <br>County Conversion Speed in High Rock: +20%
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Alinor</td>
+    <td>
+      &bull; All Auri-El Faithful:
+      <br>Same Faith Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Nine Prow Landing</td>
+    <td>
+      &bull; All Auri-El Faithful:
+      <br> Monthly Prestige: +20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Collage of Sapirachs</td>
+    <td>
+      &bull; All Auri-El Faithful:
+      <br>Same Culture Opinion: +5
+    </td>
+  </tr>
+<tr>
+</table>
+ 
