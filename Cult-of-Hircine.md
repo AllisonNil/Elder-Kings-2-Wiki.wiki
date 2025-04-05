@@ -72,17 +72,15 @@ Dedicated to the Master of the Great hunt, the Hircine Cultists worship Hircine 
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Diligent
-<br>&bull; Brave
-<br>&bull; Just
-<br>&bull; Hunter
-<br>&bull; Champion of Hircine
-<br>&bull; Lycanthrope
-### Sins
-&bull; Lazy
-<br>&bull; Craven
-<br>&bull; Arbitrary
+|Virtues|Sins|
+|---|---|
+|Diligent|Lazy|
+|Brave|Craven|
+|Just|Arbitrary|
+|Hunter||
+|Champion of Hircine||
+|Lycanthrope||
+
 ## Holy Sites
 
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/52c805c1-0994-4b4f-8dde-98854aaa3890)
