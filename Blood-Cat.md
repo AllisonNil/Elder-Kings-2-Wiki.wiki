@@ -71,16 +71,14 @@ Sangiin is a spirit of reckless abandon, a testing god who lures Khajiit awayy f
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Gluttonous
-<br>&bull;  Gregarious
-<br>&bull; Callous
-<br>&bull; Champion of Sanguine
-<br>&bull; Vampire
-### Sins
-&bull; Temperate
-<br>&bull; Shy
-<br>&bull; Compassionate
+|Virtues|Sins|
+|----|----|
+|Gluttonous|Temperate|
+|Gregarious|Shy|
+|Callous|Compassionate|
+|Champion of Sanguine||
+|Vampire||
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/cedc42e1-4528-438c-a3da-8168caff1082)
 
