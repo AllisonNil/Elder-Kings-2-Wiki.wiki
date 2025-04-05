@@ -93,19 +93,15 @@ The Cult of Malacath honours the Keeper of the Bloody Curse, and uphold his stri
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Wrathfull
-<br>&bull; Brave
-<br>&bull; Vengeful
-<br>&bull; Champion of Malacath
-<br>&bull; Hale
-<br>&bull; Strong
-### Sins
-&bull; Deceitful
-<br>&bull; Craven
-<br>&bull; Forgiving
-<br>&bull; Delicate
-<br>&bull; Weak
+|Virtues|Sins|
+|----|----|
+|Wrathfull|Deceitful|
+|Brave|Craven|
+|Vengeful|Forgiving|
+|Champion of Malacath|Delicate|
+|Hale|Weak|
+|Strong||
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/38d168e8-9543-4472-9956-11d55ff6aeda)
 
