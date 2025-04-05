@@ -76,21 +76,17 @@ Obeying the Weaver of the Panoply, the Vaermina Cultists give their night and sl
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Brave
-<br>&bull; Ambitious
-<br>&bull; Arbitrary
-<br>&bull; Callous
-<br>&bull; Novice Physician
-<br>&bull; Herbalist
-<br>&bull; Champion of Vaermina
-### Sins
-&bull; Gluttonous
-<br>&bull; Craven
-<br>&bull; Content
-<br>&bull; Just
-<br>&bull; Compassionate
+|Virtues|Sins|
+|---|---|
+|Temperate|Gluttonous|
+|Brave|Craven|
+|Ambitious|Content|
+|Arbitrary| Just|
+|Callous|compassionate|
+|Novice Physician||
+|Herbalist||
+|Champion of Vaermina||
+
 ## Holy Sites
 ![Bez tytułu](https://github.com/user-attachments/assets/e38c2bc5-9caf-4d9b-a849-933f4187d867)
 
