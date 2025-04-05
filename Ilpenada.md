@@ -166,15 +166,13 @@ Merid-Nunda is the most popular Goddess amongst Ilpenburo according to her rathe
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Brave
-<br>&bull; Zealous
-<br>&bull; Callous
-<br>&bull; Stubborn
-### Sins
-&bull; Craven
-<br>&bull; Cynical
-<br>&bull; Fickle
+|Virtues|Sins|
+|---|---|
+|Brave|Craven|
+|Zealous|Cynical|
+|Callous|Fickle|
+|Stubborn||
+
 
 ## Organisation of the Ancestors
 The Ten Ancestors are split into three choirs with a Regent ruling over a Courtier and Terror against two Tribulations. The Taskmaster sits on the sides executing the will of the Nine against the Tribulations. 
@@ -212,4 +210,67 @@ The Ten Ancestors are split into three choirs with a Regent ruling over a Courti
     </td>
     <th colspan="3">The Taskmaster</th>
   </tr>
+</table>
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/3dba30a7-e1d8-44b4-9a8c-82f46aa3aa28)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Temple of the Ancestors</td>
+    <td>
+      &bull; All Ilpenburo:
+      <br>County Conversion Speed in Cyrodiil: +20%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Nenalta</td>
+    <td>
+      &bull; All Ilpenburo:
+      <br>Same Culture Opinion: +5
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Name3</td>
+    <td>
+      &bull; All Ilpenburo:
+      <br>Clergy Opinion: +10
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">The High Fane</td>
+    <td>
+      &bull; All Ilpenburo:
+      <br> Piety: +0.5/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Hectahame</td>
+    <td>
+      &bull; All Ilpenburo:
+      <br>Direct Vassal Opinion: +5
+    </td>
+  </tr>
+<tr>
 </table>
