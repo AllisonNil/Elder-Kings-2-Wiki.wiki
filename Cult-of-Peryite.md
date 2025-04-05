@@ -71,26 +71,23 @@ A sect devoted to Peryite, the Peryite Cultists Dedicate their life, including t
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull Temperate
-<br>&bull; Calm
-<br>&bull; Patient
-<br>&bull; Stuborn
-<br>&bull; Champion of Peryite
-<br>&bull; Ataxia, 
-<br>&bull; Wither, 
-<br>&bull; Witches' Pox, 
-<br>&bull; Greenspore, 
-<br>&bull; Droops, 
-<br>&bull; Rattles, 
-<br>&bull; Chrondiasis, 
-<br>&bull; Peryite's Affliction
+|Virtues|Sins|
+|---|----
+|Temperate|Gluttonous|
+|Calm|Wrathful|
+|Patient|Impatient|
+|Stuborn|Fickle|
+|Champion of Peryite||
+|Ataxia||
+|Withe||
+|Witches' Pox||
+|Greenspore||
+|Droops||
+|Rattles||
+|Chrondiasis||
+|Peryite's Affliction||
 
-### Sins
-&bull; Gluttonous
-<br>&bull; Wrathful
-<br>&bull; Impatient
-<br>&bull; Fickle
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/435a38e6-4c63-47d3-aee1-815ff25695fe)
 
