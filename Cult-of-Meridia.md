@@ -68,19 +68,16 @@ The first worshippers of Meridia uphold her first command on this earth. To Hunt
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Digilent
-<br>&bull; Brave
-<br>&bull; Zealous
-<br>&bull; Champion of Meridia
-### Sins
-&bull; Lazy
-<br>&bull; Craven
-<br>&bull; Cynical
-<br>&bull; Necromancer
-<br>&bull; Vampire
-<br>&bull; Lich
-<br>&bull; Undead 
+|Virtues|Sins|
+|---|---|
+|Digilent|Lazy|
+|Brave|Craven|
+|Zealous|Cynical|
+|Champion of Meridia|Necromancer|
+||Vampire|
+||Lich|
+||Undead|
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/a2e82bf3-96d3-46c7-902d-2fddfcf07511)
 
