@@ -95,15 +95,13 @@ The Tribunal Temple is the native religion of Morrowind, founded by St. Veloth a
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Arrogant
-<br>&bull; Honest
-<br>&bull; Brave
-### Sins
-&bull; Lazy
-<br>&bull; Deceitful
-<br>&bull; Craven
-<br>&bull; Forgiving
+|Virtues|Sins|
+|---|---|
+| Arrogant|Lazy|
+|Honest|Deceitful|
+|Brave|Craven|
+||Forgiving|
+
 ## Holy Sites
 ![Bez tytułu](https://github.com/user-attachments/assets/152be657-c28e-4bc4-b846-b35b1d4a174d)
 
