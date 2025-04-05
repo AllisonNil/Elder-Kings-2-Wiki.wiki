@@ -150,15 +150,74 @@ The traditional pantheon of the Falmer of Skyrim, this faith holds the God of Ti
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Diligent
-<br>&bull; Honest
-<br>&bull; Just
-### Sins
-&bull; Greedy
-<br>&bull; Lazy
-<br>&bull; Deceitful
-<br>&bull; Arbitrary
-<br>&bull; Reveler 1-3
-<br>&bull; Follower of Shezarr
+|Virtues|Greedy|
+|---|---|
+|Generous|Lazy|
+|Diligent|Deceitful|
+|Honest|Arbitrary|
+|Just|Eager Reveler|
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/f5cbeb09-65e5-4bb2-b7d2-4af6619f8913)
+
+Put Picture
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Sanctuart</td>
+    <td>
+      &bull; All Chantary Auri-El Faithful: 
+      <br>Popular Opinion: +10
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Ada-Mantia</td>
+    <td>
+      &bull; All  Chantary Auri-El Faithful: 
+      <br>County Conversions Speed in High Rock: +20%
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Tomb of the Snow Prince</td>
+    <td>
+      &bull; All Chantary Auri-El Faithful: 
+      <br> Piety per Knight; +0.1/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Chantry of Auri-El</td>
+    <td>
+      &bull; All Chantary Auri-El Faithful:
+      <br> Temple Building Construction Cost: -20%
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Saarthal</td>
+    <td>
+      &bull; All Chantary Auri-El Faithful:
+      <br>Monthly Prestige: +20%
+    </td>
+  </tr>
+<tr>
+</table>
+ 
+
