@@ -138,13 +138,73 @@ The worship of the Divines has changed since Alessia's rebellion, but the belief
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Generous
-<br>&bull; Honest
-<br>&bull; Compassionate
-### Sins
-&bull; Gluttonous
-<br>&bull; Greedy
-<br>&bull; Deceitful
-<br>&bull; Sadistic
+|Virtues|Sins|
+|---|---|
+|Temperate|Gluttonous|
+|Generous|Greedy|
+|Honest|Deceitful|
+|Compassionate|Sadistic|
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/585e16e9-2f13-4e7f-bd74-851d74577acb)
+
+Put Picture
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Temple of the One</td>
+    <td>
+      &bull; All Imperial Cultists:
+      <br>County Conversion Resistance: +50%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Abbey of the Eight</td>
+    <td>
+      &bull; All Imperial Cultists:
+      <br>Piety: +0.5/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Sancre Tor</td>
+    <td>
+      &bull; All Imperial Cultists:
+      <br>Marial: +1
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Missing Sibling</td>
+    <td>
+      &bull; All Imperial Cultists:
+      <br> Prestige per Knight: +0.1/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Ancestor Moth</td>
+    <td>
+      &bull; All Imperial Cultists:
+      <br>Same Faith Opinion: +5
+    </td>
+  </tr>
+<tr>
+</table>
+ 
