@@ -144,12 +144,73 @@ In areas of the Niben Valley traditional religious beliefs dating to the origina
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Honest
-<br>&bull; Compassionate
-<br>&bull; Wise Man 1-3
-### Sins
-&bull; Greedy
-<br>&bull; Deceitful
-<br>&bull; Sadistic
+|Virtues|Sins|
+|----|----|
+|Generous|Greedy|
+|Honest|Deceitful|
+|Compassionate|Sadistic|
+|Wise Man||
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/91f6043e-fc6d-4c8b-a800-769c75c1408c)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Name1</td>
+    <td>
+      &bull; All "Worshipers
+      <br>Effect
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Name2</td>
+    <td>
+      &bull; All "Worshipers:
+      <br>Effect
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Name3</td>
+    <td>
+      &bull; All "Worshipers
+      <br>Effect
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Name4</td>
+    <td>
+      &bull; All "Worshipers:
+      <br> Effect
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Name5*May be optional</td>
+    <td>
+      &bull; All "worshipers"
+      <br>Effect
+    </td>
+  </tr>
+<tr>
+</table>
+ 
