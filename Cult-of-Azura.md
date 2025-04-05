@@ -79,23 +79,17 @@ The Cult of Azura dedicates itself to the Queen of Dawn and Dusk. Among their te
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Calm
-<br>&bull;Gregarious
-<br>&bull;Arrogant
-<br>&bull;Wise Man
-<br>&bull;Temperate
-<br>&bull;Patient
-<br>&bull;Champion of Azura
+|Virtues|Sins|
+|----|----|
+|Calm|Gluttonous|
+|Gregarious|Greedy|
+|Arrogant|Eager Reveler|
+|Wise Man|Impatient|
+|Temperate|Humble|
+|Patient|Wrathful|
+|Champion of Azura|Sadistic|
 
-### Sins
-&bull;Gluttonous
-<br>&bull;Greedy
-<br>&bull;Eager Reveler
-<br>&bull;Impatient
-<br>&bull;Humble
-<br>&bull;Wrathful
-<br>&bull;Sadistic
+
 
 ## Holy Sites
 
