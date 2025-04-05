@@ -1,1 +1,0 @@
-Here gonna be created the changelog with information's, about all of the game versions. 
