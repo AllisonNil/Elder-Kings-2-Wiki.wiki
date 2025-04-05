@@ -1,5 +1,6 @@
 ## Description
-Description of the religion found in game
+"With its beginnings in a mission to bring the ever-stubborn Redguards into line with Imperial doctrine, the so-called "Redguard Creed" offers a syncretism between the Imperial and Yoku gods.\n\nWhile some are horrified by the way that adherents look to the Imperial City rather than their own institutions in religious matters, the faithful insist that they retain their own ancestral traditions and still look to the same stars above, while acknowledging the shared nature of their pantheon."
+
 
 ## Tenets
 <table>
@@ -143,11 +144,73 @@ Description of the religion found in game
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Honest
-<br>&bull; Compassionate
-### Sins
-&bull; Greedy
-<br>&bull; Deceitful
-<br>&bull; Sadistic
+|Virtues|Sins|
+|---|---|
+|Generous|Greedy|
+|Honest|Deceitful|
+|Compassionate|Sadistic|
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/bfdedbc9-0351-45a5-b3dd-dbe7fe78044e)
+
+Put Pictur
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Temple of the One</td>
+    <td>
+      &bull; All Redguardites:
+      <br> County Conversion Speed: +50%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Sutch</td>
+    <td>
+      &bull; All Redguardites:
+      <br>Different Faith Opinion: +5
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Hunding</td>
+    <td>
+      &bull; All Redguardites:
+      <br>Different Culture Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Hegathe</td>
+    <td>
+      &bull; All Redguardites:
+      <br> Prestige: +0.5/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Hall of Heroes</td>
+    <td>
+      &bull; All Redguardites:
+      <br>Prowess: +2
+    </td>
+  </tr>
+<tr>
+</table>
+ 
+
