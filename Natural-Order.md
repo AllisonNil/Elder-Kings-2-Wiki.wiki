@@ -63,17 +63,15 @@ The Natural Order is a foreboding creed, especially venerated by the noble-born 
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Patient
-<br>&bull; Ambitious
-<br>&bull; Stubborn
-<br>&bull; Novice Physician
-<br>&bull; Herbalist
-<br>&bull; Champion of Peryite
-### Sins
-&bull; Impatient
-<br>&bull; Content
-<br>&bull; Fickle
+|Virtues|Sins|
+|---|---|
+|Patient|Impatient|
+|Ambitious|Content|
+|Stubborn|Fickle|
+|Novice Physician||
+|Herbalist||
+|Champion of Peryite||
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/8860c6df-d112-4531-8f3c-c207a2db2923)
 
