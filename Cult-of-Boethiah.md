@@ -77,18 +77,16 @@ The Cult of Boethiah seeks to honour the Deceiver of Nations, by adhering to its
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Vengeful
-<br>&bull;Deceitful
-<br>&bull;Brave
-<br>&bull;Wise Man
-<br>&bull;Skilled Tactician+
-<br>&bull;Champion of Boethiah
+|Virtues|Sins
+|---|---|
+|Vengeful|Honest|
+|Deceitful|Craven|
+|Brave|Forgiving|
+|Wise Man||
+|Skilled Tactician+||
+|Champion of Boethiah||
 
-### Sins
-&bull;Honest
-<br>&bull;Craven
-<br>&bull;Forgiving
+
 ## Holy Sites
 ![Cult of Azura](https://github.com/user-attachments/assets/4438e4bb-cd2c-415c-9aea-c322093f8eb7)
 
