@@ -89,19 +89,15 @@ A violent and fanatical cult born in the ash of the first Orsinium after it fell
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Wrathfull
-<br>&bull; Brave
-<br>&bull; Vengeful
-<br>&bull; Champion of Malacath
-<br>&bull; Hale
-<br>&bull; Strong
-### Sins
-&bull; Deceitful
-<br>&bull; Craven
-<br>&bull; Forgiving
-<br>&bull; Delicate
-<br>&bull; Weak
+|Virtues|Sins|
+|---|---|
+|Wrathfull|Deceitful|
+|Brave|Craven|
+|Vengeful|Forgiving|
+|Champion of Malacath|Delicate|
+|Hale| Weak|
+|Strong||
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/ada12e79-9449-4a4c-a5c0-81dd9d165cb4)
 
