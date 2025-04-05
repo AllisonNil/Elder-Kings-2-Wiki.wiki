@@ -1,5 +1,5 @@
 ## Description
-Malacath is the go-king of the orcs. He is the Sworn Oath and Bloody curse, and his domain is conflict, anguish and broken promises. All orcs who follow Malacath live by his Code. It prescribes respect for smiths, demands vengeance for slights against one's honor, and held that death in battle is the most honorable way for an orc to die. 
+Malacath is the god-king of the orcs. He is the Sworn Oath and Bloody curse, and his domain is conflict, anguish and broken promises. All orcs who follow Malacath live by his Code. It prescribes respect for smiths, demands vengeance for slights against one's honor, and held that death in battle is the most honorable way for an orc to die. 
 
 ## Tenets
 <table>
@@ -102,19 +102,18 @@ Zealot Vassal Opinion: +10
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Wrathful
-<br>&bull; Brave
-<br>&bull; Just
-<br>&bull; Champion of Malacath
-<br>&bull; Hale
-<br>&bull; Strong
-### Sins
-&bull; Arbitrary
-<br>&bull; Craven
-<br>&bull; Forgiving
-<br>&bull; Delicate
-<br>&bull; Weak
+|Virtues|Sins|
+|----|----|
+|Wrathful|Arbitrary
+|Brave|Craven|
+|Just|Forgiving|
+|Champion of Malacath|Delicate|
+|Hale|Weak|
+|Strong|
+
+
+
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/59cf5557-99fd-4107-b23a-d0bb95a36306)
 Put Picture
