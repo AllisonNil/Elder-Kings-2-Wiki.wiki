@@ -167,14 +167,76 @@ Centuries of coexistence with the Altmer have integrated parts of Elven worship 
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Generous
-<br>&bull; Honest
-<br>&bull; Compassionate
-<br>&bull; Stewardship Education 3-4
-### Sins
-&bull; Gluttonous
-<br>&bull; Greedy
-<br>&bull; Deceitful
-<br>&bull; Sadistic
+|Virtues|Sins|
+|---|---|
+|Temperate|Gluttonous|
+|Generous|Greedy|
+|Honest|Deceitful|
+|Compassionate|Deceitful|
+|Stewardship Education 3-4||
+
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/b559fd72-04d6-4110-b57c-177f275cb419)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Temple of the One</td>
+    <td>
+      &bull; All Bretonites:
+      <br>County Conversion Resistance: +50%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Ada-Mantia</td>
+    <td>
+      &bull; All Bretonites:
+      <br>County Conversion Speed in High Rock: +20%
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Bangkorai Garrison</td>
+    <td>
+      &bull; All Bretonites:
+      <br>Effect
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Cath Beduar</td>
+    <td>
+      &bull; Funeral hosted in this location will grant additional rewards:
+      <br> &bull; All Bretonites:
+      <br> Dynasty Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Glenumbra Moors</td>
+    <td>
+      &bull; All Bretonites:
+      <br>Piety per Knight: +0.1/month
+    </td>
+  </tr>
+<tr>
+</table>
+ 
