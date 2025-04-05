@@ -77,17 +77,16 @@ Some of Sanguione Cultists claim that not much efforts is necessary to please th
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Lustful
-<br>&bull; Gluttonous
-<br>&bull; Gregarious
-<br>&bull; Charismatic Negotiator
-<br>&bull; Deviant
-<br>&bull; Champion of Sanguine 
-### Sins
-&bull; Chaste
-<br>&bull; Temperate
-<br>&bull; Shy
+
+|Virtues|Sins|
+|---|---|
+|Lustful|Chaste|
+|Gluttonous|Temperate|
+|Gregarious|Shy|
+|Charismatic Negotiator+||
+|Deviant||
+|Champion of Sanguine||
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/f221fde8-5e18-493e-a29a-e55273924d15)
 
