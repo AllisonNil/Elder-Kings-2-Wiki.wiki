@@ -221,7 +221,7 @@ Centuries of coexistence with the Altmer have integrated parts of Elven worship 
   <tr>
     <th rowspan="2">Cath Beduar</td>
     <td>
-      &bull; Funeral hosted in this location will grant additional rewards:
+      &bull; Funeral hosted in this location will grant additional rewards
       <br> &bull; All Bretonites:
       <br> Dynasty Opinion: +5
     </td>
