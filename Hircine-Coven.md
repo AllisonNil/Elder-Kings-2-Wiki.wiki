@@ -95,6 +95,9 @@ While the so-called Old Gods of the Reach are many, some clans dedicae themselve
     <td><i>"The Reach is home to many beliefs, all of which make a greater whole. Their disparate tribes may serve different gods, but ultimately they are all people of the Reach"</i></td>
   </tr>
 </table>
+##Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/e7f804e4-250d-45ca-b157-4609c69558c9)
+
 
 <table>
   <tr>
