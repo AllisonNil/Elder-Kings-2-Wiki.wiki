@@ -161,32 +161,43 @@ In areas of the Niben Valley traditional religious beliefs dating to the origina
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Name1</td>
+    <th rowspan="2">Temple of the One</td>
     <td>
-      &bull; All "Worshipers
+      &bull; All Thousand Cultists: 
+      <br> County Conversion Speed
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Ancestor Moth</td>
+    <td>
+      &bull; All Thousand Cultists: 
+      <br>Same Faith Opinion: +5
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Sardavar Leed</td>
+    <td>
+      &bull; All Thousand Cultists: 
       <br>Effect
     </td>
   </tr>
   <tr>
-  </tr>
-  </tr>
-  <tr>
-  <th rowspan="2">Name2</td>
-    <td>
-      &bull; All "Worshipers:
-      <br>Effect
-    </td>
-    </td>
-  </tr>
-  <tr>
 <tr>
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Name3</td>
+    <th rowspan="2">Ni-Mohk</td>
     <td>
-      &bull; All "Worshipers
-      <br>Effect
+      &bull; All Thousand Cultists:
+      <br>Clergy Opinion: +10
     </td>
   </tr>
   <tr>
@@ -194,21 +205,10 @@ In areas of the Niben Valley traditional religious beliefs dating to the origina
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Name4</td>
+    <th rowspan="2">Grand Abbey-Bazaar</td>
     <td>
-      &bull; All "Worshipers:
-      <br> Effect
-    </td>
-  </tr>
-  <tr>
-<tr>
-<tr>
-  </tr>
-  <tr>
-    <th rowspan="2">Name5*May be optional</td>
-    <td>
-      &bull; All "worshipers"
-      <br>Effect
+      &bull; All Thousand Cultists:
+      <br>Piety per Powerful Vassal on the Council: +0.2/month
     </td>
   </tr>
 <tr>
