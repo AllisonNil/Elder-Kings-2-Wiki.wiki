@@ -96,6 +96,7 @@ While the so-called Old Gods of the Reach are many, some clans dedicae themselve
   </tr>
 </table>
 ##Holy Sites
+
 ![Bez tytułu](https://github.com/user-attachments/assets/e7f804e4-250d-45ca-b157-4609c69558c9)
 
 
