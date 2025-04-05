@@ -70,15 +70,13 @@ A faith born of lack and apathy made yearning for comfort, the Sanguine Mysterie
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Gregarious
-<br>&bull; Compassionate
-<br>&bull; Champion of Sanguine 
-### Sins
-&bull; Greedy 
-<br>&bull; Shy
-<br>&bull; Callous
+|Virtues|Sins|
+|---|---|
+|Generous|Greedy|
+|Gregarious|Shy|
+|Compassionate|Callous|
+|Champion of Sanguine||
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/0440d97c-e5cb-421d-a941-5ba6a7e4d97b)
 
