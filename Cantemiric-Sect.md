@@ -100,16 +100,13 @@ So numerous were the successors of Veloth's ministry that many fell into obscuri
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Patient
-<br>&bull; Arrogant
-<br>&bull; Deceitful
-<br>&bull; Brave
-### Sins
-&bull; Lazy
-<br>&bull; Impatient
-<br>&bull; Craven
-<br>&bull; Forgiving
+|Virtues|Sins|
+|---|---|
+|Patient|Lazy|
+|Arrogant|Impatient|
+|Deceitful|Craven|
+|Brave|Forgiving|
+
 ## Holy Sites
 ![Bez tytułu](https://github.com/user-attachments/assets/c4538946-1e88-4c4c-b4de-ff44e7553a92)
 
