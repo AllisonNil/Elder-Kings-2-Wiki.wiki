@@ -38,16 +38,75 @@ The Temple of the One is the only legal form of Marukhatism in Cyrodiil, formed 
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Diligent
-<br>&bull; Just
-<br>&bull; Zealous
-<br>&bull; Wise Man 1-3
-### Sins
-&bull; Gluttonous
-<br>&bull; Greedy
-<br>&bull; Arbitary
-<br>&bull; Cynical
-<br>&bull; Forgiving
-<br>&bull; Reveler 1-3
+|Virtues|Sins|
+|----|----|
+|Temperate|Gluttonous
+|Diligent|Greedy
+|Just|Arbitary
+|Zealous|Cynical
+|Wise Man|Forgiving
+||Eager Reveler|
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/15d04cf5-423f-4bbd-8a3a-11591ab7328e)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Temple of the One</td>
+    <td>
+      &bull; All One Faithfull
+      <br> County Conversion Resistance: +50%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Canulus</td>
+    <td>
+      &bull; All One Faithful:
+      <br>Clergy Opinion: +10
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Chapel of Akatosh</td>
+    <td>
+      &bull; All One Faithful:
+      <br>Different Culture Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Ancestor Moth</td>
+    <td>
+      &bull; All One Faithful: 
+      <br> Same Faith Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Mnem</td>
+    <td>
+      &bull; All One Faithful: 
+      <br>Piety: +0.5/month
+    </td>
+  </tr>
+<tr>
+</table>
+ 
