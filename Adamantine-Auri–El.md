@@ -154,14 +154,72 @@ Born out of necessity due to the diverse population of High Rock, the adherents 
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Diligent
-<br>&bull; Honest
-<br>&bull; Just
-### Sins
-&bull; Greedy
-<br>&bull; Lazy
-<br>&bull; Deceitful
-<br>&bull; Arbitrary
-<br>&bull; Follower of Shezarr
+|Virtues|Sins|
+|----|----|
+|Generous|Greedy|
+|Diligent|Lazy|
+|Honest|Deceitful|
+|Just|Arbitrary|
+
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/4c37be56-31bb-458a-aaef-b0cda4fb3476)
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Crystal-like-Law</td>
+    <td>
+      &bull; All Adamantines:
+      <br>County Conversion Speed in Summerset Isles: +20%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Ada-Mantia</td>
+    <td>
+      &bull; All Adamantines:
+      <br>County Converesion Speed in High Rock: +20%
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Glenumbra Moors</td>
+    <td>
+      &bull; All Adamantines:
+      <br>Piety per Knight: +0.1/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Viridian Woods</td>
+    <td>
+      &bull; All Adamantines:
+      <br> Different Culture Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Dirennis</td>
+    <td>
+      &bull; All Adamantines:
+      <br>Dynasty Opinion: +5
+    </td>
+  </tr>
+<tr>
+</table>
