@@ -45,13 +45,72 @@ The Alessian Order is a zealous, stern, complex faith created in the 1st Era by 
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Diligent
-<br>&bull; Just
-<br>&bull; Zealous
-<br>&bull; Learning Education 3-4
-<br>&bull; Scholar
-### Sins
-&bull; Arbitary
-<br>&bull; Cynical
-<br>&bull; Forgiving
+|Virtues|Sins|
+|Diligent|Arbitary|
+|Just|Cynical|
+|Zealous|Forgiving|
+|Learning Education 3+||
+|Scholar||
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/e21b426c-3cdd-4c97-bf7c-02e5092dfe18)
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Temple of the One</td>
+    <td>
+      &bull; All Alessian Faithful: 
+      <br>Effect
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Canulus</td>
+    <td>
+      &bull; All Alessian Faithful: 
+      <br>Clergy Opinion: +10
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Sancre Tor</td>
+    <td>
+      &bull; All Alessian Faithful: 
+      <br>Martial: +1
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Glenumbra Moors</td>
+    <td>
+      &bull; All Alessian Faithful: 
+      <br> Piety per Knight: +0.1/month
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Mnem</td>
+    <td>
+      &bull; All Alessian Faithful: 
+      <br>Piety: +0.5/month
+    </td>
+  </tr>
+<tr>
+</table>
+ 
