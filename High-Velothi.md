@@ -104,15 +104,13 @@ The origianl faitg of Veloth and his followers. The worship of the Three Good De
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Arrogant
-<br>&bull; Deceitful
-<br>&bull; Brave
-<br>&bull; Wise Man
-### Sins
-&bull; Lazy
-<br>&bull; Craven
-<br>&bull; Forgiving
+|Virtues|Sins|
+|---|---|
+|Arrogant|Lazy|
+|Deceitful|Craven|
+|Brave|Forgiving|
+|Wise Man||
+
 ## Holy Sites
 ![Bez tytułu](https://github.com/user-attachments/assets/23e5cbe0-60fc-4727-9c7f-d1189b129ae6)
 
