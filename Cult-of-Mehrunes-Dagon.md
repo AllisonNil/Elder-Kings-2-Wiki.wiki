@@ -76,17 +76,14 @@ The Cultists of Megerunes Dagon Worship their Prince in his most basic aspects. 
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Wrathful
-<br>&bull; Brave
-<br>&bull; Ambitious
-<br>&bull; Disloyal
-<br>&bull; Champion of Mehrunes Dagon
-### Sins
-&bull; Calm
-<br>&bull; Craven
-<br>&bull; Content
-<br>&bull; Loyal
+|Virtues|Sins|
+|---|---|
+|Wrathful|Calm|
+|Brave|Craven|
+|Ambitious|Content|
+|Disloyal|Loyal|
+|Champion of Mehrunes Dagon||
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/4a1dc909-463f-42bd-b267-ac010c9765f8)
 
