@@ -73,16 +73,14 @@ Dedicated to their Prince, the Cultists of Mephala strictly adhere to her sphere
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Lustfull
-<br>&bull; Deceitfull
-<br>&bull; Callous
-<br>&bull; Intricate Webweaver (or greater)
-<br>&bull; Champion of Mephala
-### Sins
-&bull; Chaste
-<br>&bull; Honest
-<br>&bull; Compassionate
+|Virtues|Sins|
+|---|---|
+|Lustfull|Chaste|
+|Deceitfull|Honest|
+|Callous|Compassionate|
+|Intricate Webweaver +||
+|Champion of Mephala||
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/06deadac-0507-4076-b462-e6b980a21a96)
 
