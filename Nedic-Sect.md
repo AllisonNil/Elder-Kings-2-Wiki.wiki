@@ -113,15 +113,75 @@ Though only tiny holdouts remain today, the remaining Nedic folk, primarily in B
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Generous
-<br>&bull; Patient
-<br>&bull; Honest
-<br>&bull; Just
-<br>&bull; Stewardship Education 3-4
-### Sins
-&bull; Greedy
-<br>&bull; Impatient
-<br>&bull; Decietful
-<br>&bull; Arbitary
-<br>&bull; Callous
+|Virtues|Greedy|
+|---|---|
+|Generous|Impatient|
+|Patient|Decietful|
+|Honest|Arbitary|
+|Just|Callous|
+|Stewardship Education 3-4||
+
+
+## Holy Sites
+
+![Bez tytułu](https://github.com/user-attachments/assets/9067712d-5e6b-4048-95c1-b4cd7ec67f97)
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Grand Abbey-Bazaar</td>
+    <td>
+      &bull; All Nedic Sectarians:
+      <br>Piety per Powerful Vassal on the Council: +0.2/month
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Branchgrove</td>
+    <td>
+      &bull; All Nedic Sectarians:
+      <br>Prestige per Powerful Vassal on the Council: +0.2/month
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Solherst</td>
+    <td>
+      &bull; All Nedic Sectarians:
+      <br>Different Culture Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Blackrose</td>
+    <td>
+      &bull; All Nedic Sectarians:
+      <br> Direct Vassal Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Temple of Sul</td>
+    <td>
+      &bull; All Nedic Sectarians:
+      <br>Piety: +0.5/month
+    </td>
+  </tr>
+<tr>
+</table>
+ 
