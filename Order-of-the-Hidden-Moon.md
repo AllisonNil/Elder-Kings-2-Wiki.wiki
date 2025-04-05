@@ -79,21 +79,17 @@ The Order of the Hidden Moon has its origin in the deserts of Elsweyr. The Khaji
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Calm
-<br>&bull;Compassionate
-<br>&bull;Arrogant
-<br>&bull;Wise Man
-<br>&bull;Temperate
-<br>&bull;Patient
-<br>&bull;Champion of Azura
+|Virtues|Sins|
+|---|---|
+|Calm|Gluttonous|
+|Compassionate|Impatient|
+|Arrogant|Humble|
+|Wise Man|Wrathful|
+|Temperate|Sadistic|
+|Patient||
+|Champion of Azura||
 
-### Sins
-&bull;Gluttonous
-<br>&bull;Impatient
-<br>&bull;Humble
-<br>&bull;Wrathful
-<br>&bull;Sadistic
+
 
 ## Holy Sites
 ![Cult of Azura](https://github.com/user-attachments/assets/d5bb8fea-a75d-45c5-af5d-1e4f69692e46)
