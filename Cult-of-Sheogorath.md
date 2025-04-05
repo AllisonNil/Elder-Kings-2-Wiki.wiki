@@ -71,16 +71,14 @@ Devoted to Sorvereign of the Shivering Isles the Sheogorath Cultists reverse the
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Gregarious
-<br>&bull; Arbitrary
-<br>&bull; Fickle
-<br>&bull; Champion of Sheogorath
-<br>&bull; Lunatic
-### Sins
-&bull; Shy
-<br>&bull; Just
-<br>&bull; Stubborn
+|Virtues|Sins|
+|---|---|
+|Gregarious|Shy|
+|Arbitrary|Just|
+|Fickle|Stubborn|
+|Champion of Sheogorath||
+|Lunatic||
+
 ## Holy Sites
 ![Bez tytułu](https://github.com/user-attachments/assets/23e91e54-9bef-429f-9b60-f01fd1a1dab3)
 
