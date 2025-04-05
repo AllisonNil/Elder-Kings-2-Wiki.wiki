@@ -41,16 +41,76 @@ The Reman Mysteries are an enigmatic series of fraternal cults dedicated to the 
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Temperate
-<br>&bull; Generous
-<br>&bull; Honest
-<br>&bull; Compassionate
-<br>&bull; Martial Education 3-4
-<br>&bull; August
-### Sins
-&bull; Gluttonous
-<br>&bull; Greedy
-<br>&bull; Deceitful
-<br>&bull; Sadistic
-<br>&bull; Reveler 1-3
+|Virtues|Sins|
+|---|---|
+|Temperate|Gluttonous|
+|Generous|Greedy|
+|Honest|Deceitful|
+|Compassionate|Sadistic|
+|Martial Education 3+|Reveler 1-3|
+|August||
+
+
+## Holy Sites
+![Bez tytułu](https://github.com/user-attachments/assets/1078e8eb-e0fd-4458-ad51-0713d3c81db7)
+
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Effects</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Temple of the One</td>
+    <td>
+      &bull; All Reman Cultists:
+      <br>County Conversion Resistance: +50%
+    </td>
+  </tr>
+  <tr>
+  </tr>
+  </tr>
+  <tr>
+  <th rowspan="2">Sancre Tor</td>
+    <td>
+      &bull; All Reman Cultists:
+      <br>Martial: +1
+    </td>
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Pale Pass</td>
+    <td>
+      &bull; All Reman Cultists:
+      <br>Different Culture Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Karthspire</td>
+    <td>
+      &bull; All Reman Cultists:
+      <br> Different Culture Opinion: +5
+    </td>
+  </tr>
+  <tr>
+<tr>
+<tr>
+  </tr>
+  <tr>
+    <th rowspan="2">Cloud Ruler Temple</td>
+    <td>
+      &bull; All Reman Cultists:
+      <br>Prestige per Powerful Vassal on the Council: +0.2/month
+    </td>
+  </tr>
+<tr>
+</table>
+ 
