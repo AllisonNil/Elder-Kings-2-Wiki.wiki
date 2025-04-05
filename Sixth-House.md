@@ -105,16 +105,15 @@ The Sixth House, or Great House Dagoth, was one of the ancient Great Houses of t
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Lazt
-<br>&bull; Craven
-<br>&bull; Forgiving
-### Sins
-&bull; Arrogant
-<br>&bull; Deceitful
-<br>&bull; Brave
-<br>&bull; Unmourned Blood 
-<br>&bull; Scarab's Blood
+|Virtues|Sins|
+|---|---|
+|Arrogant|Lazy|
+|Deceitful|Craven|
+|Brave|Forgiving|
+|Intrigue Education 3+||
+|Unmourned Blood||
+|Scarab's Blood||
+
 ## Holy Sites
 ![Bez tytułu](https://github.com/user-attachments/assets/715f6237-72e8-4ed0-a4b1-c241137a600d)
 
