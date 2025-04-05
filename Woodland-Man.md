@@ -74,16 +74,14 @@ To the ancient Atmorans the Woodlad man, or Herma-Mora, was a fell foe. A testin
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Calm
-<br>&bull; Patient
-<br>&bull; Deceitful
-<br>&bull; Astute Intellectual (or Greater)
-<br>&bull; Champion of Hermaeus Mora
-### Sins
-&bull; Wrathful
-<br>&bull; Impatient
-<br>&bull; Honest
+|Virtues|Sins|
+|----|----|
+|Calm|Wrathful|
+|Patient|Impatient|
+|Deceitful|Honest|
+|Astute Intellectual +||
+|Champion of Hermaeus Mora||
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/aced7b81-8ba6-4654-9b88-89c5d2a941a7)
 
