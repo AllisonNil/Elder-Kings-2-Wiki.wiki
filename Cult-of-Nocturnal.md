@@ -1,5 +1,5 @@
 ## Description
-Devoted to their Prinve, the Nocturnal Cultists revere their Prince in the shadows, far from light and any image that could disrupt their communion with Nocturnal. Her cult is popular among thieves, but even honest members of society can be drawn to her worship.
+Devoted to their Prince, the Nocturnal Cultists revere their Prince in the shadows, far from light and any image that could disrupt their communion with Nocturnal. Her cult is popular among thieves, but even honest members of society can be drawn to her worship
 
 ## Tenets
 <table>
@@ -17,7 +17,6 @@ Devoted to their Prinve, the Nocturnal Cultists revere their Prince in the shado
       <br>Temple Buildings Construction Cost: -33%
       <br>Temple Holdings Construction Time: -33%
       <br>Temple Holdings Construction Cost: -33%
-
     </td>
   </tr>
   <tr>
