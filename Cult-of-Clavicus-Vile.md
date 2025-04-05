@@ -69,16 +69,14 @@ The Cult of Clavicus Vile worships the Master of Insidious Wishes, always seekin
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Greedy
-<br>&bull; Deceitful
-<br>&bull; Callous
-<br>&bull; Fortune Builder(or Higher)
-<br>&bull; Champion of Clavicus Vile
-### Sins
-&bull; Generous
-<br>&bull; Honest
-<br>&bull; Compassionate
+|Virtues|Sins|
+|----|----|
+|Greedy|Generous|
+|Deceitful|Honest|
+|Callous|Compassionate|
+|Fortune Builder(or Higher)||
+|Champion of Clavicus Vile||
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/f3060b51-8116-422d-bbef-f7b28a7986b3)
 
