@@ -91,20 +91,17 @@ Similarly to their Orcish cousins, Goblin tribes worship Muluk "the Blue God", a
 </table>
 
 ## Virtues & Sins
-### Virtues
-&bull; Wrathful
-<br>&bull; Brave
-<br>&bull; Vengeful
-<br>&bull; Wise Man
-<br>&bull; Champion of Malacath
-<br>&bull; Hale (or Greater)
-<br>&bull; Strong
-### Sins
-&bull; Deceitful
-<br>&bull; Craven
-<br>&bull; Forgiving
-<br>&bull; Delicate
-<br>&bull; Weak
+|Virtues|Sins|
+|---|---|
+|Wrathful|Deceitful|
+|Brave|Craven|
+|Vengeful|Forgiving|
+|Wise Man|Delicate|
+|Champion of Malacath|Weak|
+|Hale (or Greater)||
+|Strong||
+
+
 ## Holy Sites
 ![Holy Site Code of Malacath](https://github.com/user-attachments/assets/9cc0bc3c-ec19-4226-a59a-9f914af988ea)
 
