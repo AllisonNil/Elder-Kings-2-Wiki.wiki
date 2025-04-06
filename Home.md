@@ -1,6 +1,6 @@
 # Welcome to the Elder Kings 2 Wiki!
-This wiki is updated for version **0.13.2 'Warp in the West"**  
-Game Version: 1.10.2
+This wiki is updated for version **0.15.0 "Arnand the Fox"**  
+Game Version: 1.5.0
 
 Elder Kings website: https://elderkings.com/
 
