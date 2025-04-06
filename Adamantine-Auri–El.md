@@ -163,15 +163,15 @@ Born out of necessity due to the diverse population of High Rock, the adherents 
 
 
 ## Holy Sites
-![Bez tytułu](https://github.com/user-attachments/assets/4c37be56-31bb-458a-aaef-b0cda4fb3476)
 
+![Adamantine Auri-El](https://github.com/user-attachments/assets/8c1a87f0-5ccd-4a2d-815f-0af111fe98c1)
 <table>
   <tr>
     <th>Name</th>
     <th>Effects</th>
   </tr>
   <tr>
-    <th rowspan="2">Crystal-like-Law</td>
+    <th rowspan="2">1. Crystal-like-Law</td>
     <td>
       &bull; All Adamantines:
       <br>County Conversion Speed in Summerset Isles: +20%
@@ -181,7 +181,7 @@ Born out of necessity due to the diverse population of High Rock, the adherents 
   </tr>
   </tr>
   <tr>
-  <th rowspan="2">Ada-Mantia</td>
+  <th rowspan="2">2. Ada-Mantia</td>
     <td>
       &bull; All Adamantines:
       <br>County Converesion Speed in High Rock: +20%
@@ -193,7 +193,7 @@ Born out of necessity due to the diverse population of High Rock, the adherents 
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Glenumbra Moors</td>
+    <th rowspan="2">3. Glenumbra Moors</td>
     <td>
       &bull; All Adamantines:
       <br>Piety per Knight: +0.1/month
@@ -204,7 +204,7 @@ Born out of necessity due to the diverse population of High Rock, the adherents 
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Viridian Woods</td>
+    <th rowspan="2">4. Viridian Woods</td>
     <td>
       &bull; All Adamantines:
       <br> Different Culture Opinion: +5
@@ -215,7 +215,7 @@ Born out of necessity due to the diverse population of High Rock, the adherents 
 <tr>
   </tr>
   <tr>
-    <th rowspan="2">Dirennis</td>
+    <th rowspan="2">5. Dirennis</td>
     <td>
       &bull; All Adamantines:
       <br>Dynasty Opinion: +5
