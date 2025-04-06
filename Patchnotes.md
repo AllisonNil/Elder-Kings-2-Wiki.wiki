@@ -15,7 +15,9 @@
 
 ## Elder Kings II v.0.15.0 "Arnand the Fox" (March 22th, 2025)
 **New:**
-Government: 
+
+-Government: 
+
 * Added religious tolerance law for Administrative realms
 * Enabled co-emperors for Cyrodiil and Potentate, renamed co-emperor to High Chancellor
 * Added noble family titles for Chorak and Lex dynasties, made Potentate and Heartlands admin in history files
@@ -26,7 +28,9 @@ Government:
 * Autocracy government is now for the most part vanilla Clan, with tax but without house unity
 * Added two types of cultural tax types, Moonsugar for Khajiit and Bardmont Prefects for cultures with Imperial Legacy
 * Added icons to our governments
-Knahaten: 
+
+-Knahaten: 
+
 * Adds 1 Knahaten-related event to Black Marsh
 * Adds Altmeri Relief for Elsweyr eventline (4 events)
 * Adds 3 Knahaten-related events to Elsweyr, revolving around the Stricken
@@ -34,7 +38,9 @@ Knahaten:
 * Adds 2 Knahaten-related events to Hammerfell (Systres & Alikr)
 * Adds 2 Gwylim Broadcasts, one about a race dying from the Knahaten, another about the Knahaten leaving Elsweyr after prolonged infection
 * Knahaten Modifier Icon, added to some Knahaten related modifiers
-Magic: 
+
+-Magic: 
+
 * Adds the Study Self-Replication and Clone Myself decisions, allowing the creation of clones
 * Cloning is unlocked by the final Restoration lifestyle perk
 * Mage characters at game start will now start with half their magicka pool filled
@@ -48,12 +54,16 @@ Magic:
 * Added four new outcomes for the Experimentalist stress relief events
 * Added magic-focused Admin dynasty house specialization
 * Added icons explaining how magical ability unlocks various event options
-Legends: 
+
+-Legends: 
+
 * Added legends for forming important titles like Tamriel, Reach, Aldmeri Dominion etc
 * Added legends for following dynasties: Rielle, Deleyn, Nisewan, Brae, Camoran, Auriel, Xarxesar, Rilis, Phynastris, Syrabanis
 * Added holy legend for followers of Sixth House
 * Added holy legend for nedic-nordics with capital in Bangkorai region
-Valenwood:
+
+-Valenwood:
+
 * Added Axes Among the Woods core cultural tradition to Wood Orcs, replacing Practiced Pirates
 * Added Orc Headhunter MaA for Wood Orcs
 * Added The Bluff and Stronghold of Barkbite special buildings
@@ -61,7 +71,9 @@ Valenwood:
 * Added Pact Provisions building as replacement for Farms & Fields for Green Pact followers within Valenwood
 * Added starting event for Queen Nilwen of Eldenroot
 * Added seven new Special Buildings: Rootwater Grove, Woodheart Sewers, Velyn Lighthouse, Gil Var Delle Ruins, Starstone Lane, Arenthia Citadel, Redfur Trading Post
-Cyrodiil: 
+
+-Cyrodiil: 
+
 * Added nine new Special Buildings: Ontus Quarry, Weatherleah Hunting Lodge, Gottlesfont Priory, Skingrad Vineyards, Abbey Bazaar of Zenithar, Fort Redmane, Imperial Marketplace, Imperial Sewers, The Arboretum
 * Added new CB to dismantle the Bridges of Leyawiin, reworked related decisions some
 * Added new stages to Garlas Agea and Chapel of Arkay SBs
@@ -73,22 +85,30 @@ Redguards:
 * Added new Ra Gada pantheon for Ruptga faith, consisting of Ruptga, Morwha, Onsi, Diagna, Leki, HoonDing, Arkay, Kynareth and Zenithar
 * Added new tenet "Ancestral Starstones", used by Ruptga, Satakal, Yoku, Herd-Mother and Redguard Creed
 * Added Oracles of Tall Papa Head of Faith to Ruptga
-Culture: 
+
+-Culture:
+
 * Added new core cultural tradition to Balfieri, "Adamantine Stewards", Dremora, "Daedric Oath-bonds" and Alik'r "Air and Sand"
 * New cultural MaA for Goblins and Imga, they now follow the same setup as Khajiit and Argonians
 * New culture history loc for Corelanya
 * One new cultural name for Kothringi, new CNs for various Valenwood titles
-Faith: 
+
+-Faith: 
+
 * Added 22 unique formable holy orders
 * Added 16 generic names for Daedric holy orders
 * Added Ontus as new Holy Site for Iron Oaths
-Art:
+
+-Art:
+
 * Added holding illustrations for the Magyar Holding Set (used by Colovians), made by Scratch / MHG
 * New illustrations for Goblin MaA
 * Added new background illustration for Ashlanders
 * Becoming a lycan now gives light gold eyes and more body hair
 * Updated the visuals for vampiric eyes
-Coat of Arms:
+
+-Coat of Arms:
+
 * Added three designs for Ayleid CoA templates
 * Added three designs for Dwemer CoA templates
 * Added Nedic CoA variants for Horwalli and Kothringi
@@ -100,14 +120,18 @@ Coat of Arms:
 * Overhauled the random colors of Altmeri and Balfieri CoA templates / added two new possible background patterns for generated Altmer CoA
 * Added new title CoA for counties in Yokuda and Black Marsh, as well as certain baronies across Tamriel
 * Added new CoA templates for Hist holdings, Altmer baronies and Divines/Tribunal temples
-Events: 
+
+-Events: 
+
 * Added event chain for Cazuras, heir to the Potentate, to flee Cyrodiil as a LAAMP should the Potenate start losing their war with Attrebus
 * Added event chain depicting the Kvatch Bread Riots
 * 8 new travel events
 * 2 new murder events when targeting undead targets
 * Added ruler designer cultural revival event for Atmoran culture
 * Added ruler designer cultural revival events when starting as an adventurer
-Other:
+
+-Other:
+
 * Added ~30 LAAMPs at game start, spread across the 2E 440 and 450 dates
 * New travel Points of Interest for intrigue, magic and dark arts, reworked some existing PoIs to use these
 * Negative year dates now display ME (Merethic Era)
@@ -126,17 +150,24 @@ Other:
 * Edited some court position effects
 * Russian localization files updated
 * Various history additions
+
 **Changes:**
-Landless: 
+
+-Landless: 
+
 * Adapted the Crimeboss and Plunderer perk trees to work for adventuers
 * Allowed landless mages to cast spells
 * Removed our old "Abstain from Elections" decision, implemented the Gallivanter trait instead
 * Adventurer Contracts renamed to Quests
-Crisis Factions:
+
+-Crisis Factions:
+
 * Streamlined the design of the crisis factions down to a single crisis faction, just as how vanilla has one populist faction instead of a different one for each faith/culture combo
 * Added crisis faction subtypes for vampires, necromancers (replacing current undead faction), lycanthropes, daedra
 * Added game rules to control crisis factions
-Redguards:
+
+-Redguards:
+
 * Replaced Maritime Mercantilism and Quarrelsome traditions with Seafarers and Martial Admiration for Forebears
 * Replaced Dryland Dwellers, Quarrelsome and Staunch Traditionalists traditions with City Keepers, Seafarers and Ruling Caste for Crowns
 * Replaced Dryland Dwellers and Forebear core with City Keepers and Crown core for Abeceans
@@ -153,7 +184,9 @@ Redguards:
 * Various edits to faith localisation
 * Redguard Creed and Ruptga now have Heritage Identity instead of Cultural, Yoku gains Cultural Identity
 * Cut Leki's Blade Holy Site, added Sutch as HS to Redguard Creed, and Mount Hattu and Asil Yelir to Yoku
-Culture:
+
+-Culture:
+
 * Atmoran culture is now Migratory
 * AI rulers of dead cultures revivable by event who are setup using ruler designer will now always choose to revive their culture
 * Killed off a lot of Men-of-Kreath characters who were generated as part of Lamae Bal's court at game start. Gave Lamae a preset priest.
@@ -182,7 +215,9 @@ Culture:
 * Added modifiers to encourage AI to learn various languages
 * Bjoule now speak Bretic, not Old Bretic; Salaboiche now speak Bosmeris, not Altmeris; Cyroboice now speak Cyrodilic, not Bosmeris
 * Edited some cultural tradition setups
-Faith: 
+
+-Faith: 
+
 * Reviewed effects of 32 patron traits, increasing variety and balancing them better
 * Enabled clerical marriage for Two Moons, limited Mane marrying in a different way
 * High Velothi faith now use the Mummification burial doctrine
@@ -195,7 +230,9 @@ Faith:
 * Rewritten Nord Pantheon description
 * Reworked Dawn Court faith/god loc somewhat
 * Yokudan religion renamed to Spirits of Yokuda
-Magic: 
+
+-Magic: 
+
 * Mend Wound spell now heals both Brutally Mauled and the Infected Wound modifier
 * Mend Wound spell now cannot be cast if the target has no mendable wounds
 * Changed Fortify Walls spell into Fortify Buildings with more economic then martial effects
@@ -207,7 +244,9 @@ Magic:
 * Removed the mages/spellblades max size -2 innovations that were causing issues with hybrid cultures, and moved those MaA to cultural traditions instead
 * Arcane court type makes arcana education easier to access
 * The third Arcane Blood dynasty legacy perk now allows you to specialise your dynasty within a school of magic
-Other:
+
+-Other:
+
 * Reworked birthsign traits for greater variety and more interesting effects
 * Added Dwemer names for birthsigns
 * Furstock and birthsign traits will now be listed as such in their trait type
@@ -246,7 +285,9 @@ Other:
 * Rewritten some Important Character descriptions
 * Rewritten building descriptions for Mage Towers and various Special Buildings
 * Various history edits and changes
+
 **Fixes:**
+
 * Fixed some patron traits following inconsistent naming conventions
 * Added a race compatibility check to some effects that could generate spouses for barons and courtiers
 * Cut various commented out and unused code
@@ -261,7 +302,9 @@ Other:
 * Fixed "Integrate Systres" decision being available after forming the Kingdom of the Isles
 * Fixed various missing loc strings
 * Fixed assorted errors, typos and minor bugs
+
 **Known Issues:**
+
 * Some textures display incorrectly
 * Some tooltips are too large to click the button beneath them (Temporary fix: enable tooltip delay in settings)
 ___________
