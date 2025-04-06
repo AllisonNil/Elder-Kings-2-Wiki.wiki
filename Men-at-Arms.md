@@ -62,6 +62,8 @@ Summonable Men-at-Arms are primarily obtained by summoning them via magic, but t
 
 ### Cultural Men-at-Arms:
 
+Cultural Men-at-Arms are obtained by having the correct culture or regional innovations.
+
 * Armored Legionaries:
 
 * Akaviri Dragon Hunters:
@@ -92,6 +94,10 @@ Unlocked by the Chaurus Husbandry Cultural Tradition
 * Direnni Sorcerers:
 
 * Dunmer Oathmen:
+
+* Dwemer Arbalesters:
+
+* Dwemer Centurions:
 
 * Equestrian Brigades:
 
