@@ -1,4 +1,5 @@
 **Links to Changenotes:**
+* [Elder Kings II v.0.15.0 'Arnand the Fox'(March 22th, 2025)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v0150-arnand-the-foxmarch-22th-2025)
 * [Elder Kings II v.0.14a 'The Crimson Ship'(August 4th, 2024)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v014a-the-crimson-shipaugust-4th-2024)
 * [Elder Kings II v.0.14.0 'The Crimson Ship'(July 28th, 2024)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v0140-the-crimson-shipjuly-28th-2024)
 * [Elder Kings II v.0.13.3 'Warp in the West'(February 26th, 2024)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v0133-warp-in-the-westfebruary-26th-2024)
@@ -12,7 +13,7 @@
 * [Version: 0.11.1 "Topal the Pilot" (21/Feb/2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#version-0111-topal-the-pilot-21feb2023)
 * [Version: 0.11 "Topal the Pilot" (5/Feb/2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#version-011-topal-the-pilot-5feb2023)
 
-## Elder Kings II v.0.15.0 "Arnand the Fox"
+## Elder Kings II v.0.15.0 "Arnand the Fox" (March 22th, 2025)
 **New:**
 Government: 
 * Added religious tolerance law for Administrative realms
