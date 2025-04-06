@@ -164,7 +164,7 @@ Born out of necessity due to the diverse population of High Rock, the adherents 
 
 ## Holy Sites
 
-![Adamantine Auri-El](https://github.com/user-attachments/assets/8c1a87f0-5ccd-4a2d-815f-0af111fe98c1)
+[![Adamantine Auri-El](https://github.com/user-attachments/assets/8c1a87f0-5ccd-4a2d-815f-0af111fe98c1)](https://github.com/user-attachments/assets/8c1a87f0-5ccd-4a2d-815f-0af111fe98c1)
 <table>
   <tr>
     <th>Name</th>
