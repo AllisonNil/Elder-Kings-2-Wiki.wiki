@@ -1,4 +1,5 @@
 **Links to Changenotes:**
+* [Elder Kings II v.0.15.1 ' Arnand The Fox'(April 7th, 2025)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes/_edit#elder-kings-ii-v01501-arnand-the-fox-april-7th-2025)
 * [Elder Kings II v.0.15.0 'Arnand the Fox'(March 22th, 2025)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v0150-arnand-the-fox-march-22th-2025)
 * [Elder Kings II v.0.14a 'The Crimson Ship'(August 4th, 2024)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v014a-the-crimson-shipaugust-4th-2024)
 * [Elder Kings II v.0.14.0 'The Crimson Ship'(July 28th, 2024)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#elder-kings-ii-v0140-the-crimson-shipjuly-28th-2024)
@@ -12,6 +13,140 @@
 * [Version: 0.11.2 "Topal the Pilot" (25/Feb/2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#version-0112-topal-the-pilot-25feb2023)
 * [Version: 0.11.1 "Topal the Pilot" (21/Feb/2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#version-0111-topal-the-pilot-21feb2023)
 * [Version: 0.11 "Topal the Pilot" (5/Feb/2023)](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Patchnotes#version-011-topal-the-pilot-5feb2023)
+
+## Elder Kings II v.0.15.0.1 "Arnand the Fox" (April 7th, 2025)
+
+**New:**
+
+Partial integration of the Alternate Arms submod:
+
+* New CoA emblems for the Nords / Akaviri / Orcs / Goblins / Nedes / Ayleids
+* New coats of arms for Skyrim titles (county through empire)
+* New generated CoA designs for Nords, Akaviri, Orcs, and Goblins
+* Updated colors and emblems for CoA generation for Imperials, Nords, Reachmen, Akaviri, Orcs, and Goblins
+* Updated coats of arms for several dynasties, houses, and titles across Tamriel
+
+Other CoA: 
+
+* New dynamic coats of arms for the kingdom of the Reach and the duchy of Silgrad
+
+Other: 
+
+* New tradition for Etarani - "Children of the King"
+* Added a Challenge House Head interaction for cultures and faiths that can duel for title claims
+* Added a few new historic and mythological mount names
+* One travel event related to the skeever pet story
+* Added new EK specific "Difficulties" listed when selecting a character at game start (like "No player heir", "Cannot have children" etc from vanilla)
+* MVP Russian localization compatch to EK2 0.15.1
+* Added Russian translation to most of the travel events
+
+**Changes**
+
+Valenwood:
+
+* Renamed Boiche to Morathi, Cyroboiche to Cyrobosmer and Salaboiche to Salabosmer
+* Changed ethos for bosmer cultures. Morathi (old boiche) is now communal instead of spiritual, cyrobosmer is egalitarian instead of bellicose, etarani is communal instead of courtly
+* Removed boiche/morathi parent from all bosmer cultures. Added new culture history for all of them, now it links to heritage.
+* Reworked Salabosmer culture, removed pirate tradition, replaced it with urban and maritime traditions
+* Reworked Cyrobosmer culture, removed urban and maritime traditions, replaced with "swords for hire"
+* Removed ruling caste from Etarani (replaced with core) and cutthroat politics (also replaced with core). Added new tradition - state ransoms.
+* Cut Bosmer heritage text in half
+* Valenwood terrain can now build Forest Fort buildings instead of Watchtowers
+* Reduced faith hostility between faiths with the Aedra and Green Pact pantheons by 15
+* Green Pact followers will no longer get a bad nickname because of cannibalism
+
+Court Positions:
+
+* Added court position tasks to our court positions
+* Replaced the Instruct Court Mage interaction with a court position task
+* Clan Mother court position is now unlocked by simply being Khajiiti heritage, not by tradition
+* Court Mages, Royal Housecarls and Shadowscales are now considered powerful agents
+* Prettied up some court position requirements
+
+Legion: 
+
+* Vampires, lycans necromancers and undead can no longer join the Imperial Legion if the Legion holder sees them as criminals
+* Mindless characters such as undead can no longer join the Legion
+* Locked the Akolouthos (Grand Marshal in EK) court position behind the Imperial Legacy tradition
+
+Admin:
+
+* Gave Alinor Limited Administration bureaucracy law and War Declaration Restricted provincial war law, curbing their world conquest a bit
+* Prevented some cases of AI admin realms changing all of their vassals into admin gov, regardless of their old type
+* Blocked demanding military order, academy and hierocracy vassals to become admin
+
+Localisation:
+
+* Renamed "Orsimer" heritage to "Orcish"
+* Replaced most mentions of Orsimer with Orcs
+* New Orcish heritage text
+* New Mountain Orc text
+* Shortened Malapiit culture, Nord heritage and Argonian heritage descriptions
+* Renamed Nibenu namelist from "Old Nibenese" to "Nibenu"
+
+Other:
+
+* Restored the old vanilla way to display the final mastery perk of lifestyle trees. This makes it so EK magic lifestyles don't only display an empty trait instead of listing its effects
+* Added a character flag to select characters to prevent faith conversion
+* Disabled Deqhan (Decentralised Taxes) tax jurisdiction
+* Slighty nerfed the Staff of Worms buff for the Raise Undead Horde spell
+* Some discriminating nicknames will be handed out more sensibly
+* Moved the bonemiser nickname into the special necromancy nickname event
+* Fornication is no longer considered by the adultery crime doctrines
+* Equipping a dragon priest mask now makes you wear a hood
+* Trinimac faiths now dislike Lorkhan
+
+**Fixes:**
+
+* Fixed Blood Price event not wounding prisoners in some cases
+* Fixed Leki's Blade SB being completely unavailable due to no longer being a holy site. It is now valid for Yokudan religions
+* Fixed "low fertility" requirement in cloning decision requiring that you had less than 1000% fertility instead of 10%
+* Fixed inheritance of lifespan and other bloodline traits for clones
+* Fixed Secure the Heartlands decision also counting unlanded domiciles as holding land in the Heartlands
+* Fixed Khajiit II and Khajiit III ethnicities not being visible in Ruler Designer
+* Fixed Imga II and Imga I ethnicities being listed in the wrong order in Ruler Designer
+* Fixed Landless camps seeing a lot of succession types they cannot use anyway, which broke the GUI window
+* Fixed feudal, autocratic and admin gov not being able to hold Hist holdings
+* Courtiers granted Hist holdings will now become theocracies
+* Baron tier vassals holdings Hist holdings will now properly be theocracy gov
+* Fixed event chain to become a necromancer not working for landless characters
+* Fixed characters with infamous traits (vampire, lycan, etc.) sometime being unable to host grand activities
+* Fixed the AI casting "Burden" as a benevolent spell
+* Fixed Akolouthos (Grand Marshal) spawning Tsaesci culture Legionaires
+* Fixed Repurpose Knowledge decision being available when busy
+* Fixed Repurpose Knowledge decision not accounting for Wanderer lifestyle
+* Fixed Seize Realm scheme not working against autocratic realms
+* Fixed AI Conquerors being very unlikely to spawn (edits to their frequency/distribution in EK pending player feedback)
+* Fixed Glacial Tundra terrain not having any valid fort level building
+* Fixed game start event for Ruler Designer Dwemer not reviving them when starting as landed
+* Fixed applying Cultural or Religious rights for non-feudal vassals having no effect
+* Fixed some issues where various governments couldn't gain cultural or religious protection when swearing fealty
+* Fixed some issues with skeleton models
+* Fixed a texture issue with fur loincloth clothing used by goblins, wood elves and argonians
+* Fixed said contract rights not being visible when interacting with republic and theocracy vassals
+* Fixed Green Pact being able to build Forestry buildings after all
+* Plugged our AI war values into admin cbs
+* Fixed Coin and Sword tradition not being visible in the core traditions list
+* Fixed many decisions being unavailable for admin gov
+* Added new trigger for Cyrodilic empire, consisting out of e_tamriel, e_cyrodilic_potentate and e_cyrodiil. Previously some places were missing e_tamriel
+* Fixed missing pavillion art for Ilniviri and Westholder laamps
+* Fixed travel events being stuck for 90 days in multiplayer
+* Corrected governments in bookmarks
+* Fixed county level academies not using the academy banner shape
+* Disabled events with islamic references (e.g. vassal flogging)
+* Removed islamic references in sinful tax collector event (inshallah)
+* Fixed broken "Coldwind" mount name
+* Fixed pet skeever modifiers not being properly removed
+* Fixed a message claiming that a camp follower gained a new nickname when in fact they did not
+* Fixed the secret lycan laamp starting without a lycan secret
+* Alik'r Desert (vanilla Sahara) modifiers should now be applied to the whole desert, not only to the coastal regions
+* Fixed some missing or faulty localisation
+
+**Known Issues:**
+
+* Some textures display incorrectly
+* Some tooltips are too large to click the button beneath them (Temporary fix: enable tooltip delay in settings)
+* White Gold court appears when it shouldn't
 
 ## Elder Kings II v.0.15.0 "Arnand the Fox" (March 22th, 2025)
 **New:**
