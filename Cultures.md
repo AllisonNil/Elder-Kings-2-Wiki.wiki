@@ -7,9 +7,7 @@ See the official [Crusader Kings III Community Wiki](https://ck3.paradoxwikis.co
 
 # List of Cultures
 ### Aldmeri
-The Aldmer are special amongst children of the Ehlnofey, always striving to reclaim the splendour of lost times. Settling Summerset Isles during the Merethic Era, they gradually spread across the archipelago starting with Firsthold on Auridon. Many dissidents arose from their ranks to set sail on the mainland. The Corelanya sought their fate in nearby Hegathe while the Chimer journeyed as far east as Resdayn. Later even, the Direnni clan moved to Balfiera.
-
-Summerset's remaining population—now called Altmer—developed a highly stratified society. Apraxic outcasts suffer banishment for breaking social norms. The Altmer are very self-centered, with Auridon being more amenable to outsiders while Alinor is their closed-off heartland. In contrast, High Rock's Balfieri are more open-minded, even connecting with outside nobility through marriage: something utterly abhorrent in ancestral Summerset.
+The tall and light-skinned High Elves hail from the Summerset Isles. Forever mourning their lost Aldmeris, they consider themselves direct descendants of the Gods who created this world and strive to honor them with their every action. This devotion to their ancestors has led them to develop a very constrained society, but one in which every Altmer is considered divine. Those not of their tribe, however, are less fortunate and are referred to as 'lesser races.'
 
 * [Alinori](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Alinori)
 * [Auridoni](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Auridoni)
@@ -17,11 +15,7 @@ Summerset's remaining population—now called Altmer—developed a highly strati
 * [Corelanya](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Corelanya)
 
 ### Argonian
-The Saxhleel — 'People of the Root in Jel' — colloquially called Argonians, are reptilian Beastfolk native to Argonia in southeastern Tamriel. Several disparate tribes inhabit the treacherous marshlands including the Naga, Hleel, Paatru and others, farming and hunting to make a living.
-
-Prior to the first_era, the old Saxhleel civilization was urbanized to the point of erecting monumental stone pyramids called Xanmeers. But some time during the First Era, the Xanmeer civilization collapsed following the mysterious 'Duskfall'. The Hist trees foresaw the disaster and sheltered Saxhleel tribes ensuring the steady rise of Hist worship and a simpler subsistence lifestyle in most communities.
-
-The trees maintain a symbiotic relationship with their caretaker tribe: Tree-Minders ensure daily care of the Hist tree, whilst Hist trees enable eggs to hatch and newborns to consume its Sap, assuming humanoid form."
+The Argonians of Black Marsh are a race in many forms, some lizardlike, and others serpentine. In their own language, they are the Saxhleel — people of the roots — as they are guided in all things by the roots of the Hist. Every tribe lives among these thinking trees, who are their patrons and leaders. Thanks to the Hist, Argonians thrive in the marshes as nobody else can — but without these revered trees, all other lands are alien wastes, fit only for the most daring and detached.
 
 * [Hleel](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Hleel)
 * [Naga](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Naga)
@@ -32,7 +26,7 @@ The trees maintain a symbiotic relationship with their caretaker tribe: Tree-Min
 * [Hapsleet](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Hapsleet)
 
 ### Atmoran
-A fierce and war-like culture, the Nords are the descendants of the last Atmoran settlers of Skyrim. They first arrived under the command of Ysgramor, and although relations with the local Falmer were initially peaceful, the Nords came to conquer all of Skyrim following the destruction of Saarthal, their first city, at the hands of the Snow Elves. They are hardy and resilient people, and are held among the most respected warriors and soldiers in all of Tamriel. The Nords see themselves as eternal outsiders and invaders, and even when they conquer and rule another people, they rarely feel kinship with them.
+A fierce and warlike culture, the Nords are the descendants of the last Atmoran settlers of Skyrim. They first arrived under the command of Ysgramor and came to conquer all of Skyrim. They are hardy and resilient people, and approach every endeavour with elemental violence. The Nords see themselves as eternal outsiders and invaders, and even when they conquer and rule another people, they rarely feel kinship with them.
 
 * [Atmoran](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Atmoran)
 * [Skaal](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Skaal)
@@ -50,8 +44,6 @@ The Ayleids — also known as Saliache, Wild Elves, and Heartland High Elves —
 
 ### Bosmeri
 The Bosmer are a race of Elven clan-folk of Valenwood, a forested province in southwestern Tamriel. In the Dawn Era, Y'ffre shaped them out of the primordial Ooze in exchange for abiding by the Green Pact, a prescription that forbids harming any plant life within Valenwood and advocates a strictly carnivorous diet. Typical Bosmer are short, tanned Mer and may sport horns, flat pupils or eerie pitch black eyes. These expert bowmen coalesce in tight-knit clans, hardened by the trials of nature and internecine warfare.
-
-The Merethic Era came to an end when Eplear Camoran united the Province under a single rule, a feat which can be considered the zenith of Bosmer history. Valenwood was eventually conquered by the Reman Empire in the Late First Era, causing some to forsake tradition in favour of Altmer or Cyrodilic customs. Albeit weakened, the Camoran clansfolk still ruled vast swathes of land well into the Second Era, squabbling to reclaim the mantle of Hart-King during the Interregnum.
 
 * [Boiche](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Boiche)
 * [Salaboiche](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Salaboiche)
@@ -105,9 +97,7 @@ Dremora clans enforce a strict hierarchy, held together by oaths of loyalty alon
 * [Dremora](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Dremora)
 
 ### Dunmeri
-The ash-skinned, red-eyed Dunmer hail from Morrowind, a grim land in the northeast of Tamriel. Their ancestors, - the Chimers - were cursed following the Battle of Red Mountain. Since then, most of the Dunmer have lived under the Great House Council, overseen by the Tribunal Temple. Yet, the Ashlanders cling to the old Velothi pantheon and denounce the ALMSIVI as false gods and betrayers.
-
-During the Second Era, Morrowind is turned inwards and hasn't felt the collapse of the Potentate as strongly as others. The Great Houses stay strong with the backing of the Living Gods but their designs are mysterious and minor houses could upset the status quo if they ride the winds of change.
+The ashen-skinned, red-eyed Dark Elves hail from grim Morrowind in the east of Tamriel. After the Battle of Red Mountain in 1E 700, their Chimeri ancestors were changed, becoming the Dunmer of today. They have long lived under the Great Houses and Tribunal Temple, or in Ashlander clans clinging to the old Velothi pantheon.
 
 * [Gah-Julani](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Gah–Julani)
 * [Armun-Ani](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Armun–Ani)
@@ -202,10 +192,8 @@ While many of their cultures are extinct or near to it, an aspiring ruler could 
 * [Orma](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Orma)
 * [Yespest](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Yespest)
 
-### Orsimeri
-The Orsimer “Pariah Folk”, more often known as Orcs, are tusked, green-skinned humanoids with an autarkic culture centered around the stronghold, the principal political unit they form.
-
-The most popular origin story is that, when their patron God Trinimac was cursed and corrupted into Malacath. This twisted the Orsimer physical form into the one they have today. This is however called into question as some traces of Orcs predate said event.
+### Orcish
+The Orcs are a green-skinned and tusked race. Scattered across Tamriel, thriving mostly in stark mountains and harsh terrain, they are united by their respect for strength — for which they are recognised across Tamriel as soldiers and smiths — and their distrust for outsiders. Beyond this, few orcish settlements are the same as others. Some orcs are mobile, and others settled; some live in large cities and fortifications, and others in strongholds with their clans.
 
 * [Mountain Orc](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Mountain-Orc)
 * [Iron Orc](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Iron-Orc)
@@ -220,7 +208,7 @@ The lush emerald valleys of Akavir are home to the Tsaesci, whose bloodline orig
 * [Rim-Man](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Rim–Man)
 
 ### Yokudan
-The Yokudans are dark-skinned, wiry-haired humans native to the western continent of Yokuda, across the Eltheric Ocean. A rogue group of Ansei used forbidden Sword-Singing techniques to sink Yokuda beneath the waves in the Early First Era. This event forced many of them into a bloody and ruthless migration to Tamriel, in the lands that are now called Hammerfell. Yokudans from Tamriel are known as Redguards, a term coined after the infamous Ra Gada or 'warrior waves'.
+The Yokudans are dark-skinned, wiry-haired humans native to the western continent of Yokuda, across the Eltheric Ocean. In the Early First Era Yokuda was destroyed as a conclusion of a long series of civil wars, though some scholars dispute it and blame its destruction on natural catastrophic quakes. This event forced many of them into a bloody and ruthless migration to Tamriel, in the lands that are now called Hammerfell. Descendants of Yokudans in Tamriel are known as Redguards, a term coined after the infamous Ra Gada, or 'warrior waves'.
 
 * [Yokudan](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Yokudan)
 * [Forebear](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Forebear)
