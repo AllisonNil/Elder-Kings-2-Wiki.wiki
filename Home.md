@@ -1,6 +1,6 @@
 # Welcome to the Elder Kings 2 Wiki!
-This wiki is updated for version **0.15.0 "Arnand the Fox"**  
-Game Version: 1.5.0
+This wiki is updated for version **0.15.1 "Arnand the Fox"**  
+Game Version: 1.5.2
 
 Elder Kings website: https://elderkings.com/
 
