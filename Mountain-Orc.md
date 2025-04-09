@@ -1,7 +1,5 @@
 ## Description
-"The Orsimer are among the most recluse and universally marginalized people on the continent, second only to the Goblin-Ken. Thus, they developed an autarkic culture centered around strongholds, their main sociopolitical unit, mostly isolated from the larger Tamrielic society. Orsimer dissatisfied with the oppressive and conservative stronghold lifestyle usually venture out into the world to live a different life.
-<p>
-<p>The most popular origin story of Orcs states that when their patron god, Trinimac, was cursed and corrupted into Malacath. This twisted the Orsimer physical form into the one they have today."
+"The mountain orcs have long dwelt on Tamriel's peaks and slopes, secluded by choice and prejudice. Bitterness breeds isolation, and isolation bitterness: the orcs have found their patron in the Pariah Prince Malacath. He has guided many orcish clans into nomadic bands and wilderness strongholds; but the call of the city led many away to the free city of Orsinium, the orcish city which still lives on in orcish dreams."
 <p>
 <img src="https://i.imgur.com/wpVr82s.png" width=33%>
 
