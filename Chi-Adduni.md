@@ -1,4 +1,4 @@
 ## Description
-"The Mage-Lords that settled the lands beyond the Chi-lani came late into the fold of Resdayn, and long endured with their own traditions and sometimes bizarre customs. Refusing to part with meritocratic rule by the strongest mages, the tower-building sages eventually formed House Telvanni, which joined the other Dunmeri Houses under several provisions and exemptions. Even now, the Dunmer of the north-east are a curious lot, prone to paranoia and almost eremitical bouts of secretiveness, exotic and unknown even to their fellow elves, and laissez-faire with regards to cultural norms sacred to their kin."
+"The eclectic and sometimes bizarre Chi-Adduni are the Dark Elves of Morrowind's eastern peninsula, where they still practice obscure customs protected by ancient rights and oaths. While many are formally affiliated with Great House Telvanni, many more are secretive and jealous, unknown and exotic even to their fellow Elves. Their strange towers still reflect the rule by strength of the ancient Mage-Lords who brought the Chi-Adduni into Resdayn's fold."
 
 <img src="https://i.imgur.com/F3ajPuK.png" width=33%>
