@@ -105,6 +105,10 @@ Unlocked by the Chaurus Husbandry Cultural Tradition
 
 * Housecarls: 
 
+* Illic Companies: 
+
+Unlocked by the Cultural Enterprising Merchant-Lords Tradition 
+
 * Imga Frenzied:
 
 * Imga Shamans:
@@ -138,7 +142,20 @@ Unlocked by the Pale Shamans Cultural Tradition
 
 Unlocked by the Histskin Cultural Tradition 
 
+* Saxhleel Haj-Ra:
+
+Unlocked by the Histskin Cultural Tradition 
+
+* Soul Trappers:
+
+Unlocked by the Walk-Worm trails Cultural Tradition 
+
 * Summerset Justiciars:
+
+
+* Walk-Worm Cavalry:
+
+Unlocked by the Walk-Worm trails Cultural Tradition 
 
 * War Mammoths:
 
