@@ -1,4 +1,4 @@
 ## Description
-"Representing perhaps the most orthodox among the people of the Great Houses, though not necessarily the most traditional, the Chuzei are those among the Dunmer whose lives and fates are most closely aligned with the Tribunal Temple, and whose culture is downstream from its teachings and institutions. The Chuzei are descended from the subjects of the first Dunmeri kings of Mournhold, and are now overwhelmingly oathmen to House Indoril, as they once swore fealty to Indoril kings. Still others call none their masters but the Tribunal themselves, and live entirely within the confines of the Temple."
+"The Chuzei of central Morrowind are Dark Elves who have long been at the forefront of their people's beliefs: first, the teachings of Veloth; and later the Tribunal's. As a result, they are perhaps the most orthodox of the people of the Great Houses, embodying the virtues of generosity and serenity. From this position, they have developed the complex religious bureaucracy of the Tribunal Temple and House Indoril, and, through them, leadership of Resdayn."
 
 <img src="https://i.imgur.com/ZkXJQxd.png" width=33%>
