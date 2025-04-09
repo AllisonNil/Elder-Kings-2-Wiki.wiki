@@ -1,4 +1,4 @@
 ## Description
-"Possessed of a strong entrepreneurial spirit, the Armun-Ani are the stewards of Morrowind's trade networks, both the domestic routes and the few, tightly controlled mercantile relations with outlanders. Native to the fertile and well-watered southwest, the Armun-Ani have expanded their influence east into the Stonefalls, where their cities now serve as markets that ply the wealth of their ancestral lands. House Hlaalu acts as the patron to nearly all families of note among this people, but in Stonefalls, there are those who have cast their lot with the Indoril."
+"The Armun-Ani, with their strong entrepeneurial spirit, are the stewards of Morrowind's trade networks, both within and without. Armun-Ani clans are historically loyal to House Hlaalu, and their cities have been the thriving marketplaces of Morrowind."
 
 <img src="https://i.imgur.com/o2a3qsh.png" width=33%>
