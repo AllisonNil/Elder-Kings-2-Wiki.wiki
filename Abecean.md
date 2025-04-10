@@ -1,4 +1,4 @@
 ## Description
-"The Redguard marines of the Abecean Sea staff lucrative pirate vessels and trading ships. Their sea-oriented lifestyle fosters a naval prowess few can match in Tamriel. Their interests being primarily at sea, they divest their attention from the caste-based quarrels of other Redguards."
+"The Redguards of the Abecean are accomplished mariners, sailing trade missions and pirate ships alike. Adventurous even among their peers, their coastal lifestyles foster naval prowess that few can match. Despite their cultural affinity with the mainland Crowns of Hammerfell, their interests are primarily on the waves where they fight, trade with, and meet many peoples of Tamriel and the world. Their great ports of Stros M'Kai and Hew's Bane have seen many foreign faces and heard many foreign tongues, drawn in equal parts by commerce and plunder."
 
 <img src="https://i.imgur.com/dA83GZ2.png" width=33%>
