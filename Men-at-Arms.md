@@ -60,6 +60,42 @@ Summonable Men-at-Arms are primarily obtained by summoning them via magic, but t
 
 (summon able after a character unlocks the master Necromancy perk)
 
+* Undead Dragon (Thurvokhan):
+
+1. Category: Dragons 
+2. Soldiers: 10
+3. Damage: 1500
+4. Toughness: 3525
+5. Pursuit: 250
+6. Screen: 250
+7. Siege Progress: 0.5/Day
+8. Max Fort Level: 
+9. Counters Skirmishers 
+10. Counters Heavy Infantry
+11. Counters Light Cavalry 
+12. Counters Heavy Calvary
+
+(Summonable if you are a necromancer holding fang lair)
+
+### Faith Men-at-Arms:
+
+Faith Men-at-Arms are obtained by having the correct faith. (ex. dragon cult for dragons)
+
+* Dragons:
+
+1. Category: Dragons 
+2. Soldiers: 10
+3. Damage: 2000
+4. Toughness: 2000
+5. Pursuit: 500
+6. Screen: 0
+7. Siege Progress: 1.0/Day
+8. Max Fort Level: 
+9. Counters Skirmishers 
+10. Counters Heavy Infantry
+11. Counters Light Cavalry 
+12. Counters Heavy Calvary 
+
 ### Cultural Men-at-Arms:
 
 Cultural Men-at-Arms are obtained by having the correct culture or regional innovations.
