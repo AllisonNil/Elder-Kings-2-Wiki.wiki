@@ -112,9 +112,7 @@ The ancient contraptions have now been restored; the glow of Welkynd stones illu
  # Great Chapel of Shezarr
 "Great Chapel of Shezarr"
 "A prominent site of worship for the 'Missing God', the Great Chapel of Shezarr is unusually austere compared to its sister temples. This deliberate frugality covers the influx of wealth channelled through the Chapel. The priesthood of Shezarr tends to the temple first and foremost before using most of their resources to maintain a widespread information network. If a priest, prelate or lay initiate hears anything of strategic value, chances are the Chapel of Shezarr will get their hands on that information and sell it for the right price. A savvy patron could exert influence in the opposite way, to keep information from leaking."
- building_great_chapel_shezarr_01:0 "$building_type_great_chapel_shezarr_01$"
- building_great_chapel_shezarr_01_desc:0 "$building_type_great_chapel_shezarr_01_desc$"
- shezarr_or_cyrodiilic_cult:0 "Holder faith must have Compedium Shezar!, Shor, Lorkhan, Sep or the Cult of the Missing in its pantheon, or be a Cyrodiilic Cult."
+"Holder faith must have Compedium Shezar!, Shor, Lorkhan, Sep or the Cult of the Missing in its pantheon, or be a Cyrodiilic Cult."
  
  # Great Chapel of Julianos
 "Great Chapel of Julianos"
@@ -260,36 +258,48 @@ After the Iron Orcs captured this place, they declared an end to the destruction
  # Rimmen Necropolis
 "Rimmen Necropolis"
  "One cannot speak of Anequina history without speaking of Darloc 'the Golden Beast' Brae, founder a sprawling empire south of Gorieus' Alessian Empire. But no matter how restless and driven people are, they must shed this mortal coil and pass on. To this end, the imposing necropolis memoliarizes King Darloc and all the ferocious cats who made up the ranks of his army."
+
 "Rimmen Necropolis"(Defiled)"
  "One cannot speak of Anequina history without speaking of Darloc 'the Golden Beast' Brae, founder a sprawling empire south of Gorieus' Alessian Empire. But no matter how restless and driven people are, they must shed this mortal coil and pass on. To this end, the imposing necropolis memoliarizes King Darloc and all the ferocious cats who made up the ranks of his army. Angry spirits are now haunting the desert as the Necropolis has been defiled by foul necromancy, and the Golden Beasts army is forced to march once again."
- building_rimmen_necropolis_02:1 "$building_type_rimmen_necropolis_01$"
+
+"Rimmen Necropolis"(Defiled)"
  "One cannot speak of Anequina history without speaking of Darloc 'the Golden Beast' Brae, founder a sprawling empire south of Gorieus' Alessian Empire. But no matter how restless and driven people are, they must shed this mortal coil and pass on. To this end, the imposing necropolis memoliarizes King Darloc and all the ferocious cats who made up the ranks of his army. Erected within the remote desert, it still remains a place of great importance as many famous manes have chosen to be laid to rest here themselves."
 
  # Predator Mesa
 
 Predator Mesa"
- building_type_predator_mesa_01_desc:1 "Existing since time immemorial, Predator Mesa is a site for Khajiiti hunters to test their skills against the region's wildlife. Those lucky enough to survive are said to be favored by the Hungry Cat himself."
+
+"Existing since time immemorial, Predator Mesa is a site for Khajiiti hunters to test their skills against the region's wildlife. Those lucky enough to survive are said to be favored by the Hungry Cat himself."
 "Holder faith must consider it a holy site or have Hircine in its pantheon"
 
  # Sunspire Temple
+
 "Sunspire Temple"
+
 "Back in the first era, the Khajiit were nearly annihilated by Pelinal, lost in the throes of violent madness. Alkosh's intervention saved the survivors on the Sunspire, and since then the mountain has been holy to the catfolk. The spire that gives its name to the place is among the highest houses of worship in Elsweyr, and Sunspire Temple is of special importance to every Khajiit in Anequina."
+
 "Sunspire Temple (Neglected)"
+
 "Back in the first era, the Khajiit were nearly annihilated by Pelinal, lost in the throes of violent madness. Alkosh's intervention saved the survivors on the Sunspire, and since then the mountain has been holy to the catfolk. The spire that gives its name to the place is among the highest houses of worship in Elsweyr, and Sunspire Temple is of special importance to every Khajiit in Anequina. The many stoneworks and towers of ancient Khajiit craftsmanship that occupy the grounds are now slowly withering away. The few remaining monks strive to prevent their temple from falling into disrepair, but their numbers are also dwindling. This proud monument to Alkosh may become nothing more than a ruin in the coming centuries if things continue this way."
+
 "Sunspire Temple"
+
 "Back in the first era, the Khajiit were nearly annihilated by Pelinal, lost in the throes of violent madness. Alkosh's intervention saved the survivors on the Sunspire, and since then the mountain has been holy to the catfolk. The spire that gives its name to the place is among the highest houses of worship in Elsweyr, and Sunspire Temple is of special importance to every Khajiit in Anequina. But while the massive complex has profited for generations from offerings and patrons to glorify Alkosh, it is now on the step of decline. Since the Riddle'Thar took Alkosh's place as the highest of Khajiiti deities, the flow of pilgrims has ebbed down, and additional funding is needed to keep this temple in pristine condition."
 
  # Hidden Moon Crypts
+
 "Hidden Moon Crypts"
+
 "Unfortunate burial place of Azurite templars, the Order of the Hidden Moon once stood where the Crypts are. Due to the treason of Arum-Khal their ranks were decimated and their teachings lost within the main Khajiit religious discourse.Despite their fall, the Hidden Moon Crypts remain in relatively good condition and stand vigil over the land, and hopefully, the souls of the departed."
+
 "Hidden Moon Crypts(Defiled)"
+
 "Unfortunate burial place of Azurite templars, the Order of the Hidden Moon once stood where the Crypts are. Due to the treason of Arum-Khal their ranks were decimated and their teachings lost within the main Khajiit religious discourse.Despite their fall, the Hidden Moon Crypts remain in relatively good condition and stand vigil over the land, and hopefully, the souls of the departed." The vigil of the Order of the Hidden Moon over the land and the souls of the departed has ended. The remaining ghosts of adepts, subjugated by the not-benevolent necromancy, now serve a far darker purpose; soon the only remaining legacy of the order will be revealing all of its secrets to those who did not use necromancy for good.""
- building_hidden_moon_crypts_02:1 "$building_type_hidden_moon_crypts_01$"
- building_hidden_moon_crypts_02_desc:1 "$building_type_hidden_moon_crypts_01_desc$"
+
 
  # Archive Vaults of Corinthe
- building_type_corinthe_archive_01:0 "Archives Vaults of Corinthe"
- building_type_corinthe_archive_01_desc:0 "Impressive repositories of books, scrolls, parchments, letters and other records can be found all over Corinthe; Following the destruction of the original Grand Archive back in 1E 463, the local notables scrambled to restore the institution with surviving works alongside some additions. But the demise of the Grand Archive made recreating a single, vulnerable building a going concern. Fortunately, one merchant suggested adopting the system of the Anequinan monarchy—decentralized vaults with redundant stocks—at a smaller scale. And so began the Corinthian tradition of hoarding all manners of artifacts and literature. When affluent families marry their youths, books are exchanged and upon succeeding as clan chief, one must swear to protect and enrich the family collection."
+" Archives Vaults of Corinthe"
+"Impressive repositories of books, scrolls, parchments, letters and other records can be found all over Corinthe; Following the destruction of the original Grand Archive back in 1E 463, the local notables scrambled to restore the institution with surviving works alongside some additions. But the demise of the Grand Archive made recreating a single, vulnerable building a going concern. Fortunately, one merchant suggested adopting the system of the Anequinan monarchy—decentralized vaults with redundant stocks—at a smaller scale. And so began the Corinthian tradition of hoarding all manners of artifacts and literature. When affluent families marry their youths, books are exchanged and upon succeeding as clan chief, one must swear to protect and enrich the family collection."
  
  # Pridehome Temple
 "Pridehome Temple"
@@ -302,229 +312,335 @@ Predator Mesa"
 
 
  # Halls of the Highmane
+
 "Halls of the Highmane"
+
 Trial grounds for the Pride of Alkosh have existed for ages untold, but the Halls of the Highmane stand out for their dedication to a single, truly Forgotten Mane. When they enter these halls, the novice walk in the footsteps of uncountable Forgotten Manes.Their strength and character will be assessed by the exotic trials left by the founder of the Halls. Those found lacking are either turned down or moulded so that they may best serve Elsweyr. Passing the trials of the Highmane with flying colors often marked the debut of prominent figures within the Pride of Alkosh."
 
  # Senchal Palace
+
 "Senchal Palace"
+
 "Embellished by wares from across seas, Senchal Palace stands for all the great and worse of its town; Opulence, guile and and thrift are carved into its foundations. Several rulers arose from the native merchant oligarchy while even the potentate elected to rule from within these walls.Hence the Palace is more baroque meeting hall than grim stronghold, and its layout has plenty of room for fountains, gardens and lanterns to the delight of all authorized to walk the grounds. Generations of funding and rich history have made the Palace one of the most refined landmarks in all Southern Tamriel."
 
 "Senchal Palace"(Scorched)"
+
 "Ravaged by the terrible fire ignited in a desperate hope to burn away the deadly grip of the Knahaten Flu, the palace that once symbolized prosperity and influence is now nothing more than a smoldering ruin. Root-blackened statues and a few crumbling walls are all that remain, and no one visiting this place could imagine that it was once the jewel of southern Elsweyr."
+
 "Senchal Palace"(Rebuilt)"
+
  "Rebuilt from ashes and ruins, the Senchal Palace stands as a testament to the resilience of this city and its inhabitants. Its builders certainly tried to recapture the opulence and extravagant luxury of its predecessor. While some may say that this was not fully achieved, it is nevertheless a seat worthy of hosting even the wealthiest and mightiest rulers of Elsweyr. For those who have never seen the old palace, it is still breathtaking in its display of beauty and architectural marvels. Additionally, it was constructed to be more sturdy and defensive this time, in the hope of withstanding any future turmoil."
 
  # Lucky Cat's Port
+
 "Lucky Cat's Port"
+
 "Senchal boasts one of the largest ports in southern Tamriel, and arguably the most lively of them all. Taverns, markets, skooma dens, brothels, and countless other businesses—both legal and illegal—thrive near the waterways. The lords of Senchal certainly struggle at times to keep all this under control, but they don't really need to. In fact, the Lucky Cat's Port thrives best when left alone, and as long as the coins keep flowing, guards and harbormasters are likely to turn a blind eye to everything going on in there."
 
 "Lucky Cat's Port"(Ravaged)"
+
 "The Lucky Cat's Port has always been a hotbed of rampant criminal activity, but the arrival of the Knahaten Flu turned it into uncontrollable chaos. Corruption, thievery, and murder run rampant, creating a lawless realm where only the strong survive and the word of Senchal's ruler goes unheard, even more then in the past."
+
 "Lucky Cat's Port"(Restored)"
+
  "With great effort, order has finally been restored in the Lucky Cat's Port, making it once again a safe haven for ships from all over Tamriel. However, the rulers of Senchal have taken a lesson from the past. No longer are the waterways and their quarters allowed to operate unchecked. The streets and the businesses conducted there are now closely monitored and securely guarded to ensure that the chaos that led to the Great Scorch never returns to Senchal."
 
  # White Walls of Alabaster
+
 "White Walls of Alabaster"
+
 "The famous White Walls of Alabaster, formed by two rings, one around the hilltop castle district and the other around the entire city, shine like a beacon by day and glitter by night. As such, the city's actual lighthouse is rarely used, only in harsher weather conditions. Although the walls are primarily made of the soft stone of the same name, alabaster, they have protected the city for millennia - and may never have seen an actual siege, if the city's chronicles are anything to go by."
 
 
  # Potentate's Retreat
+
 Potentate's Retreat"
+
 "When the potentate wasn't an 'honored guest' of the Senchal royals, he would reside in this villa at the southern tip of the Quin'rawl Peninsula. It appears as a rock-hewn Khajiiti manor, but with a prominent Imperial Diamond latched on the wooden door. According to records, the Potentate often felt more at ease within the Retreat: within bustling Senchal he stayed more guest than resident, despite absolute power. From there, he could freely organize audiences with less pomp than his dignity required at Senchal Palace, or start one of the legendary hunting parties this placw as truly famous for."
 
  # Tonenaka Shrine
+
 "Tonenaka Shrine"
+
 "Consecrated by fleeing Ilniviri, the Tonenaka Shrine is a nexus of Rimmen past and present history; A Khajiit city with a significant Cyrodiilic component and now Tsaesci settlers. Workers from throughout Elsweyr and beyond flocked to work on the centerpiece: ten thousand stone statuettes, who adorn the masonry work. Some say they honor the innumerable fallen of the chaotic post-#LORE [compendium_potentate]#! period, in particular the trek to Rimmen. None knows for certain, as the five surviving patrons of the project entered the shrine alone and sealed it with wards of magic. As such only the outside has seen restoration work. Petitioners must do with the courtyard of the temple complex."
 
  # Orchaj Bazaar
+
 "Orchaj Bazaar"
+
 "The kingdom of Orchaj has always been the economic powerhouse of Elsweyr, and this is nowhere more evident than in its grand bazaar, the largest and most magnificent in the entire region. Arranged in concentric circles around a vast central plaza, the bazaar epitomizes Orchaj's thriving commerce.Stalls stretch like a sea of colorful canopies, offering an extraordinary variety of goods. Traders from far and wide flock to this vibrant market—not only Khajiit but also merchants from all corners of Tamriel. Colovian wine, Valenwood leather, and Black Marsh pottery - there is nothing that cannot be found in this place."
 
 "Orchaj Bazaar"(Plagueridden)"
+
  building_orcrest_bazaar_02_desc:1 "Downtrodden by the devastating Knahaten Flu, the once lively bazaar is now a place of death, decay, and growing unrest. Carrion feeders have descended from the nearby canyons in droves, drawn by the mounting corpses, and their dominion over this place is only contested by plague cultists and gangs of roaming cannibals."
 "Orchaj Bazaar"Restored)"
 "The Knahaten Flu took a terrible toll on this city, but at least some of its consequences are finally being overcome. The great bazaar of Orchaj is once again open to welcome traders from near and far. However, the devastation of the plague has left its mark. While still impressive in size, this bazaar will probably never be as full and lively as it was in its best days."
 
  # Rithana-di-Renada
+
  "Rithana-di-Renada"
+
 "The Rithana-di-Renada is an ancient stone mural of utmost importance to the history of every Khajiit. It depicts the sixteen primary kingdoms of Elsweyr, all coexisting in harmony and peace. A magical crystal embedded in the center of the relief once emitted a wondrous and beautiful melody, giving rise to its name, which translates from Ta'agra as the Song of Kingdoms."
+
  "Rithana-di-Renada" (Shattered)"
+
 "The Rithana-di-Renada is an ancient stone mural of utmost importance to the history of every Khajiit. It depicts the sixteen primary kingdoms of Elsweyr, all coexisting in harmony and peace. A magical crystal embedded in the center of the relief once emitted a wondrous and beautiful melody, giving rise to its name, which translates from Ta'agra as the Song of Kingdoms. However, just like these kingdoms, the relief itself was shattered over time, and its fragments were lost in the turmoils of history. The singing crystal was stolen by the legendary thief Rajhin, and so, all that remains is a memory of days long past."
+
  "Rithana-di-Renada"(Restored)"
+
 "The Rithana-di-Renada is an ancient stone mural of utmost importance to the history of every Khajiit. It depicts the sixteen primary kingdoms of Elsweyr, all coexisting in harmony and peace. A magical crystal embedded in the center of the relief once emitted a wondrous and beautiful melody, giving rise to its name, which translates from Ta'agra as the Song of Kingdoms." Thanks to the efforts of historians and adventurers from all of Elsweyr, the relief is once again whole, a stark reminder that the spirit of the Khajiit remains strong, even though the days of the sixteen kingdoms are over."
+
 "Rithana-di-Renada" (Singing)"
+
 "The Rithana-di-Renada is an ancient stone mural of utmost importance to the history of every Khajiit. It depicts the sixteen primary kingdoms of Elsweyr, all coexisting in harmony and peace. A magical crystal embedded in the center of the relief once emitted a wondrous and beautiful melody, giving rise to its name, which translates from Ta'agra as the Song of Kingdoms." Not only has the relief been reconstructed to its former beauty, but the singing stone has also been recovered by someone worthy of Rajhin's favor. Therefore, it once again stands in full resplendence, enchanting all who are fortunate enough to behold -and hear- its presence."
  
  # Moonmirth Plantations
+
 "Moonmirth Plantations"
+
 "Without a doubt, there is no finer moonsugar in all of Elsweyr than that which grows on Khenarthi's Roost. Nestled between the three sacred temples of the isle and blessed by its mild, coastal climate, these plants achieve a quality unmatched anywhere else. Those fortunate enough to taste this exquisite moonsugar describe the experience as if they have been embraced by Khenarthi herself, soaring through the celestial realms under her divine wings.Every Khajiit who seeks a true connection to the moons yearns to taste from these plants at least once in their lifetime."
 
 
  # Dragonguard Sanctum
+
 "Dragonguard Sanctum"
+
  "Tideholm houses one of the greatest fortresses ever inhabited by the Dragonguard of Emperor Reman. It is not completely certain whether he stationed them there to safeguard the lucrative trade routes in the Topal Bay, which is among the richest regions in Tamriel, or to prevent other threats. Regardless, due to its vital strategic position, the Dragonguard Sanctum never lost its value and importance to the region. Even after Reman's assassination, it remained a safe haven to the Akaviri who originally built it and is a coveted price for anyone who seeks influence over the sea."
 
-"Dragonguard Sanctum" Pirate Hideout)"
+"Dragonguard Sanctum" (Pirate Hideout)"
+
 "The Dragonguard, who once built and inhabited this place, are now completely eradicated. The impressive fortress, once tasked with safeguarding the numerous trade routes in this region, has now transformed into the complete opposite - a formidable pirate hideout and the base for countless raids throughout the Topal Bay."
 
  ### Black Marsh Special Buildings
+
  # Lilmoth New City
+
 "Lilmoth New City"
+
 Perhaps one of the biggest examples of executive incompetence in history, Lilmoth New City is an urban planning project of monstrously utopian designs stuck in a six-hundred-year-long construction hell. It was born out of the feverish dreams of a Reman-era architect notorious for being fantastically corrupt and having a breakneck romance with the aging Reman I. The project's main purpose was to woo the emperor and stroke his ego, with functionality realistically coming in third, right behind embezzling the steady stream of funds coming out of the Imperial Treasury. By itself, Lilmoth New City consists of ostentatious half-constructed quarters sprawling in strict geometric patterns that disregard the environment they were built in. Large chunks of the planning have sunk, or are sinking, into the irregular silty soil. The New City that is both built and habitable is left at the mercy of its own nightmarish logistics and constantly failing infrastructure. Budget and administration of Lilmoth are spread paper-thin as it requires a ridiculous committment in resources and effort in order to merely continue to exist."
 
 "Lilmoth New City"
 "At the cost of numerous delays and resources, Lilmoth New City has been completed. Ensuring even its most basic operations has pushed the boundaries of architecture to new heights. Whilst still reliant on trade, self-sustenance is ensured by a mix of exotic agricultural techniques and ingenious waterworks. The residents of Lilmoth regularly assess all matters of urban planning, fighting daily against the dereliction of their homes."
 
  # Puzzle City
+
 "Puzzle City"
 "A massive labyrinth, the Puzzle City of Mazzatun is a maze of such complexity that none of it makes sense. The disconnected hallways, jumbled staircases and impossible angles can only be the handiwork of an architect gone truly mad - with mad labourers to construct it in this fashion. Throughout it all runs the roots of its Hist, twisting and turning, its amber plasm gathering in pools throughout this complex of madness."
 
 "Holder faith must have Sithis in its pantheon or the holder must be of a non tribal government."
 
  # Kota-Xul Xanmeer
+
 "Kota-Xul Xanmeer"
+
 This pyramid of 'Shadowy Death' is a vestige from the zenith of the Juseius Dynasty. Constructed to further the quest for immortality of High King Gulum-Ei, it was repurposed into a center of magical studies. Ever cautious, Gulum-Ei ensured this xanmeer's layout made it a secondary citadel within Helstrom. Magicka-gathering enchantments were carved into the foundations: apprentice magicians can progress quickly thanks to these. But the eerie "breathing" sound that occurs when magicka is drawn into the grounds is blood-curdling. Rumors say that new magicka isn't actually sourced from the surroundings but drained from the bodies of unfortunate captives. Regularly, some of the more promising but unruly apprentices 'replenish' the ranks, fuelling the magical ascendency of a dark cabal of sorcerers."
 
 
  # Krona-Konu Xanmeer
+
 "Krona-Konu Xanmeer"
+
 "The Krona-Konu Xanmeer rests atop a subterranean network of steam vents, which periodically erupt into geysers, rendering it a perilous habitat.However, it appears to hold a profound significance. The Hist, inextricably linked with this ancient Xanmeer, has entrusted the local Argonians with its maintenance and defense against potential threats. Assuming this responsibility is considered a great honor, leading to the emergence of the Stonetalkers within these tribes. These Stonetalkers oversee the construction of defensive structures seamlessly integrated into the weathered stone edifices encircling the Xanmeer."
 
 
  # Xi-Tsei Xanmeer
+
 "Xi-Tsei Xanmeer"
+
 "Xi-Tsei, once a grand Xanmeer now fallen into ruins like many of Black Marsh's great structures, regained a dreadful reputation following the Blackwater War. At the foot of this mighty edifice, the already decimated Fourth Legion met a gruesome end. The cause of this massacre remains a subject of debate among historians, as many soldiers seemingly vanished without a trace, their remains never found. Now regarded as a cursed place by many, the local Naga tribes have begun to resettle Xi-Tsei, using it as a base of operations for their raids into the surrounding territory. Its ominous reputation ensures that few dare to challenge them there, thus granting them a safe retreat."
 
 
  # Teeth of Sithis
+
  "Teeth of Sithis"
+
 "These gigantic Twin-Xanmeers, resembling the long fangs of a serpent from afar, derive their name from this distinctive appearance. They are among the most sacred sites dedicated to Sithis and are still maintained by the Clutch of Nisswo, the Nothing-Speakers—a religious sect that continues to enjoy the respect and esteem of other Argonians. Nisswo priests consider it their sacred duty to spread the ever-changing and often contradictory truths of Sithis, reminding their listeners of the fickle nature of the world and the mortality of all things. They work closely with the Shadowscales, and their word is well respected among their ranks and even holds weight with the Dark Brotherhood. Therefore, anyone who enjoys the protection of the Nisswo is unlikely to be harmed by assassinations."
 
 
  # Beela-Kars Laboratory
+
 "Beela-Kars Laboratory"
+
 Even by the standards of pre-Duskfall Argonian civilization, Beela Kar was considered an exceptionally mighty and knowledgeable sorcerer. He transformed the Xanmeer of Norg-Tzel into one of the most advanced laboratories of its time, conducting research into various forms of magic to benefit his people as a whole. However, the death of his beloved wife led to a disastrous downfall as he turned to necromancy in the hopes of bringing her back from the dead. His laboratory, once a beacon of wisdom and progress, became a dark place of forbidden experiments, ultimately resulting in its siege by the frightened local populace. Despite the subsequent destruction, it stands as a testament to Beela Kar's ingenuity that his Xanmeer still offers various possibilities for performing different kinds of magical studies."
 
 
  # Shrine of the Oracle
+
 "Shrine of the Oracle"
+
  "Little is known about Cantemir, the enigmatic leader who guided a group of Chimer to settle in Black Marsh. However, legend holds that she was an ardent follower of the Psijic Endeavor, relentlessly pursuing the path to godhood. Deep within the confines of Amberstone Keep rests a secluded shrine, within which grows a great Hist - its roots digging deep into the land to connect with its kin. The mysterious visions she encountered during these sessions among its roots continue to provoke diverse interpretations and impassioned debates, ensnaring the curiosity of her descendants through the ages. This shrine and its sacred tree not only bears immense religious and cultural significance for the Cantemeric Velothi but is also fortified enough to safeguard this hallowed refuge against the dangers lurking in the surrounding marshlands."
 
 
  # Deep Graves Cemetery
+
 "Deep Graves Cemetery"
+
  "Even in the long-forgotten days of the pre-Dusk Fall Era, this site served as a cemetery for deceased Argonians. While the location has remained the same, the funeral practices have changed over time. No longer are the dead interred in the towering Xanmeers that still stand watch; instead, they are now buried in the wet ground between them. Hundreds of gravestakes sprout from the swamp, slowly rotting away alongside the corpses they anchor. Despite the decay, their numbers do not diminish, as new stakes are continually added."
+
 "Deep Graves Cemetery" (Defiled)"
+
  "Even in the long-forgotten days of the pre-Dusk Fall Era, this site served as a cemetery for deceased Argonians. While the location has remained the same, the funeral practices have changed over time. No longer are the dead interred in the towering Xanmeers that still stand watch; instead, they are now buried in the wet ground between them. Hundreds of gravestakes sprout from the swamp, slowly rotting away alongside the corpses they anchor. Despite the decay, their numbers do not diminish, as new stakes are continually added." Once merely a place to avoid at night, it has now become a realm of terror under the control of necromancers. Bog Blights roam relentlessly, dragging unfortunate souls into the depths of the swamp."
 "Deep Graves Cemetery"
 
  "Even in the long-forgotten days of the pre-Dusk Fall Era, this site served as a cemetery for deceased Argonians. While the location has remained the same, the funeral practices have changed over time. No longer are the dead interred in the towering Xanmeers that still stand watch; instead, they are now buried in the wet ground between them. Hundreds of gravestakes sprout from the swamp, slowly rotting away alongside the corpses they anchor. Despite the decay, their numbers do not diminish, as new stakes are continually added."This is a sacred place during the day, still held dear by many Argonians. However, at night, it becomes perilous, haunted by ghosts, strange lights, and even more sinister things."
 
  # Stormhold Canals
+
 "Stormhold Canals"
+
  building_type_stormhold_canals_01_desc:0 "Founded by the Barsabeic Ayleids after a triumphant victory over the local Argonians, Stormhold was originally known as Silyanorn. The city was meticulously planned, with vast canals expanding the natural river and connecting the different quarters through lush waterways. However, Stormhold's history has been one of constant violence ever since. Both the Alessian Empire and the Dunmer joined the fight for control of the city, and after numerous conflicts, much of Silyanorn's beauty was lost. Despite this, the canals remain functional, serving as a vital first line of defense and, more importantly, facilitating the transport of all kinds of goods into and out of the city."
 
 
  # Path of the Lily
+
  "Path of the Lily"
+
  building_type_lily_path_01_desc:0 "Many myths surround this canyon, yet none can fully capture its true beauty and danger. Fragrant yet deadly plants sprout from its walls, while hidden beneath the thicket are lethal ponds. Guardians of ancient and terrible strength watch over the passage that winds through the narrow walls. Yet, at its end lies a grove filled with blue lilies, a sight so breathtaking it outweighs the perils of the journey. Walking through this canyon and gathering one of these lilies is considered a trial only the greatest warriors can perform and those that manage to achieve that are forever changed by the experience."
 
 
  # Blackpool Complex
+
  "Blackpool Complex"
+
 "Once a Ayleid Palace Complex now serves as the Residence of the Kings and Queens of Soulrest."
 
  "Blackpool Halls"
+
 "Once an opulent palace for the Sorcerer-Kings, this monument to decadence now serves the people of Soulrest under the banner of charity. Thousands gather in these bleached halls every day: to shed their excesses to feed the needy and the vulnerable, and relax in the thermal springs beneath the building. To spite its ancient builders further, Blackpool's lofty bedchambers house not nobility, but ordinary folk who have no home of their own."
 
 "Palace of Lorianen"
+
  "The mannish rabble has been evicted from these spires, the spring-water cleaned of their oils, the ancient paintwork painstakingly restored by the masters of their craft. The beautiful Lorianen is reborn with new colors, ready to once more bear within itself the finest of our kin like the oyster does its pearl."
  
  # Soulrest Emporium
+
 "Soulrest Emporion"
+
 "This dizzying union of terraces, cothons, and alcoves carved into a strip of rocky coast is the economic hub of Soulrest and, by far, the busiest port of Black Marsh. The Emporion is a miracle of architecture that takes the Ayleid Alteration-assisted masonry techniques to their logical extreme in a feat of environmental engineering. As one stands high atop the blossoming terraces and overlooks the bustling lagoon hiding behind the steep wind-breaking cliffs, one can't help but think that, in the right hands, prosperity is inevitable."
 
 "Soulrest Emporion (Ravaged)"
+
 "Since the Knahaten Flu swept over the Emporium as a wave of death, the waters of the lagoon have been mostly still. Only few ships make their way from the Emporium to Elsweyr or the Heartlands these days. The Ayleid masonry is still standing, but its walls are slowly claimed by foliage just like the occasional ayleid ruins in the nearby wilderness."
  "Soulrest Emporion" (Restored)"
 "Once again the Emporium has become a bustling hub of trade and commerce. The walls have all been cleaned & polished and the cothons are filled with ships from all corners of Tamriel. The Emporium is a beacon of prosperity and wealth in the Black Marsh, and the people of Soulrest are proud of their port."
 
  # Thorn Palace
+
 "Thorn Palace"
+
  "The Palace of Thorn serves a dual purpose of intimidating and defending. Thorn was once inhabited by Argonians but the Great House Dres earned its title through a significant slave-raid on the city after which they started to turn Thorn into a bastion of their own to defend their local interests. Thorn may now be known as  the 'Jewel of the East', but the heavily fortified palace serves as a constant reminder of the city's bloody history, which is also immortalized in the silhouette-painting 'The Slave-Coffles of Thorn', commemorating the city's pivotal role in the rise of House Dres to prominence in the slave industry."
 
  # Blackrose Prison
+
 "Blackrose Prison"
+
 "The infamous Blackrose Prison, also known as the Rose, stands as a dreaded symbol of punishment and suffering. This imposing penitentiary is known for its harsh conditions and brutal treatment of inmates, earning a reputation as one of the most feared prisons in Tamriel. It is a place where criminals, rebels, and political dissidents are incarcerated, facing a life of despair and misery. Escaping the clutches of the Rose is an almost impossible feat, as the thick marshland and vigilant guards make any attempt at freedom futile."
 
  # Twyllbek
+
 "Twyllbek Ruins"
+
 "Gideon owes its thriving existence to the ancient Ayleid ruin of Twyllbek. Constructed directly upon its foundations, the city cleverly utilizes the available materials, incorporating them into their homes and ambitious building projects. This resourceful approach has enabled Gideon to achieve feats otherwise impossible. While some may be unsettled by this apparent disregard for the past, it has undeniably elevated Gideon to a position of significant influence in the region."
 
 "Twyllbek (Restored)"
+
 "The foundation has been restored, the white walls stand firm, and the towers are once again watching over the surrounding landscape. Twyllbek has regained its former glory, serving as a poignant reminder that the Ayleids are experiencing a resurgence in strength. It will no longer fall victim to plundering or be dismantled to support lesser structures. Instead, it stands as a symbol of resilience for the Ayleid people throughout Tamriel and serves as a new center for this returning civilization."
 
 
  # Archon Harbor District
+
 "Archon Harbor District"
+
 "The entire east coast of Black Marsh was once infested with pirates, and Archon served as one of their primary bases. After the Imperial Legion pacified the region, it was transformed into a bustling trading city, and the harbor district became the most used in all of Black Marsh. However, remnants of its piratical past persist, as the port continues to witness significant criminal activity with smugglers and pirates still commonly seen."
 
 
  ### Valenwood Special Buildings
+
  # Elden Grove
+
 "Elden Grove"
 "A legendary forest known among the Bosmer as the birthplace of the sacred First Tree. This First Tree then gave life to all the forests of Tamriel, which are greatly revered by all adherents to the Green Pact."
 
 "Holder faith must consider it a holy site or have the Green Pact or Jephre in Pantheon"
 
  # Cathedral of the Golden Path
+
 "Cathedral of the Golden Path"
+
 "Toward the end of the First Era!, when Valenwood was ruled by the Second Empire, Southpoint was the most important Imperial colony-town in what was then called the Kingdom of Grahtwood. The cathedral there was built by Governor Zantonius, a Colovian from Kvatch."
+
 "Cathedral of the Golden Path"(Overgrown)"
+
 The Valenwood has now claimed this place. Trees grow through the shattered roof, their roots intertwining with the remnants of the structure, while ivy cloaks the once-pristine marble walls in vibrant green. Local Bosmer gather here to pray to their own gods."
+
 "Cathedral of the Golden Path"(Restored)
+
 "Toward the end of the First Era!, when Valenwood was ruled by the Second Empire, Southpoint was the most important Imperial colony-town in what was then called the Kingdom of Grahtwood. The cathedral there was built by Governor Zantonius, a Colovian from Kvatch. The cathedral stands not only as a beacon of faith but also as a testament to Colovian defensive architecture. Constructed in a foreign land, its imposing design and fortified structure ensure that it can withstand the trials of a potential armed conflict."
 
  # Gil-Var-Delle Ruins
+
 "Gil-Var-Delle Ruins"
+
 "Once a thriving settlement on the coast of Valenwood, Gil-Var-Delle met a tragic fate after a Bard from the town incurred the wrath of the mad King of Senchal, Dro'Zel. This Khajiiti king did nothing less than summoning Molag Bal himself to deliver his wrath upon the whole place. The Prince of Domination turned Gil-Var-Delle into a realm of unspeakable suffering. It is said, that this lead to the later establishment of the Coldharbour Compact to prevent such atrocities from recurring. However, this offers little solace to the Bosmer who once inhabited this now cursed place, as Gil-Var-Delle remains tainted by Daedric influence and haunted by horrific memories."
 
  # Treehenge Resting Place
+
 "Treehenge Resting Place"
+
 "This sacred location serves as the final resting place for the spirits of the Green Ladies who have safeguarded Valenwood since the merethic era. It transcends being a mere burial ground, for the souls of these age-old protectors continue to dwell within the land and the trees."
+
 "Treehenge Resting Place"(Defiled)"
+
 "This sacred location serves as the final resting place for the spirits of the Green Ladies who have safeguarded Valenwood since the merethic era. It transcends being a mere burial ground, for the souls of these age-old protectors continue to dwell within the land and the trees."These souls have now fallen prey to dark forces, twisted into agents of vengeance and hatred. Used to fuel undead servants, they are able to imbue them with terrifying strength."
+
 "Treehenge Resting Place"(Restored)
+
 "This sacred location serves as the final resting place for the spirits of the Green Ladies who have safeguarded Valenwood since the merethic era. It transcends being a mere burial ground, for the souls of these age-old protectors continue to dwell within the land and the trees."A worthy Bosmer may be bestowed with a blessing at this site, allowing them to sense the formidable vigilance of Valenwood's staunch guardians and to imbibe a fraction of their power."
 
  # Vinedusk Lookout
+
 "Vinedusk Lookout"
+
 "Nendaer Ironbark established the Vindedusk Rangers with the noble aim of safeguarding Valenwood against both internal and external threats. This Lookout stands proudly as the central headquarters for this exceptional assembly of skilled archers and adept foresters. While it might not rival the fortified Bastions favored by other races, it possesses the complete capability to fulfill its intended role, as it guards the borders and operates as a central point for occasional patrols into the perilous expanse known as the 'Reapers Marsh' – a realm characterized by unending strife."
 
 
  # Haven Docks
+
 "Haven Docks"
+
 "Haven has consistently strived to personify its namesake – seeking to provide a sanctuary of security and comfort, a stark juxtaposition to the treacherous jungles and unfamiliar landscapes that stretch across the borders of Valenwood. Consequently, its harbor is often hailed as the Gateway to Valenwood, serving as the primary arrival point for most newcomers before they decide whether to venture further into the lush expanse, or to stay at this place to engage in the lively trading activity or seek work at one of the countless shipyards."
 
 
  # Eldenroot Palace
+
 "Eldenroot Palace"
+
 "Eldenroot dubs itself the 'center of the woodland nation.' While not everyone may concur with this assertion, no one can dismiss its importance as one of the foremost cities in Valenwood. This status is primarily attributed to its role as a bustling trade hub, connecting the major roads that traverse this challenging realm. The Eldenroot palace encapsulates the essence of the city in the most splendid manner. It's nested in the broadest part of the mighty Graht Oak that forms the city and therefore stands as a symbol of opulence, magnificence, and authority – a befitting throne for the Camoran monarchs who governed substantial portions of Valenwood from this very place."
 
 
  # Silvenar Palace
+
 "Silvenar Palace"
+
 "The city of Silvenar stands as a remarkable marvel in its own right. It has been constructed around a towering Graht-Oak, elevated to such heights that access is limited to a handful of heavily guarded bridges. However, all of these features are once again overshadowed by the grandeur of the Silvenar Palace. Within its walls dwells a mystical being who embodies the essence of the Bosmeri race in its entirety, bearing the same name as the city itself. The palace showcases an ethereal beauty, sculpted from the very tree by the formidable Greenspeakers. Despite all this fragile elegancy, the palace also claims the distinction of being one of the most securely protected locations in all of Valenwood, thanks to its elevated position and the magical creatures that are guarding it."
 
 
  # Heart of Valenwood
+
 "Heart of Valenwood"
+
 "The heart of Valenwood, like many other aspects of this land, exists in the form of a manifested metaphor — an ethereal tree that symbolizes the very essence of the forest itself. The story of its origin remains elusive, but despite this, there is no doubt about the immense power harbored within this tree. Its leaves brim with a life-giving essence, and all in its proximity can sense the vitality of the forest coursing through their veins."
+
 "Heart of Valenwood" (Defiled)"
+
 "The heart of Valenwood, like many other aspects of this land, exists in the form of a manifested metaphor — an ethereal tree that symbolizes the very essence of the forest itself. The story of its origin remains elusive, but despite this, there is no doubt about the immense power harbored within this tree. Its leaves brim with a life-giving essence, and all in its proximity can sense the vitality of the forest coursing through their veins. This power has now been twisted beyond recognition. Tainted by dark magic, the tree itself has become an anchor of corruption, casting a dark shadow over all of Valenwood. No longer nurturing the living, it instead fills the dead with its essence."
+
 "Heart of Valenwood"(Sealed)"
+
 "The heart of Valenwood, like many other aspects of this land, exists in the form of a manifested metaphor — an ethereal tree that symbolizes the very essence of the forest itself. The story of its origin remains elusive, but despite this, there is no doubt about the immense power harbored within this tree. Its leaves brim with a life-giving essence, and all in its proximity can sense the vitality of the forest coursing through their veins. This power has proven so tremendous that numerous attempts have been made to corrupt or misuse it. Ultimately, the heart of Valenwood was sealed behind a magical barrier. While this act prevented further harm, it also greatly diminished the tree's impact on its surroundings."
+
 "Heart of Valenwood (Unconfined)"
+
 "The heart of Valenwood, like many other aspects of this land, exists in the form of a manifested metaphor — an ethereal tree that symbolizes the very essence of the forest itself. The story of its origin remains elusive, but despite this, there is no doubt about the immense power harbored within this tree. Its leaves brim with a life-giving essence, and all in its proximity can sense the vitality of the forest coursing through their veins." Freed from any warding seals, the power of the Heart now flows with immense strength throughout the land. While it grants life and growth to everything it touches, such force does not come without consequences for the mind."
 
  # Tower of the Wilderkings Throne
@@ -535,213 +651,282 @@ The Valenwood has now claimed this place. Trees grow through the shattered roof,
 
 
  # Caverns of Abamath
+
 "Caverns of Abamath"
+
 "Wood Orcish myths claim that Abamath contains "Blood of Mauloch" in its caverns, a magical war paint said to give Orcs incredible strength. However, with the Ayleid conquest of Abamath, it was impossible to know whether it was true.But with the recent conquest of Abamath by its ancient inhabitants and excavations of its caverns, the legends turned out to be true. Thanks to the blood of their progenitor, the people of Abamath have become more ferocious than ever, but with such strength come disadvantages: ferocious warriors can barely tell friend from foe."
 
 
  # Barrowbough
+
 "Barrowbough"
+
 "The Barrowbough is a revered tree standing at the heart of the Bone Orchard, a cemetery believed to house the remains of the old Ehlnofey — ancient beings who sacrificed themselves to forge the laws of nature and give life to the mortal races. Some legends even claim that Y'ffre himself rests here, nestled beneath the colossal roots of the Barrowbough."
+
 "Barrowbough"(Defiled)"
+
 "The Barrowbough is a revered tree standing at the heart of the Bone Orchard, a cemetery believed to house the remains of the old Ehlnofey — ancient beings who sacrificed themselves to forge the laws of nature and give life to the mortal races. Some legends even claim that Y'ffre himself rests here, nestled beneath the colossal roots of the Barrowbough."Drawn in by these rumors, necromancers have now defiled this sacred place. They are unearthing the bones in their search for power and in the hopes of resurrecting ancient beings of strange and terrible nature. It is unclear if they will achieve their goals or only anger the forest itself with those deeds."
 
 "Barrowbough"
+
 "The Barrowbough is a revered tree standing at the heart of the Bone Orchard, a cemetery believed to house the remains of the old Ehlnofey — ancient beings who sacrificed themselves to forge the laws of nature and give life to the mortal races. Some legends even claim that Y'ffre himself rests here, nestled beneath the colossal roots of the Barrowbough." Whether this is true or not, the tree emanates a mysterious power, protecting those who are honoring it from the dangers of the land itself. Therefore it is still considered a great honor to have the meticulously gnawed bones of one's ancestors interred in its shadow."
 
  # Remans Bluff
+
 "The Bluff"
+
  "The Bluff is an old fort, built during the time of the Second Empire. From here, Imperial Legion guarded the Tarlain Heights and ensured that the local Bosmer did not rebel against the authority of the Reman Dynasty. Located on the outskirts of the Empire, the fort fell quickly into neglect and its small garrison increasingly struggled to carry out their task. Its downfall did not come from the swift Bosmer but from the Wood Orcs, who captured the fort after a brief siege towards the end of the First Era. Now ruined and overgrown, the fort is but a shadow. Nevertheless, its ruins still offer a defensive advantage and the decaying buildings are a source of valuable stone. Nearby tin mine is often a source of complaints from local blacksmiths due to the poor quality of the ore it produces. However in the wild forests of Valenwood, any metal is worth its weight in gold."
 
 
  "Stronghold of Barkbite"
+
  "Built on the ruins of an old fort, Barkbite Stronghold represents the strength of the local Wood Orc tribes. The fortress blends clever Imperial engineering with Orcish ferocity, making it a formidable challenge for any enemy even considering a siege. It is known for its light-armored warriors, who are as swift in the forest as the Bosmer but fight like true Orsimer. They hold daily combat contests in the local arena, keeping themselves always ready for battle. The tin mine has been significantly expanded, providing the stronghold with its primary source of sustenance."
 
 
  # Rootwater Grove
+
 "Rootwater Grove"
+
 "This mystical grove is veiled by magical wards, rendering it invisible to all but the chosen few invited within. It hides a secret library, vigilantly guarded by the cult of the Wooded Eye, followers of Hermaeus Mora, the god of wisdom and forbidden knowledge. Within these halls, scholars from every mortal race and even Daedra gather, united in their insatiable quest for enlightenment. They engage in profound and cryptic debates, delving into both the known and the unimaginable, in a relentless pursuit of the Aurbis' deepest secrets."
 
 
  # Woodheart Sewers
+
 "Woodheart Sewers"
+
  "The Woodhearth Sewers are a sprawling, labyrinthine remnant of the city’s Imperial origins. Constructed during the late First Era by the Second Empire, the sewers were originally a marvel of advanced engineering, designed to efficiently manage waste and stormwater for the fortified trading post. During a period of growing Bosmer hostility against the settlement, they were repurposed as a strategic refuge where Imperial forces could retreat, regroup, and safeguard vital resources during times of conflict."
-"Woodheart Sewers" Smuggle Hideout)"
+
+"Woodheart Sewers Smuggle Hideout"
+
  "The Woodhearth Sewers are a sprawling, labyrinthine remnant of the city’s Imperial origins. Constructed during the late First Era by the Second Empire, the sewers were originally a marvel of advanced engineering, designed to efficiently manage waste and stormwater for the fortified trading post. During a period of growing Bosmer hostility against the settlement, they were repurposed as a strategic refuge where Imperial forces could retreat, regroup, and safeguard vital resources during times of conflict. The sewers have now be turned into a clandestine network for smugglers, thieves, and others who wish to avoid the city's watchful eyes. These tunnels, with their shadowy alcoves and echoing chambers, have become a haven for illegal trade, particularly skooma smuggling and other contraband operations."
+
 "Woodheart Sewers"
+
  "The Woodhearth Sewers are a sprawling, labyrinthine remnant of the city’s Imperial origins. Constructed during the late First Era by the Second Empire, the sewers were originally a marvel of advanced engineering, designed to efficiently manage waste and stormwater for the fortified trading post. During a period of growing Bosmer hostility against the settlement, they were repurposed as a strategic refuge where Imperial forces could retreat, regroup, and safeguard vital resources during times of conflict. With the growing trade between Summerset and Valenwood, and a general increase in Aldmer influence in the region, the sewers now primarily serve as secure storage for supplies and wares. Hidden chambers house stockpiles of military provisions, trade goods, and other strategic resources, ensuring the city remains a key hub of activity and influence in the region."
 
  # Starstone Lake
+
 "Starstone Lake"
+
 "Lake Bisnen, also known as the Starstone Lake, is steeped in mystery and legend. Some stories claim that it was once used to capture starlight on its mirror-like surface, while others believe that a meteor crashing into Valenwood created it in the first place. Whichever of these stories may be true, the lake is exceptionally rich in meteoric glass, found beneath its waters and occasionally along its shores. Local artisans craft exquisite items from this rare material, and bathing in the lake's waters is said to have an empowering effect on those skilled in the arcane arts."
 
 
  # Arenthia Citadel
+
 "Arenthia Citadel"
+
 "The Arenthia Citadel, erected following the conquest of Valenwood by the Second Empire, epitomizes Colovian architecture with its towering stone walls and formidable defensive towers. Serving as a pivotal military stronghold, it commands the crucial crossroads of Cyrodiil, Valenwood, and Elsweyr. Two mighty stone bridges span the Strid River, cautiously allowing passage to and from this impregnable bastion. Although its origins are rooted in Imperial grandeur, the Citadel has gradually absorbed the cultural influences of the Bosmer and Khajiit, reflecting the rich, diverse heritage of the region. Its strategic position makes it a highly coveted prize for those seeking dominion over the surrounding territories, standing as a powerful symbol of control and ambition in a land with a history of constant conflict."
 
 
  # Redfur Trading Post
+
 "Redfur Trading Post"
+
 "The Redfur Trading Post is a melting pot of cultures where all races inhabiting Valenwood converge to conduct business, with Baandari traders frequently seen peddling their wares. While it thrives as a center of commerce, it is also shaped by the unique Bosmeri custom known as the Rite of Theft. This tradition, cherished among the Bosmer but often perplexing to outsiders, involves stealing from one another and then returning the stolen item in exchange for a boon of equivalent value. This practice can lead to occasional conflicts and misunderstandings, especially among those unfamiliar with the custom. Despite these challenges, the steady flow of gold and goods continues mostly unabated."
 
 
  # Velyn Lighthouse
+
 "Velyn Lighthouse"
+
 "The Velyn Lighthouse stands as a sentinel on one of the rocky islands at the northern docks of Velyn Harbor. This vital structure helps ships navigate the treacherous reefs and shallows of the "Broken Coast," guiding them safely into the bustling port that serves as Malabal Tor's primary gateway to the sea. Built by the Altmer, the lighthouse is a testament to their sophisticated architecture and maritime expertise. It also marks a site of significant cultural exchange between the Altmer and the local Bosmer, where Altmer craftsmanship influenced and refined Bosmeri swordsmanship and other arts."
 
 
  # Ruined Labyrinth
+
 "Ruined Labyrinth"
+
  "Very little is known about the true origin of this place, but it is unquestionably intertwined with the existence of the Wilderking - a being that serves as the living embodiment of the land of Valenwood itself, encompassing its wilderness and the very ground. As such, the Wilderking stands in contrast to the Silvenar, who primarily represents the Bosmeri people merely inhabiting the land. It is rumored that this labyrinth possesses mystical properties, and navigating its passages may either bestow upon an individual insights into some of Valenwood's secrets or lead to the shattering of their mind in the process."
 
  ### Summerset Special Buildings
+
 "College of Sapiarchs"
+
 "The College of Sapiarchs occupies a secluded island west of Lillandril. Enclosed by towering walls, the compound is off-limits to the general public, with access tightly controlled by the portal master who oversees magical egress from the city. This isolation allows the Sapiarchs to focus on their revered studies, away from the distractions of the outside world. Each Sapiarch is a master of a singular discipline, and together, they maintain an unparalleled understanding of the arcane, always striving to expand their knowledge. A ruler advised by even a single Sapiarch is well respected in Altmeri society, making the college a place of both intellectual and political significance."
 
 
 "Ports of Alinor"
+
 "The beating heart of Summerset is, no doubt, the waterways of the Ports of Alinor. Exotic wares from every corner of Tamriel — and beyond, as far east as Esroniet — find themselves here, after passing the infamously scrutinizing eye of the Altmeri customs office. The fearsome Alinori Navy is stationed here as well: a constant reminder to all of the Aran-El's might."
 
  
 "Great Orrery of Firsthold"
+
  building_type_firsthold_orrery_01_desc:0 "Wrought of Aetherial minerals gathered from the very skies it studies, the walls of the Orrery of Firsthold are the last and grandest legacy of the Sun Birds of Alinor. Within them work seers and symbologicians, mechanisms and mysticisms, and the most accomplished of Alinor's augurs, in the service of enciphering ancient truths into the spheres above."
 
  
  "College of Chirurgeons"
+
  building_type_cloudrest_college_01_desc:0 "In the College of Chirurgeons, primordial forms of Restoration tinged with dawn magicks and stained with blood are taught and practiced for the removal of blemishes and the exaltation of the physique. More clandestinely, the College's flesh-sculptors also attend to the #italic improvement # of features considered distasteful in elite circles."
 
 
 "Mathiisen Forge District"
+
  building_type_mathiisen_forge_district_01_desc:0 "The finest steel in all of Summerset is crafted within the numerous smithies and foundries of Mathiisen. The skilled smiths and metalworkers take great pride in their work, and rightfully so. They have transformed this demanding and challenging labor into an artful and refined process of craftsmanship. The weapons and armor they create are highly sought after by those fortunate enough to afford them."
 
 
  "Banished Cells"
+
 "The Banished Cells are a high security prison that is built into the remains of a large underground complex. They are specifically designed to held high ranking prisoners, especially ones with a vast amount of magical capabilities or – and that occurs dangerously often – individuals who get too close to the deadra. To doing so is considered a most heinous crime as it allows malevolent forces to get a gripe on altmer society, which in the most extreme cases could led to its destruction if left unchecked. Therefore only the most capable of guards, called keepers, are allowed to work here and they are supported in their duty by powerful magical barriers and the thick walls of this unforgiving prison."
 
 
 "Royal Palace of Alinor"
+
  building_type_alinor_palace_01_desc:0 "The Palace of Alinor, the most flamboyant building on the blessed isles, if not in the world. The tallest spire casts a shadow on the city below like a sundial and houses its fabled throne room at the top — encased in perfectly translucent crystal cut to dissect the passing sunlight into a rainbow aureole. It is said that walking these halls is the closest a mortal can feel to the divine while still on Nirn."
  
 
  
 "Alinor Arboretum"
+
 "The Alinor Arboretum is the crown jewel of the city, a living testament to Aldmeri mastery over nature. Its sections spill and sprawl in fern-like patterns around the Royal Palace, each representing a slice of Summerset groomed to mathematical perfection. A small army of botanists holds vigil over the Arboretum at all times to maintain its tranquil stasis and countless otherwise-extinct specimens."
  
 
  
 "City of Alinor"
+
 "Bustling but far from chaotic, the heart of Altmeri civilization inspires awe and respect in all those who behold its streets and spires. Here, amidst the shadows cast by delicate glass-blown spires and past towering arches carved from ancient rock, all strata of Elven society go about their business, mingling rarely, and each with their own purpose. Splendid in the light of color-scintilla broken through its aetherquartz windows, outsiders may be forgiven for thinking the city is built from insect wings and light."
  
 
 
  ### Skyrim Special Buildings
+
 "Walls of Solitude"
+
 "Built centuries ago by High King Enrir, the walls of Solitude have protected the city ever since. Rumors of mysterious energy seeping from the walls have found ears in the city and the countryside for years... Could it be a blessing, or a curse in disguise?"
 "Walls of Solitude" 
-"Built centuries ago by High King Enrir, the walls of Solitude have protected the city ever since. Rumors of mysterious energy seeping from the walls have found ears in the city and the countryside for years... Could it be a blessing, or a curse in disguise? he walls surrounding the city of Solitude have seen their divine enchantments refined and strengthened, and pilgrims now come from all provinces of Tamriel to admire this creation of the #LORE [compendium_divines]#!."
+"Built centuries ago by High King Enrir, the walls of Solitude have protected the city ever since. Rumors of mysterious energy seeping from the walls have found ears in the city and the countryside for years... Could it be a blessing, or a curse in disguise? he walls surrounding the city of Solitude have seen their divine enchantments refined and strengthened, and pilgrims now come from all provinces of Tamriel to admire this creation of the divines."
  
 "Shalidor's Maze"
+
  "The great mage Shalidor built his labyrinth deep within the old city of Bromjunaar, and his power still echoes through its halls. Some say he concealed magickal secrets within; others, that artifacts of great power are hidden in the walls. Still others say that Shalidor trained his apprentices in its challenging course, or worse: that this is how he separated wheat from chaff among the many mages who sought his tutorship. Whatever the truth, many have entered Labyrinthian, and many corpses still remain. Those mages who navigate it, though, are indisputably more powerful than they were before… and different, somehow."
 
 
 
  
 "Understone Keep"
+
 "Markarth is built around the ancient Dwarven city of Nchuand-Zel. Its highest ramparts and walls form the Understone Keep, a defensible bastion built into the earth itself. Enough of the subterranean city survives that the people of Markarth can retreat here when threatened, and store victuals and valuables enough to survive almost indefinitely. Any army would struggle to breach the Understone. Many generals would not even try."
 
 
 "Ancient Nordic Walls"
+
 "Towering Walls dating back to the first era and beyond. Build by the Ancient Nords with methods barely understood now and reinforced with arcane magics, they have protected those that live inside them for generations."
 
  
 "Blue Palace"
+
 "The Blue Palace has served as the seat of the Jarls of Solitude (and occasional High King) since at least the year 143 of the First era. Called the 'Blue Palace' because of its blue roofs and great blue dome, it towers on top of Solitude's Great Arch and can be seen when approaching the city by boat or foot."
 
  
 "Mead Hall of Jorrvaskr"
+
 "The Hall of Jorrvaskr, Home of the Companions, is according to legend constructed out of the ship 'Jorrvaskr' which carried Ysgramor and his 500 Companions across the Sea of Ghosts to Skyrim."
 
  
 "Gildergreen"
+
 "Gildergreen is a Holy Tree found in Whiterun sacred to worshippers of Kyne. It was planted during the early settlment of the city from a sappling of the old tree Eldergleam."
 
  
 "Ice Fortress"
+
 "The Ancient Ice Fortress of Winterhold acording to old texts was once the home of Arch-Mage Shalidor, where he resided with his wife Ulfsild. It is regarded as one of his greatest accomplishments."
 
 
 "College of Winterhold"
+
 "The College of Winterhold is Skyrim's premier location for learning and studying the arcane arts. It was supposedly founded by the great Arch-Mage Shalidor in the first era, and has for generations bought prestige and recognition to Winterhold."
 
 
 "Motalion Necropolis"
+
 "Every Redguard tomb is meticulously crafted and brimming with treasures, safeguarded against potential thieves by numerous protections. The same is true for the Motalion Necropolis, however is far more than a mere tomb; it is a sprawling city built solely to house the dead. Established in the days of the first Yokudan conquerors, this necropolis has endured through the ages and continues to expand. The guardians of this sacred place are held in high esteem among their people, as they tirelessly protect it from invaders and the ravages of time."
 
  
 "Heroes' Graveyard"
+
 "Since its earliest days, Falkreath's history has been a saga of battles, survival, and unyielding strife. The city has changed leadership countless times over the centuries, yet it remains a coveted prize for nearby factions and rulers vying for its control. As a testament to its blood-soaked past, Falkreath is home to the grandest cemetery in all of Skyrim. Some say that this place is more a vast graveyard sheltering a town than the other way around. Here, the heroes of old rest alongside commoners and citizens, their legacies soaking the soil. As visitors traverse these sprawling grounds, they often take inspiration from the valor and bravery of those interred, and can't help but feel the wish to perform great deeds themselves."
 
 
 "Dragonsreach"
+
 'Olaf was Numinex, a dragon in human form; on moonless nights, he would spread wing and fly. But this was his prison, and here he did die; the palace Dragonsreach of Olaf One-Eye.There are many stories about Olaf One-Eye, the king who built Dragonsreach to hold a dragon. Whatever their truth, the palace remains, perched atop Whiterun like the dragon it once held."
 
 "Palace of the Kings"
+
 Dating back to the First Empire of the Nords, this lofty palace stands on a tall hill to overlook all of Windhelm and the barrow where Ysgramor laid to rest his beloved son. Built from robust dark stone under immense efforts by the first Atmoran settlers who followed him, the Palace was built to endure the ages and the relentless northern winds that now break upon its high halls. Cold and grim on the outside, song and mead keeps the court within warm and lively."
 
 
 "Volkihar Castle"
+
 "Volkihar Castle, an ancient fortress on an isolated island, was once linked to an Aedric cult, but has been occupied by the powerful Volkihar vampires for millennia. Lord Harkon, its longterm ruler, sought immortality through vampirism and led his bloodline in the castle's sprawling stronghold. Over time, the castle became a feared and mysterious place, with sailors dreading the cursed island guarded by gargoyles and other creatures fiercely loyal to the vampire inhabitants. Volkihar Castle stands unconquered and uncontested through the time - an ever looming threat to the whole region."
 
 
 "Grayhome Citadel"
+
 "Originally built by Rada al-Saran, the Grayhome Citadel was meticulously crafted to fulfill the needs of a formidable vampire lord. It features impressive laboratories for experimentation, an intricate labyrinth of dungeons, and the capability to accommodate a continuously growing army of subservient thralls. Furthermore, the citadel's resilience doesn't solely rely on the power of its denizens. Its imposing walls and towering spires were ingeniously engineered not only to withstand the ravages of time but also to repel any assault from hostile forces."
 
 
  ### Other
+
 "Tel Aruhn"
+
 "Believed to be the oldest mage tower in Morrowind, Tel Aruhn has stood as a bastion of arcane knowledge since its founding by the first Aldmeri explorers in the mid-Merethic Era. Over the ages, it has changed hands, been expanded, and undergone countless transformations, yet it has always remained a place of study and experimentation. Therefore it has been home to many legendary mages, including Divayth Fyr, one of Tamriel's greatest sorcerers, who spent his youth within its ancient halls. While the Telvanni are notoriously secretive with their knowledge, Tel Aruhn stands as a rare exception, its legacy as a center of magical exchange enduring even amidst their shrouded traditions."
 
 
 "Falbtharz Forge Hall"
+
 "Despite much discussion among the scholars, the ruins of the Dwemer city of Falbtharz leave no doubt that the dwarven ambition expanded to every place it could reach, no matter how remote. Moreover, Falbtharz boasts one of the most intricate subterranean forges ever unearthed within a Dwemer ruin. The colossal boilers, furnaces, and anvils are still operational, showcasing the remarkable ingenuity of the Dwemer. These tools can still be employed to forge high-quality metals and may even offer valuable insights into crafting techniques that might have otherwise faded from memory."
 
 "Mala Tor"
+
 "Mala Tor was built by the Ayleids at the easternmost border of their Imperatum to pacify the scar-covered Rontha nomads, both to repel their raids into Ut-Cyrod and to facilitate their enslavement. Since the destruction of the Imperatum Saliache, this foreboding, elegant spire has changed hands between the Imperial heirs to the Heartland, who long sought to use it as a garrison of the East, and the native Dunmeri, who have made it a bulwark against Imperial encroachment upon their lands."
 
 "Under Skar"
+
 "The mighty Skar was once the greatest of the emperor crabs, who ruled Vvardenfell in ages long lost. Skar alone avoided his species' degeneration into the feeble mudcrab, meeting an honourable end at the speartips of a united Ashlander host instead. Now his massive shell houses a neutral meeting ground for the tribes, reminding them of the great deeds they may accomplish, if they stand united. Legends tell that Skar will, in the time of Morrowind's greatest need, rise up to stand with the Ashlanders in a fierce and final battle."
 
 
 "Leki's Blade"
+
 "Leki and Rada al-Saran fought for three days and three nights. Growing tired, the warrior struck Leki's blade directly and broke it in two. terrifying sandstorm covered the province, and as it cleared the goddess had erected a shrine. Ever since, the most arduous and talented students in the ways of the sword come here to train and learn the ancient arts."
 
 
 "Dwarven Observatory"
+
 "Along the cliffs of Hunding Bay is found the magnificent Dwarven Observatory. From here the Dwemer of old studied the stars and the movements of the Constellations, as described in #italic Ffoulke's Firmament#!. It is however in disrepair, making the nearby Dwarven city ruin of Bthzark a lot more interesting."
+
 "Dwarven Observatory"(Repaired)
+
 "Thorough pillaging of the ruins of Bthzark provides this province with a steady income. During these excavations however, a great supply of Dwemer gears and other such mechanical parts were discovered, making it possible to restore the old Observatory. It has since become an important centre of learning, equal to the other great orreries of Tamriel."
  "Holder faith must consider it a holy site or have Reman in its pantheon"
  
 "Cath Bedraud"
+
 "Built in the first era, in the wake of Battle of Glenumbra Moors, the great cemetary of Cath Bedraud houses all the fallen soldiers and heroes who died defending High Rock. Over the centuries it evolved to house the greatest rulers of High Rock, and it is now common for a royal family to be granted an exclusive portion of the cemetary to house their dead."
 
 
 "Burg Tusktrutz"
+
 "Built by the Bretons of the first_era, Burg Tusktrutz is a massive fortress that has withstood the test of time. It is a bulwark that stretches across the entire valley and is both a bridge and a gigantic gateway. The castle with an unpronounceable name has kept the Orcs of Wrothgar from invading the Stormhaven region for centuries. Locals often refer to it as a fiery beacon of safety, as its large signal lights can be seen all the way to the coast."
 
 "Castle Wayrest"
+
 "Built by merchant princes, Wayrest Castle resembles a large mansion rather than a castle. The colour and shape of the building - the front wings look like two giant paws - are reminiscent of a lion. Folklore has it that this is the reason behind the name of the royal guard. Unlike most castles, the one in Wayrest is located almost in the city centre, its forecourt resembling a large market square. In addition, it is surrounded by a large hedge-maze-like garden, to which the urban elite is often invited for concerts or plays."
 
 
 "Castle Daggerfall"
+
  "The Castle of Daggerfall overlooks both the Iliac and Eltheric waters like a proud sea bird. Its high towers, enchanted portcullis and unfathomable moat join forces to deter intruders. Past monarchs of Daggerfall exercised control not only over Glenumbra but the whole of Starfall Bay relying on this august fortress and its bustling castle town. The building testifies to the turbulence of #LORE [compendium_first_era]#! High Rockian politics: Altmer techniques can be seen in the construction, yet the layout is reminiscent of ancient Nord fortresses. No matter this heritage, architects made the castle a distinctly Breton work with walls typical of a High Rock hillfort, only grander and sturdier than any other stronghold besides Bangkorai Garrison."
 
 
 Bangkorai Garrison"
+
  "Graveyard of armies, Bangkorai Garrison broke many invasions during its existence. Built upon a strategic pass between Evermore and Hallin, it mainly defended the Bretons earning it the nickname 'Shield of High Rock'. But there are exceptions; The host of King Joile was scattered by the Makela Leki and her sworn sisters on this same place when they tried to invade Hammerfell through the pass. The fort occupies the narrowest point of the pass, able to project control on trade, war and politics. With steady income from toll gates, any governor in charge of this pivotal stronghold will instantly become a powerhouse."
 
 
 "Temple of Ire (Defiled)"
+
 "Like many other places that hold significance for the orcs, the Temple of Ire has also fallen into ruins—destroyed by their numerous foes and desecrated in its intended purpose. Observing its present state evokes immense shame within every true orc, while also kindling a fervent rage in their hearts.Therefore, its current state serves as a stark reminder to never cease their struggle until the Orcs have finally secured a deserving place among the races of Tamriel. After all, a temple can be reconstructed as long as there are faithful who hold its ideals within their minds and swordarms."
 
 
@@ -750,60 +935,77 @@ Bangkorai Garrison"
 "The restored Temple of Ire is among the largest monuments of Orcish religion. At first sight much more castle than temple, the transcendent aura of the site keeps visitors in awe. The attached library is a repository of 'perceived betrayals and injustices' going back a few millenia: effectively an excellent source of Orsimer perspective on historical events. The origin of the blessings vested unto the Temple of Grievance is a topic of debate. Whether it be Malacath or Trinimac, the favour of a deity permeates the temple."
 
 "Shrine of Ilni"
+
 "Once, this was a temple in the Akaviri style dedicated to Ilni, the Tsaesci goddess of the wind. The snake-priests decreed that it should be dismantled and rebuilt every four years in a ritual of transience, and over time much of the surrounding Glenumbran architecture snuck into the new constructions. Now, aside from the glass-blown bells that chime a quiet melody, and illegible prayers written on paper strips that sway in the wind, little distinguishes the building from a temple of Kynareth."
 
 
 "The Doomcrag"
+
 "Once the tallest spire of a forgotten Ayleid colony, the Doomcrag is nothing more than a beacon of death and corruption now. At the top of the ruins lies Abagandra — the Lightless Remnant in Ayleidoon. This fallen relic was corrupted by the wanton bloodshed between the Ayleid colonists and the native inhabitants leading to this twisted mutation. The Doomcrag has variously been rumored known to drain the lifeforce of trespassers, curse them with vampirism, spirit away people or make them tumble into the sea. One should be very careful if they intend to travel near it."
 
 "The purified Doomcrag"
+
 "Through deep purifying magic, the Doomcrag has been purified and Erokii stands again! Proudly overlooking the land is Lattanya—Light of Life— of old, the guardian relic which made nature blossom and warded off illnesses. Its soothing magic ensure the hinterlands prosper and are safe to walk again."
 
 "Fang Lair (Haunted)"
+
 "This cursed place was once known as Arkngthamz-Phng, a thriving city of the Dwemer. It owed its prosperity to the presence of Aetherium and its strategic location between High Rock and Hammerfell. However, its tale took a gruesome turn with the arrival of the dragon Thurvokun. This fearsome creature laid claim to the city, leading to its destruction and driving the surviving Dwemer inhabitants away. As a result, the city earned a new name: Fang Lair. Yet, in these dark depths, not even a dragon could found respite. Thurvokun met his end at the hands of a group of adventurers, though he dragged them into death's embrace with him. Since that time, Fang Lair has been avoided by most folk, as it gained a reputation for harboring undead and dark magic. Despite this, the allure of Aetherium still compels some miners to venture into the upper levels of these caverns."
 
 "Fang Lair"
+
 "It seems that Fang Lair has finally gained a new master. Whatever value still exists within the mine is now being carried away by laborers, yet they can't deny a certain unease while working alongside the remains of the former inhabitants. The fortified Dwemer towers might offer some protection, but they also cast ominous shadows in these caverns, potentially providing refuge for creatures that still shun the light. Perhaps the most unsettling aspect of all is the body of Thurvokun itself. There are rumors that his bones are stirring once more, as if they are awaiting resurrection from the dead to unleash destruction and suffering once again. Only time will reveal the fate that awaits the new owner of this place. Fang Lair has already witnessed the downfall of many who deemed themselves mighty, and this history may repeat itself."
 
  "Tomb of the Snow Prince"
+
  "The Snow Prince was one of the great Falmer heroes who fought valiantly against the Nord to prevent the downfall of his race. It was said that he wielded ice magic with the same efficiency as his spear and had it not been for the twelve-year-old girl Finna, who managed to throw her mother's sword at him, he might have led the snow elves to a victory. But his death led to the Falmer defeat in this Battle of the Moesring. Out of respect for such an fierce enemy, the victorious Nords erected a great tomb for him, filled it with treasures and even provided guards to protect it.The tomb stands to this day, reminding every visitor of the value of valor in battle and the honor one can hold even towards their foes."
 
 "King Torug's Tomb"
+
 "Scattered across the mountain are the tombs of the old orc chieftains and their champions. The higher the tomb, the more important the orc. Almost at the top of Mount Sorrow, however, there is a rather inconspicuous tunnel entrance of orcish design. Returning to the surface at the top of the mountain, the narrow tunnels give way to an artificial platform hewn from the stone itself. At its centre is the sarcophagus of King Torug gro-Igron, founder of the first Orsinium. For the local Reachfolk the mountain holds a different meaning: They consider Sorrow a child of the Druadach Mountains - and the tombs of the Orcs a sacrilege."
 "Is Orc heritage, or either Reachfolk culture or a culture descended from #V reachfolk"
 
 "Beldama Wyrd Tree"
+
 "The Beldama Wyrd Tree is the living covenant between the ancient Bretons and the Earth Bones of High Rock. Incarnated as a sprawling tree, it is both ward and warden of the Beldama Wyrd, a coven of witches attuned to nature. Locals congregate here when in need of healing, as the witches tend to the sick and injured in accordance with their beliefs. Wood from the tree is highly sought after by Breton magicians. When properly refined it can become one of the best conduits available to spellcasters. It is no surprise that more than a few bundles of 'shed branches' have been intercepted on unscrupulous pilgrims."
 
 
 "Northpoint Beacon"
+
 "Northpoint is one of the major trade hubs along the Sea of Ghosts, and its lighthouse is a beacon of hope for all sailors who travel these dangerous waters. The lighthouse is a symbol of the city's wealth and power, and it is said that its magical light can be seen from as far as the shores of Wrothgar."
 
  
 "City of Orsinium"
+
 "This was the site of the ancient city of Orsinium. Sacked long ago, abandoned by its population — now dispersed in diaspora — and levelled almost to the ground, its once-formidable walls were reduced to above-ground quarries, piles of bricks ready to use."
 
 "Ruins of Orsinium"
+
 "After a successful siege in the 430th Year of the second era, the City of Orsinium - the home of the Orcs - was sacked and almost completely destroyed.Its Orsimer population was expelled, forced to flee without a home. What remains of the city is routinely pillaged by whoever owns the ruins, which is a great source of pride for many."
 
 "Reclaimed Ruins of Orsinium"
+
 "Reclaimed by the Orcs after decades of foreign ownership, the Ruins of Orsinium are another symbol of the Orsimer way of life - beaten down, fighting against insurmountable odds, and yet triumphing. Work has already started, but it will need many more years and many more workers before it can be once again the proud home of the Pariah Folk."
 
 "City of Orsinium"
- building_city_of_orsinium_03_desc:0 way of life - beaten down, fighting against insurmountable odds, and yet triumphing. After years of work and defence against foreign raids or invasions, the City of Orsinium stands once more as the center of Orsimer civilization. Hundreds or thousands of Orcs join it everyday, eager to defend it and help it grow."
+
+way of life - beaten down, fighting against insurmountable odds, and yet triumphing. After years of work and defence against foreign raids or invasions, the City of Orsinium stands once more as the center of Orsimer civilization. Hundreds or thousands of Orcs join it everyday, eager to defend it and help it grow."
 
 "Crypt of Hearts"
+
  "Once known as "Agea Relle", the ruins left by their former corrupted master were twisted into new and repulsing designs by Dutheil, the Mad Architect. A place of love and hope twisted by jealousy and hatred into a perverse dungeon of eternal torment."
 "Holder faith must consider it a holy siteor have Mephala in its pantheon"
  
 "Othrenis Necropolis"
-"During the #first_era, this necropolis was created to inter a group of mages from Vvardenfell that were sent to seal away the Brothers of Strife, two hulking Bone Colossi that wreaked havoc across the land, slaughtering both Chimer and Nede alike. Not just the men, but the women and children too."
+
+"During the first era, this necropolis was created to inter a group of mages from Vvardenfell that were sent to seal away the Brothers of Strife, two hulking Bone Colossi that wreaked havoc across the land, slaughtering both Chimer and Nede alike. Not just the men, but the women and children too."
 
 "Ald Mirathi Shrine"
+
  "This shrine built in honor of the Deadric Prince of Destruction, Mehrunes Dagon, stands upon Lake Boethiah's shores since time immemorial."
 "Holder faith must have Mehrunes Dagon in its pantheon
  
 "Palace of Vivec"
+
 This grand structure is the home of Vivec, the Warrior-Poet of the ALMSIVI. Although the compound's underlying Puzzle Canal is open to anyone, Vivec's personal abode is notoriously secure. Impregnable walls and doors, as well as patrols of Buoyant Armigers, Ordinators and summoned deadra, protect the site from unwelcome visitors."
 
 
@@ -812,51 +1014,6 @@ This grand structure is the home of Vivec, the Warrior-Poet of the ALMSIVI. Alth
 
 "You or your liege must hold House Telvanni"
 
- # EK TODO - could use them proofreading
-"The Colossus of Gonfalon Bay"
-"This giant statue of Bendu Olo, proudly situated on the Systres Archipelago, serves as a grand tribute to the legendary Sailor-King of Anvil. Leading the All Flags Navy in a daring campaign against the Sload of Thras after the devastating Thrassian Plague, Bendu Olo's resolute leadership united the most different races from across Tamriel. Constructed by skilled laborers and engineers, the statue symbolizes the unity and cooperation that prevailed in the face of adversity. It stands as a timeless reminder of the fleet's victory and the legacy of peace forged through the Concordat of Fraternity that was signed after the return of the fleet to the Systres."
-
-
-"Amenos Station"
-"The Amenos Station stands as the largest and most heavily fortified bastion in the Systres Archipelago, situated on the perilous island of the same name. Governed by several Breton dynasties over the last years, the island's hostile jungle and treacherous coastline make it an unforgiving place. Serving as both an administrative center and a prison facility, convicts are banished into the wild, where they must confront deadly wildlife and each other. The island is enveloped in a mysterious magical barrier, preventing escape and leaving prisoners with the sole choice of surviving or perishing in the untamed wilderness."
-
-
-"Hira Free Port"
-"According to legends, this location served as the site of the #LORE [compendium_na_totambu]#! exodus, accommodating a fleet of hundreds of enormous ships with docks stretching as far as the eye can see. Although those glorious days have passed, the Hira Free Port remains the paramount hub for any remaining trade between Yokuda and Tamriel. It continues to offer a place where ships can be repaired and readied for the arduous journey across the eltheric ocean."
-
-"Firedancer College"
-"The Firedancers of Skaven have earned fame that extends far beyond the borders of their town. Concealed behind beautifully ornate masks and dressed in daring attire, they harness the destructive power of fire magic and transform it into something artistic and awe-inspiring, despite the mistrust that their fellow redguards may contain towards magic. It would be an oversight to regard this institution as a mere source of amusement, precisely due to these circumstances. One wouldn't readily anticipate finding a magical college within the realms of Hammerfell. Consequently, the Pyromancers trained here possess more than mere entertainment skills; they are fully capable of self-defense and can provide a devastating force to any battlefield."
-
-
- building_type_swordsingers_crypt_01:0 "Swordsingers Crypt"
- building_type_swordsingers_crypt_01_desc:0 "This crypt serves as the eternal resting place for the three legendary heroes Frandar Hunding, Divad Hunding, and Makela Leki. Their fame is so great that no other souls are permitted to rest in their presence, making them the sole bodies in this hallowed location. Additionally, within the crypt lies the Chamber of Passage, housing a mystical portal. Through this portal, the souls of Redguard heroes embark on their timeless journey to the Far Shores. Only the temple's appointed Keeper, entrusted with this sacred duty, possesses the access to this chamber, acting as the bridge between the mortal world and the realm of departed heroes."
-"Holder faith must consider it a  or holder must be of Yokudan [heritage|E]"
-
-"Taria Salt Fields"
-"Vast quantities of seawater accumulate in the numerous ponds across this region. The scorching sun of Hammerfell, coupled with scarce rainfall, creates an ideal environment for the following salination process. The dried salt is subsequently collected, constituting a significant portion of Tamriel's salt production. The nearby city of Taneth serves as a prominent trading hub for this commodity."
-
-
-"Ar-Azal's High Tower"
- building_type_ar_azals_high_tower_01_desc:0 "According to legends, this towering structure stands at the exact place where the first Ra Gada set foot on Tamriel. The prestigious tower overlooks the entire town of Hegathe and serves as a crucial orientation point for any seafarer heading towards the city.King Ar-Azal, who orderd its construction, was renowned for his intelligence and exceptional ability to bridge the divide between the Crowns and Forebears throughout his reign."
-
-
-"Samuruik"
-"Samuruik is the name of Sentinel's royal palace. It was constructed by the Ra Gada leader, Yaghoub, who also founded the city and gave it its famous name to honor the watchman who spotted the perfect location for its construction. Over the years, the palace underwent several expansions, transforming into an impressive architectural marvel. This grand citadel now sprawls gracefully across the landscape, offering formidable defenses and an imposing presence over the city. The palace grounds boast extensive parklands, claiming a substantial portion of the city's space. The castle's architecture showcases a central golden dome and intricately designed ramparts, ensuring its safeguard against potential threats. However, the inner walls bear somber stains from past violent struggles and power usurpations, serving as a poignant reminder of the palace's tumultuous history."
-
-
-"Tower of the Fifth Doctrine"
-"This tower serves as the focal point of knowledge and wisdom in the borders of Hammerfell. It draws scholars and wise individuals who convene to explore novel concepts and ideas that have the potential to either challenge or fortify the legacy of the Redguards. Within its walls also lays a vast library that hosts a diverse collection of books and documents. These resources are diligently studied to assess their relevance and, when needed, are safeguarded from any possible misuse by those seeking to exploit this written knowledge."
-
-
-"Merchant Lords' Harbour"
-"Thanks to its naturally protected harbor, Abah's Landing, which was originally founded during the Takan Wave by the Yokudan prince Hubalajad, rapidly flourished into a prosperous and expansive port town, earning the coveted title of the 'Jewel of Kehfrem.'However, this isolation from external influences and potential threats proved to be both a blessing and a curse. The merchant lords of Abah's Landing, largely free from royal authority, amassed a growing influence over time. This unbridled autonomy has allowed a dark underbelly to thrive, with rampant criminal activity now overshadowing the once-vibrant harbor."
-
-
-"Dervish Grounds"
-"The dervishes of Rihad are quite peculiar individuals. They have adapted to a life amidst the vast deserts of Hammerfell, while also staunchly adhering to the sword-fighting traditions passed down by their ancestors. This unique fusion results in a group of highly skilled yet somewhat zealous warriors, characterized by numerous practices that might appear unsettling to others. It is said that they traverse the land atop tattooed camels, tirelessly searching for fresh opportunities to refine their mastery of the sword. These training grounds in Rihad serve as the gathering place for the dervishes, where they convene periodically to exchange their experiences and engage in competitions to test their 
-
-"Temple of the Ansu-Gurleht"
-
-"Various titles are attributed to the being that holds dominion over this temple: the Circle Talker, the demon-king of the Star-Wounded East, or the seed giver. Yet, within Yoku, they are commonly referred to as the Ansu-Gurleht – the God Who Makes Us Women. This entity stands distinct from the traditional Yoku Pantheon, and the cryptic origins of this temple are shrouded in mystery. The continuity of this temple's presence up to the current day is likely rooted in a blend of the lasting veneration it receives from some and the fear it instils in others."
+ 
 
   
