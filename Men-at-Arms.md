@@ -42,7 +42,7 @@ Regular Men-at-Arms are available to all cultures as long as the other requireme
 
 ### Summon able Men-at-Arms:
 
-Summonable Men-at-Arms are primarily obtained by summoning them via magic, but they can appear in holy orders.
+Summonable Men-at-Arms are primarily obtained by summoning them via magic, but they can appear in holy orders or be summoned from special buildings.
 
 *  Deadra: 
 
@@ -79,7 +79,7 @@ Summonable Men-at-Arms are primarily obtained by summoning them via magic, but t
 
 ### Faith Men-at-Arms:
 
-Faith Men-at-Arms are obtained by having the correct faith. (ex. dragon cult for dragons)
+Faith Men-at-Arms are obtained by having the correct faith and or other requirements such a special buildings. (ex. dragon cult for dragons)
 
 * Dragons:
 
@@ -95,6 +95,23 @@ Faith Men-at-Arms are obtained by having the correct faith. (ex. dragon cult for
 10. Counters Heavy Infantry
 11. Counters Light Cavalry 
 12. Counters Heavy Calvary 
+
+* Pride of Alkosh:
+
+1. Category: Skirmishers 
+2. Soldiers: 50
+3. Damage: 26
+4. Toughness: 29
+5. Pursuit: 13
+6. Screen: 22
+7. Counters Heavy Infantry
+8. In
+9. In
+10. In
+11. In
+12. In
+
+Unlocked by owning Pridehome temple as a
 
 ### Cultural Men-at-Arms:
 
@@ -126,6 +143,10 @@ Cultural Men-at-Arms are obtained by having the correct culture or regional inno
 * Chaurus Riders:
 
 Unlocked by the Chaurus Husbandry Cultural Tradition 
+
+* Colovian Bowmen:
+
+* Colovian Swordsmen:
 
 * Direnni Sorcerers:
 
