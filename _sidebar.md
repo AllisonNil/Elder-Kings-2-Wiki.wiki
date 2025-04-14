@@ -25,5 +25,4 @@ Directory for the EK2 Wiki
 
 [Style Guide and Rules](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Style-Page) #WIP
 
-[Traits]
-(https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Traits) #WIP
+[Traits](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Traits) #WIP
