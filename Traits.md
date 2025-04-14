@@ -2,7 +2,7 @@ A page listing all the various traits available and how to get them.
 
 ### Personality traits:
 
-### Education Traits:
+### Education traits:
 
 ### Birth Signs:
 
@@ -31,6 +31,8 @@ A page listing all the various traits available and how to get them.
 * The Tower:
 
 * The Warrior:
+
+### Patron traits:
 
 ### Congenital traits:
 
