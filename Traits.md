@@ -6,6 +6,32 @@ A page listing all the various traits available and how to get them.
 
 ### Birth Signs:
 
+* The Apprentice:
+
+* The Actronach:
+
+* The Lady:
+
+* The Lord:
+
+* The Lover:
+
+* The Mage:
+
+* The Ritual:
+
+* The Serpent:
+
+* The Shadow:
+
+* The Steed:
+
+* The Thief:
+
+* The Tower:
+
+* The Warrior:
+
 ### Congenital traits:
 
 ### Leveled congenital traits:
