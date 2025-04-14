@@ -24,3 +24,6 @@ Directory for the EK2 Wiki
 [Special Buildings](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Special-Buildings) #WIP
 
 [Style Guide and Rules](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Style-Page) #WIP
+
+[Traits]
+(https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Traits) #WIP
