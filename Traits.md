@@ -47,19 +47,92 @@ https://ck3.paradoxwikis.com/Traits
 
 ### Patron traits:
 
+* Akatosh:
+
+* Alduin:
+
+* Azura:
+
+* Boethiah:
+
+* Dibella:
+
+* Hircine: 
+
+* Hoon-ding: 
+
+* Mara:
+
+* Mephala:
+
+* Molag Bal:
+
+* Saint Neravar:
+
+* Sheogorath:
+
+* Tsun:
+
+
 ### Congenital traits:
 
 ### Leveled congenital traits:
 
 * Quick Level 1:
 
-* Intelligent Level 2
+1. +1 Diplomacy
+2. +1 Martial
+3. +1 Stewardship
+4. +1 Intrigue
+5. +1 Learning
+6. +10% Monthly Lifestyle Experience
+7. +1 Arcana 
+8. Children/Guardians do better in Education
+9. Easier to do personal schemes with positive traits, harder with negative
+10. +50 ai Rationality
+
+* Intelligent Level 2:
+
+1. +3 Diplomacy
+2. +3 Martial
+3. +3 Stewardship
+4. +3 Intrigue
+5. +3 Learning
+6. +20% Monthly Lifestyle Experience
+7. +3 Arcana
+8. Children/Guardians do better in 
+Education
+9. Easier to do personal schemes with positive traits, harder with negative
+10. +75 ai Rationality
 
 * Genius Level 3:
+
+1. +5 Diplomacy
+2. +5 Martial
+3. +5 Stewardship
+4. +5 Intrigue
+5. +5 Learning
+6. +30% Monthly Lifestyle Experience
+7. +5 Arcana
+8. Children/Guardians do better in Education
+9. Easier to do personal schemes with positive traits, harder with negative
+10. +200 ai Rationality
 
 ### Physical traits:
 
 * Incapable:
+1. -6 Diplomacy
+2. -6 Martial
+3. -6 Stewardship
+4. -6 Intrigue
+5. -6 Learning
+6. -12 Prowess
+7. -12 Arcana 
+8. -25 Natural Dread
+9.  +100% Dread Loss
+10. Severe Health Penalty
+11. Prevents the character from having children, declaring war, performing schemes, hosting or joining activities, being councilors or knights, or taking part in duels, and forces them into an Entrenched Regency.
+12. Unlocks The Attempt Suicide decision
 
 * Kahatan Flu:
 1. -2 Diplomacy 
