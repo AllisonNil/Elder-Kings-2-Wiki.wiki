@@ -49,6 +49,12 @@ https://ck3.paradoxwikis.com/Traits
 
 ### Congenital traits:
 
+* Quick Level 1:
+
+* Intelligent Level 2
+
+* Genius Level 3:
+
 ### Leveled congenital traits:
 
 ### Physical traits:
@@ -93,15 +99,27 @@ https://ck3.paradoxwikis.com/Traits
 * Witch:	
 1. −1 Diplomacy
 2. +1 Intrigue
-3.+1 Learning
+3. +1 Learning
 4. +4 Arcana 
 5. +20 Same Trait Opinion
 
 ### Coping mechanisms:
 
+* Irritable:
+
 ### Childhood traits:
 
 ### Health traits:
+
+* Argonian Behemoth:
+
+* Vampire:
+
+* Immortal: 
+
+* Lich:
+
+* Undead:
 
 ### Dynasty traits:
 
@@ -110,6 +128,28 @@ https://ck3.paradoxwikis.com/Traits
 ### Decision traits:
 
 ### Faith traits:
+
+* Champion of Azura:
+
+* Champion of Boethiah: 
+
+* Champion of Calvicus Vile:
+
+* Champion of Sanguine:
+
+* Champion of Namira:
+
+* Champion of Malacath:
+
+* Champion of Mehrunes Dagon:
+
+* Champion of Merida: 
+
+* Champion of Molag Bal:
+
+* Champion of Hircine:
+
+* Champion of Hermaeus Mora:
 
 ### Event traits:
 
