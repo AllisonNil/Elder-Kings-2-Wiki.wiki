@@ -1,8 +1,21 @@
 A page listing all the various traits available and how to get them.
 
+Any traits not mentioned here are not changed in ek2 and you can find them in the link below.
+
+https://ck3.paradoxwikis.com/Traits
+
 ### Personality traits:
 
 ### Education traits:
+
+* Supreme magus:
+1. Monthly Magical Arts Lifestyle Experience: +50%
+2. Monthly Dark Arts Lifestyle Experience: +10% 
+3. Max Size of Mage Regiments: +1 
+4. Max Size of Spellblades Regiments: +1
+5. Ritual Slots: +2
+6. Arcana: +10 
+7. Magicka Regen: +10%
 
 ### Birth Signs:
 
@@ -38,9 +51,24 @@ A page listing all the various traits available and how to get them.
 
 ### Leveled congenital traits:
 
-
-
 ### Physical traits:
+
+* Incapable:
+
+* Kahatan Flu:
+1. -2 Diplomacy 
+2. -3 Martial 
+3. -2 Stewardship 
+4. -3 Intrigue
+5. -2 Learning 
+6. -10 Prowess 
+7. -50% Fertility 
+8. Health: The Reaper Approaches 
+9. +100% Dread Loss
+10. -30 Natural Dread
+11. -30 Attraction Opinion
+12. -8 Arcana
+13. *This is NOT a curable illness* 
 
 ### Leveled traits:
 
@@ -48,7 +76,26 @@ A page listing all the various traits available and how to get them.
 
 ### Lifestyle traits:
 
+* Crimeboss:
+
+* Scholar: 
+1. +3 Learning
+2. +10.0% Initial Hostile Scheme Success Chance
+3. +10.0% Initial Personal Scheme Success Chance
+4. +15% Development Growth
+5. −15% Development Decline
+6. +5 Arcana 
+
+* Plunderer:
+
 ### Infamy traits:
+
+* Witch:	
+1. −1 Diplomacy
+2. +1 Intrigue
+3.+1 Learning
+4. +4 Arcana 
+5. +20 Same Trait Opinion
 
 ### Coping mechanisms:
 
@@ -73,48 +120,9 @@ A page listing all the various traits available and how to get them.
  4. Arcana +3
  5. Opinion of Necromancer Characters: +10 
 
-* Peasant Leader	
- 1. -50.00% Army Gold Maintenance
- 2. +0.05 Levy Siege Progress
- 3. −10 General Opinion
- 5. +10 Popular Opinion
- 6. +25 Same Trait Opinion
-
 
 ### Court type traits:
 
-* Warlike courtier level 1:
- 1. +1 Martial
+* Magic Court Type Level 1:
 
-* Warlike courtier level 2:
- 1. +1 Prowess
- 2. +2 Martial
- 3. +2 Prowess
- 4. -5.00% Men-at-Arms Maintenance
- 5. +15% Monthly Martial Lifestyle Experience
-
-Administrative courtier level 1:
- 1. +1 Stewardship	
-
-
-Administrative courtier level 2:
- 1. +2 Stewardship
- 2. +0.20 Monthly Control
- 3. +15% Monthly Stewardship Lifestyle Experience
-
-Intrigue courtier level 1:
- 1. +1 Intrigue
-
-Intrigue courtier level 2:
- 1. +2 Intrigue
- 2. +10 Natural Dread
- 3. -10.0% Initial Enemy Hostile Scheme Success Chance
- 4. +15% Monthly Intrigue Lifestyle Experience
-
-Scholarly courtier level 1: 
- 1. +1 Learning
-
-Scholarly courtier level 2: 
- 1. +2 Learning
- 2. +20% Development Growth
- 3. +15% Monthly Learning Lifestyle Experience
+* Magic Court Type Level 2:
