@@ -49,13 +49,13 @@ https://ck3.paradoxwikis.com/Traits
 
 ### Congenital traits:
 
+### Leveled congenital traits:
+
 * Quick Level 1:
 
 * Intelligent Level 2
 
 * Genius Level 3:
-
-### Leveled congenital traits:
 
 ### Physical traits:
 
@@ -116,10 +116,32 @@ https://ck3.paradoxwikis.com/Traits
 * Vampire:
 
 * Immortal: 
+1. No Prowess Loss From Age: Yes
+2. -60% Fertility 
+3. -45% Monthly Piety
+4. -45% Monthly Prestige 
+5. -15% Stress Gain 
+6. -35% Stress Loss
+7. -50% Long Reign Bonus
+8. Monthly Lifestyle Experience -50%
+9. Cannot Die of old age or lose health as they get older 
+10. Cannot Become Incapable 
+
 
 * Lich:
 
 * Undead:
+1. No Prowess Loss From Age: Yes
+2. -45% Monthly Piety
+3. -45% Monthly Prestige 
+4. -35% Stress Gain 
+5. -35% Stress Loss
+6. Monthly Lifestyle Experience -50%
+7. Monthly Dark Arts Lifestyle Experience: +20% 
+8. *Cannot Have Children*
+9. Cannot Die of old age or lose health as they get older 
+10. This Character is mindless and unable to rule or preform most tasks
+11. Cannot Become Incapable 
 
 ### Dynasty traits:
 
