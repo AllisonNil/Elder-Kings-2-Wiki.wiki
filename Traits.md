@@ -73,8 +73,11 @@ https://ck3.paradoxwikis.com/Traits
 
 * Tsun:
 
-
 ### Congenital traits:
+
+Unmourned Blood: 
+1. +1 Stewardship 
+2. +1 Intrigue
 
 ### Leveled congenital traits:
 
@@ -180,6 +183,13 @@ Education
 
 * Irritable:
 
+* Skooma Drinker:
+1. -2 Diplomacy 
+2. -2 Stewardship 
+3. +20% Stress Loss
+4. -3 Arcana
+5. +10 Same Trait Opinion 
+
 ### Childhood traits:
 
 ### Health traits:
@@ -200,8 +210,9 @@ Education
 9. Cannot Die of old age or lose health as they get older 
 10. Cannot Become Incapable 
 
-
 * Lich:
+
+* Lycanthrope 
 
 * Undead:
 1. No Prowess Loss From Age: Yes
