@@ -77,6 +77,23 @@ Summonable Men-at-Arms are primarily obtained by summoning them via magic, but t
 
 (Summonable if you are a necromancer holding fang lair)
 
+Undead Earth Bone:
+1. Category: Heavy Infantry 
+2. Soldiers: 10
+3. Damage: 1500
+4. Toughness: 3050
+5. Pursuit: 200
+6. Screen: 200
+7. Siege Progress: 0.5/Day
+8. Max Fort Level:
+9. Counters Skirmishers 
+10. Counters Archers
+11. Counters Spearmen 
+12. In Forest 
+13. In Valenwood
+
+Can summon by owning the county of sweetbreeze as a necromancer.
+
 ### Faith Men-at-Arms:
 
 Faith Men-at-Arms are obtained by having the correct faith and or other requirements such a special buildings. (ex. dragon cult for dragons)
