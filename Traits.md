@@ -6,6 +6,8 @@ https://ck3.paradoxwikis.com/Traits
 
 ### Personality traits:
 
+* Shy:
+
 ### Education traits:
 
 * Supreme magus:
@@ -75,9 +77,19 @@ https://ck3.paradoxwikis.com/Traits
 
 ### Congenital traits:
 
-Unmourned Blood: 
+* Unmourned Blood: 
 1. +1 Stewardship 
 2. +1 Intrigue
+
+* Scarabs Blood:
+1. +8 Diplomacy 
+2. +6 Stewardship 
+3. +5.0 Monthly Piety 
+4. -10 Different Faith Opinion 
+5. -5 General Opinion 
+6. -5 Different Faith Liege Opinion 
+7. +5 Child Opinion 
+
 
 ### Leveled congenital traits:
 
@@ -194,10 +206,6 @@ Education
 
 ### Health traits:
 
-* Argonian Behemoth:
-
-* Vampire:
-
 * Immortal: 
 1. No Prowess Loss From Age: Yes
 2. -60% Fertility 
@@ -212,7 +220,7 @@ Education
 
 * Lich:
 
-* Lycanthrope 
+* Lycanthrope:
 
 * Undead:
 1. No Prowess Loss From Age: Yes
@@ -227,6 +235,8 @@ Education
 10. This Character is mindless and unable to rule or preform most tasks
 11. Cannot Become Incapable 
 
+* Vampire:
+
 ### Dynasty traits:
 
 ### Descendant traits:
@@ -234,6 +244,15 @@ Education
 ### Decision traits:
 
 ### Faith traits:
+
+* Argonian Behemoth:
+1. -2 Diplomacy 
+2. -2 Learning 
+3. +4 Prowess 
+4. +0.25 Health (Disease Resistance)
+5. +10 Natural Dread 
+
+* Amber Soaked:
 
 * Champion of Azura:
 
@@ -256,6 +275,11 @@ Education
 * Champion of Hircine:
 
 * Champion of Hermaeus Mora:
+
+* Sun Empowered: 
+1. -2 Intrigue 
+2. +2 Learning 
+3. +4 Arcana 
 
 ### Event traits:
 
