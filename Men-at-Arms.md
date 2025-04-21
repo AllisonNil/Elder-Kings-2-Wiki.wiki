@@ -6,28 +6,34 @@ A page listing all the various Men-at-Arms available, their stats, what culture 
 
 Regular Men-at-Arms are available to all cultures as long as the other requirements are met.
 
-* Armored Horsemen:
+* Armoured Horsemen (Arched Saddle Innovation - Early Interregnum):
 
-* Armored Footmen:
+* Armored Footmen (Quilted Armor Innovation - Empire of Men):
 
-* Ballistas:
+* Ballistas (Ballistas Innovation - Empire of Men):
 
-* Bowmen: 
+* Bombards (Bombards Innovation - Unification Wars):
+
+* Bowmen (Sanded Wood Innovation - Empire of Men): 
 
 1. Category: Archers
 2. Soldiers: 
 3. Damage: 
 4. Toughness:
 
-* Light Footman:
+* Crossbowmen (Crossbows Innovation - Time of the Pretenders):
 
-* Light Horsemen:
+* Light Footmen (Leather Armor Innovation - Empire of Men):
 
-* Pikemen:
+* Light Horsemen (Horse Breeding Innovation - Empire of Men):
 
-* Spellswords:
+* Pikemen (Steel Spearhead Innovation - Empire of Men):
 
-* War Mages:
+* Spellswords (Codified Magical Studies Innovation - Early Interregnum):
+
+* Trebuchet (Trebuchet Innovation - Time of the Pretenders):
+
+* War Mages (War Magic Innovation - Empire of Men):
 
 1. Category: Mages
 2. Soldiers: 50
