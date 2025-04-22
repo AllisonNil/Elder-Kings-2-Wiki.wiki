@@ -8,41 +8,126 @@ Regular Men-at-Arms are available to all cultures as long as the other requireme
 
 * Armoured Horsemen (Arched Saddle Innovation - Early Interregnum):
 
+1. Category: Heavy Calvary 
+2. Soldiers: 50
+3. Damage: 100
+4. Toughness: 35
+5. Pursuit: 20
+6. Screen: 0
+7. Counters 
+8. Counters
+
 * Armored Footmen (Quilted Armor Innovation - Empire of Men):
 
+1. Category: Heavy Infantry 
+2. Soldiers: 100
+3. Damage: 32
+4. Toughness: 22
+5. Pursuit: 0
+6. Screen: 0
+7. Counters 
+8. Counters
+
 * Ballistas (Ballistas Innovation - Empire of Men):
+
+1. Category: Siege
+2. Soldiers: 10
+3. Siege Progress: 0.2/Day
+4. Max Fort Level: 5
 
 * Bombards (Bombards Innovation - Unification Wars):
 
 * Bowmen (Sanded Wood Innovation - Empire of Men): 
 
 1. Category: Archers
-2. Soldiers: 
-3. Damage: 
-4. Toughness:
+2. Soldiers: 100
+3. Damage: 25
+4. Toughness:10
+5. Pursuit: 0
+6. Screen: 0
+7. Counters 
+8. Counters
 
 * Crossbowmen (Crossbows Innovation - Time of the Pretenders):
 
+1. Category: Archers
+2. Soldiers: 100
+3. Damage: 42
+4. Toughness:18
+5. Pursuit: 0
+6. Screen: 0
+7. Counters 
+8. Counters
+
 * Light Footmen (Leather Armor Innovation - Empire of Men):
+
+1. Category: Skirmishers
+2. Soldiers: 100
+3. Damage: 10
+4. Toughness:16
+5. Pursuit: 10
+6. Screen: 16
+7. Counters 
+8. Counters
 
 * Light Horsemen (Horse Breeding Innovation - Empire of Men):
 
+1. Category: Light Cavalry
+2. Soldiers: 100
+3. Damage: 22
+4. Toughness:15
+5. Pursuit: 30
+6. Screen: 30
+7. Counters 
+8. Counters
+
+* Mangonels (Mangonels Innovation - Early Interregnum): 
+
+1. Category: Siege
+2. Soldiers: 10
+3. Siege Progress: 0.3/Day
+4. Max Fort Level: 10
+
 * Pikemen (Steel Spearhead Innovation - Empire of Men):
+
+1. Category: Spearmen
+2. Soldiers: 100
+3. Damage: 22
+4. Toughness: 24
+5. Pursuit: 0
+6. Screen: 0
+7. Counters 
+8. Counters
 
 * Spellswords (Codified Magical Studies Innovation - Early Interregnum):
 
+1. Category: Spellswords
+2. Soldiers: 50
+3. Damage: 35
+4. Toughness: 22
+5. Pursuit: 10
+6. Screen: 10
+7. Counters 
+8. Counters 
+
 * Trebuchet (Trebuchet Innovation - Time of the Pretenders):
+
+1. Category: Siege
+2. Soldiers: 10
+3. Siege Progress: 0.4/Day
+4. Max Fort Level: 15
+
 
 * War Mages (War Magic Innovation - Empire of Men):
 
 1. Category: Mages
 2. Soldiers: 50
-3. Damage: 
-4. Toughness: 
-5. Pursuit: 
-6. Screen: 
+3. Damage: 25
+4. Toughness: 15
+5. Pursuit: 5
+6. Screen: 20
 7. Siege Progress: 0.1/Day
-8. Max Fort Level: 5
+8. Max Fort Level: 0
 9. Counters 
 10. Counters 
 
