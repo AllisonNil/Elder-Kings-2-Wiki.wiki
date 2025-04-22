@@ -227,6 +227,15 @@ Cultural Men-at-Arms are obtained by having the correct culture or regional inno
 
 * Armored Legionaries:
 
+1. Category: Heavy Infantry 
+2. Soldiers: 100
+3. Damage: 32
+4. Toughness: 32
+5. Pursuit: 0
+6. Screen: 5
+7. Counters 
+8. Counters
+
 * Akaviri Dragon Hunters:
 
 * Ayleid Sorcerers:
@@ -238,7 +247,7 @@ Cultural Men-at-Arms are obtained by having the correct culture or regional inno
 5. Pursuit: 5
 6. Screen: 10
 7. Siege Progress: 0.1/Day
-8. Max Fort Level: 5
+8. Max Fort Level: 0
 9. Counters Heavy Infantry 
 10. Counters Spearmen 
 11. In Jungle: +6 Damage and +4 Toughness 
@@ -246,7 +255,36 @@ Cultural Men-at-Arms are obtained by having the correct culture or regional inno
 
 * Bosmer Stalkers:
 
-* Camel Riders:
+1. Category: Archers
+2. Soldiers: 100
+3. Damage: 32
+4. Toughness:10
+5. Pursuit: 0
+6. Screen: 0
+7. Counters 
+8. Counters
+
+Breton Hedge Knights:
+
+1. Category: Spellswords 
+2. Soldiers: 50
+3. Damage: 30
+4. Toughness: 35
+5. Pursuit: 8
+6. Screen: 14
+7. Counters 
+8. Counters
+
+* Camel Riders (War Camels Cultural Innovation): 
+
+1. Category: Light Cavalry
+2. Soldiers: 100
+3. Damage: 22
+4. Toughness:16
+5. Pursuit: 20
+6. Screen: 20
+7. Counters 
+8. Counters
 
 * Chaurus Riders:
 
@@ -269,6 +307,15 @@ Unlocked by the Chaurus Husbandry Cultural Tradition
 * Gryphon Knights:
 
 * Housecarls: 
+
+1. Category: Heavy Infantry 
+2. Soldiers: 100
+3. Damage: 38
+4. Toughness: 26
+5. Pursuit: 0
+6. Screen: 14
+7. Counters 
+8. Counters 
 
 * Illic Companies: 
 
