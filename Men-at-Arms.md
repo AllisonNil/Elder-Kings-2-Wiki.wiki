@@ -225,6 +225,8 @@ Unlocked by owning Pridehome temple as a
 
 Cultural Men-at-Arms are obtained by having the correct culture or regional innovations.
 
+* Abacean Pirates: 
+
 * Armored Legionaries:
 
 1. Category: Heavy Infantry 
@@ -237,6 +239,17 @@ Cultural Men-at-Arms are obtained by having the correct culture or regional inno
 8. Counters
 
 * Akaviri Dragon Hunters:
+
+* Ashlander Champions: 
+
+1. Category: 
+2. Soldiers: 100
+3. Damage: 14
+4. Toughness: 18
+5. Pursuit: 10
+6. Screen: 24
+7. Counters 
+8. Counters
 
 * Ayleid Sorcerers:
 
@@ -288,11 +301,22 @@ Breton Hedge Knights:
 
 * Chaurus Riders:
 
+1. Category: Light Cavalry
+2. Soldiers: 100
+3. Damage: 25
+4. Toughness:15
+5. Pursuit: 35
+6. Screen: 25
+7. Counters 
+8. Counters
+
 Unlocked by the Chaurus Husbandry Cultural Tradition 
 
 * Colovian Bowmen:
 
 * Colovian Swordsmen:
+
+* Deathlands Slayers:
 
 * Direnni Sorcerers:
 
@@ -300,11 +324,26 @@ Unlocked by the Chaurus Husbandry Cultural Tradition
 
 * Dwemer Arbalesters:
 
+* Dwemer Balistae: 
+
 * Dwemer Centurions:
+
+* Dwemer Spheres: 
 
 * Equestrian Brigades:
 
 * Gryphon Knights:
+
+* Headhunters: 
+
+1. Category: Spellswords 
+2. Soldiers: 50
+3. Damage: 46
+4. Toughness: 18
+5. Pursuit: 20
+6. Screen: 5
+7. Counters 
+8. Counters
 
 * Housecarls: 
 
@@ -358,12 +397,22 @@ Unlocked by the Histskin Cultural Tradition
 
 Unlocked by the Histskin Cultural Tradition 
 
+* Skall Hunters:
+
+1. Category: Skirmishers
+2. Soldiers: 100
+3. Damage: 18
+4. Toughness:14
+5. Pursuit: 10
+6. Screen: 20
+7. Counters 
+8. Counters
+
 * Soul Trappers:
 
 Unlocked by the Walk-Worm trails Cultural Tradition 
 
 * Summerset Justiciars:
-
 
 * Walk-Worm Cavalry:
 
@@ -383,6 +432,18 @@ Unlocked by the Walk-Worm trails Cultural Tradition
 10. In Desert Mountains: -100 Damage
 11. In Wetlands: -150 Damage and -20 Toughness 
 
-* Welkynar Knights:
+* Welkynar Knights (Eton Nir Gryphon Riders Innovation - Unification Wars):
+
+1. Category: Mages
+2. Soldiers: 50
+3. Damage: 125
+4. Toughness: 50
+5. Pursuit: 40
+6. Screen: 0
+7. Siege Progress: 0.6/Day
+8. Max Fort Level: 0
+9. Counters 
+10. Counters 
+
 
 
