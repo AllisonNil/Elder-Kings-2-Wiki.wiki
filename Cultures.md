@@ -107,13 +107,7 @@ The ashen-skinned, red-eyed Dark Elves hail from grim Morrowind in the east of T
 * [Ashlander](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Ashlander)
 
 ### Dwemeri
-The Dwemer were reclusive subterranean Mer found all over Northern Tamriel, from the sands of Hammerfell to the ashlands of Morrowind.
-
-No god was worthy of adoration in their eyes, the numinous cravings of other intelligent peoples being very strange to the Deep Folk. They would rather uncover the Aurbis' secrets and the path to a higher state of existence. The effortless use of Elder Scrolls demonstrates their knowledge of key secrets.
-
-The Dwemer freehold relied on their signature metal — golden and stainless — and Animunculi, constructs powered by steam and soul magic for war and labor. Usually, settlements were independent and self-sustaining but there are records of great Dwemer kingdoms in Volenfell and Vvardenfell.
-
-The Dwemer completely vanished after the Battle of Red Mountain in 1E 700
+The Dwemer were reclusive subterranean elves found across Northern Tamriel, from Hammerfell to Morrowind. With no god worthy of their adoration, they instead perfected their mundane crafts and created the Animunculi for war and labour, constructs powered by steam and soul magic. For all their skills, however, the entire race mysteriously vanished after the Battle of Red Mountain.
 
 * [Dwemeri](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Dwemeri)
 
