@@ -10,7 +10,26 @@ https://ck3.paradoxwikis.com/Traits
 
 ### Education traits:
 
-* Supreme magus:
+* Novice Evoker (Level 1):
+1. Monthly Magical Arts Lifestyle Experience: +10%
+2. Arcana: +2
+
+* Apprentice Magician (Level 2):
+1. Monthly Magical Arts Lifestyle Experience: +20%
+2. Arcana: +4
+3. Ritual Slot: +1
+
+* Expert Wizard (Level 3):
+1. Monthly Magical Arts Lifestyle Experience: +30%
+2. Ritual Slot: +1
+3. Arcana: +6
+
+* Master Mage (Level 4):
+1. Monthly Magical Arts Lifestyle Experience: +40%
+2. Arcana: +8
+3. Ritual Slot: +2
+
+* Supreme magus (Level 5):
 1. Monthly Magical Arts Lifestyle Experience: +50%
 2. Monthly Dark Arts Lifestyle Experience: +10% 
 3. Max Size of Mage Regiments: +1 
