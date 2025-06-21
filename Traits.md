@@ -29,7 +29,7 @@ https://ck3.paradoxwikis.com/Traits
 2. Arcana: +8
 3. Ritual Slot: +2
 
-* Supreme magus (Level 5):
+* Supreme magus (Level 5) (Only obtainable through University Visit Activity Similar to base game):
 1. Monthly Magical Arts Lifestyle Experience: +50%
 2. Monthly Dark Arts Lifestyle Experience: +10% 
 3. Max Size of Mage Regiments: +1 
