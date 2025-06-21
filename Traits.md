@@ -22,30 +22,70 @@ https://ck3.paradoxwikis.com/Traits
 ### Birth Signs:
 
 * The Apprentice:
+1. Monthly Lifestyle Experience: +5%
+2. Arcana: +2
 
 * The Actronach:
+1. Arcana: +2
+2. Magicka Regen: -10%
+3. Maximum Magicka: +20%
 
 * The Lady:
+1. Diplomacy: +1
+2. Dread Gain: -10%
+3. General Opinion: +5
 
 * The Lord:
+1. Stewardship: +1
+2. Health: Small Boost
+3. Disease Resistance (Health): Small Boost
 
 * The Lover:
+1. Intrigue: +1
+2. Fertility: +10%
+3. Attraction Opinion: +5
 
 * The Mage:
+1. Monthly Lifestyle Experience: -5%
+2. Arcana: +4
 
 * The Ritual:
+1. Learning: +2
+2. Stress Gain: +10%
+3. Stress Loss: +10%
 
 * The Serpent:
+1. Diplomacy: +1
+2. Martial: +1
+3. Stewardship: +1
+4. Intrigue: +1
+5. Learning: +1
+6. Monthly Lifestyle Experience: -10%
 
 * The Shadow:
+1. Intrigue: +1
+2. Initial Hostile Scheme Success Chance: +5%
+3. Initial Enemy Hostile Scheme Success Chance: -5%
 
 * The Steed:
+1. Martial: +1
+2. Prowess: +1
+3. Stress Gain: +10%
+4. Travel Speed: +10
 
 * The Thief:
+1. Intrigue: +3
+2. Health: Minor Penalty
 
 * The Tower:
+1. Diplomacy: +1
+2. Stewardship: +1
+3. Monthly Income: +5%
 
 * The Warrior:
+1. Martial: +2
+2. Prowess: +2
+3. Stress Loss: -10%
 
 ### Patron traits:
 
