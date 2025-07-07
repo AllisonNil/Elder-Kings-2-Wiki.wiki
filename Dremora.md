@@ -11,6 +11,23 @@ Dremora can't be revived as it lacks any Nativity Regions.
   <tr>
     <th>Tradition</th>
     <th>Description</th>
+</tr>
+  <tr>
+<th rowspan="2">Deep Strike</td>
+    <td>
+      &bull; The <u>Aggressive Attacker</u>
+Trait is more common 
+      <br>&bull; The <u>Flexible Leader</u>
+and <u>Aggressive Attacker</u> Traits have bonuses 
+      <br>&bull; Rulers with poor Martial Education Traits, such as <u>Misguided Warrior</u> or <u>Tough Soldier</u>, are <b>greatly</b> distrusted 
+      <br>&bull; <u>Craven</u> and <u>Forgiving</u> individuals are scorned
+      <p>
+      <p><b><i>All Dremora Characters:</b></i>
+      <br>Army <b>Movement Speed</b>: <b>+10%</b>
+    </td>
+  </tr>
+  <tr>
+    <td><i>Strike hard and fast, never give up the initiative. The true way of war is overwhelming offense!</i>
   </tr>
   <tr>
 <th rowspan="2">Bloodsport</td>
