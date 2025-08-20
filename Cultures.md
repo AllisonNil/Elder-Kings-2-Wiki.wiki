@@ -53,9 +53,7 @@ The Bosmer are a race of Elven clan-folk of Valenwood, a forested province in so
 * [Etarani](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Etarani)
 
 ### Breton
-No Men have felt the imprint of Elves on their culture more than the Bretons. Their name may come from the beratu (“half blood”) of the Direnni Hegemony but most Bretons have little Mer blood now. After the Battle of Glenumbra Moors they threw off the Direnni yoke to pursue their own ambitions.
-
-With “every hill, a castle. Every castle, a kingdom”, Breton princes are fiercely independent and competitive, making use of any means necessary in their bid for power. They take pride in arcane knowledge and adherence to chivalric virtues.
+Bretons embody contested narratives: mannish in appearance, elven by claimed heritage, and others even allege they are a baroque beastfolk, perhaps descended from the palest of orcs. Stratified yet egalitarian, some live as tribes; and others as urbane heirs to the High Elves, but among every group of Bretons can be found some form of the chivalrous knight.
 
 * [Glenumbran](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Glenumbran)
 * [Bjoule](https://github.com/AllisonNil/Elder-Kings-2-Wiki/wiki/Bjoule)
